@@ -1,6 +1,974 @@
 {
- "updated": "2026-11-30T16:05:45.282956+00:00",
+ "updated": "2026-12-01T06:47:10.094837+00:00",
  "items": [
+  {
+   "club": "FCN",
+   "league": null,
+   "tag": "News",
+   "title": "ClubMänner / Finn Becker \"Es war keine einfache Entscheidung\"",
+   "summary": "",
+   "source": "FCN.de",
+   "url": "https://www.fcn.de/news/artikel/finn-becker-es-war-keine-einfache-entscheidung/",
+   "img": "",
+   "ts": "2026-12-01T06:47:10.094837+00:00"
+  },
+  {
+   "club": "BVB",
+   "league": null,
+   "tag": "Gerücht",
+   "title": "Borussia Dortmund: Bedient sich Krösche beim BVB?",
+   "summary": "Gemeldet von Fussball Transfers",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQTJUTVloUUp4WS1Ma015V1ZLeUpLa0pORUJTVUdaeVJiUnZONEUzcjlpQlAzbWFRQ251OXAwSkF4dW5oTjcySDZpX3owM3dPRTdpemo0eklfWUROYzc1T1Y2Yzk3SzZ1blZZRHZmMmdFY0x2WVE1V05RbGdxNll0VER5ZHIwdW9fVU82cGJ3?oc=5",
+   "img": "",
+   "ts": "2026-12-01T06:36:30+00:00"
+  },
+  {
+   "club": null,
+   "league": "DFB-Pokal",
+   "tag": "News",
+   "title": "Warum ein Pokal-Sieg für Gladbach so wichtig wäre",
+   "summary": "Im DFB-Pokal kämpft Gladbach gegen Darmstadt ums Viertelfinale - und um wichtige Zeichen für den Abstiegskampf in der Bundesliga.",
+   "source": "Sportschau",
+   "url": "https://www.sportschau.de/regional/wdr/wdr-warum-ein-sieg-im-pokal-fuer-gladbach-so-wichtig-waere-100.html",
+   "img": "",
+   "ts": "2026-12-01T06:34:00+00:00"
+  },
+  {
+   "club": "HSV",
+   "league": null,
+   "tag": "Transfer",
+   "title": "Erstes Spiel gegen den HSV: Konkurrent wechselt Trainer",
+   "summary": "Gemeldet von t-online – Hamburg",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc2NhMVhveHlRaXItREVtTGRDdVZnRGFESkp0Z256dkI2cmVfQ0IzVFBKVGFKWnMzSVZIZG9kenMwSXpsZGRKbVo1U2ZITHFjOTFJeF9mV0xWZEpXWGIwMWNuWkctSzMxY2hGbFV4UGhNRWMwMmR3ZkJnT1dzbjE2Qk9PcGFKMDVab01oU1NkUkVHU3YybThpNVk4TmItVGhRVEVfNldUNzh3SGFucW5WOUFwTTc0Vy03MlE4bVUxYnByMEttMzh0UEtpa3hiQQ?oc=5",
+   "img": "",
+   "ts": "2026-12-01T06:28:17+00:00"
+  },
+  {
+   "club": null,
+   "league": "DFB-Pokal",
+   "tag": "News",
+   "title": "Ein \"Kölsche Jung\" will den FC rauswerfen",
+   "summary": "Der 1. FC Köln muss im DFB-Pokal nach Kiel. Kapitän der Norddeutschen ist Jonas Meffert - ein waschechter \"Kölsche Jung\".",
+   "source": "Sportschau",
+   "url": "https://www.sportschau.de/regional/wdr/wdr-ein-koelsche-jung-will-den-fc-rauswerfen-100.html",
+   "img": "",
+   "ts": "2026-12-01T06:23:00+00:00"
+  },
+  {
+   "club": "BVB",
+   "league": null,
+   "tag": "Gerücht",
+   "title": "Nwaneri vor vorzeitigem BVB-Abschied? Arsenal prüft mögliche Rückkehr im Januar",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRFFDTjAtQ1ZCQ1VGa1FHVmVjTVpuWmpGdklOX3hhWGNuWXJSRDVzWi04SzlYYk5YVHoyRmdoOXAwVUNvYnJCWl8wRVc2MmloY20tMjZNYXRCakFVOXh1Rktzd0hOai1PbHAxMEpqUnhPU2lnb0xlVzdoaXFabTZZWHdNRllBU05iMnhDN2NzZ3pJZTlxWHlGY3AtNVFIZ05HZ3l1MzBnOG1fWERSb01GMEZmcmFBV1B3ODNuUGRsS0VVUQ?oc=5",
+   "img": "",
+   "ts": "2026-12-01T06:22:00+00:00"
+  },
+  {
+   "club": "BVB",
+   "league": null,
+   "tag": "Gerücht",
+   "title": "Nwaneri vor vorzeitigem BVB-Abschied? Arsenal prüft mögliche Rückkehr im Januar",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZkE4YmR5cVRJYXdHSFdGY3hONk1nMlppSjlmdGtaRHlTNDczeXV5Tmk1YXExVmFGMjFEbkxUZG95eVV1Y29reERoems0OUluQ3VsTEFKczJYTDRkNFduWjQwaGFRRFFkWlhQbi03WGlxR0NWdnhoVmI2d2hGeF8yc2tmYTJ2ZlZtcGpDZHo4dGtrN2d2a25sVy1HbFdsMFRpUHRmY2RDUmN5QU1KYTRhZ2NnTUVyUFpDSGtRby1zcUcxZw?oc=5",
+   "img": "",
+   "ts": "2026-12-01T06:22:00+00:00"
+  },
+  {
+   "club": null,
+   "league": "Bundesliga",
+   "tag": "Gerücht",
+   "title": "Hitzige Debatte in Mainz - und ein ungehörter Appell gegen die Spaltung",
+   "summary": "Die umstrittenen Satzungsänderungen bei Mainz 05 werden abgelehnt. Doch die Diskussion und die Reaktionen offenbaren deutliche interne Gräben.",
+   "source": "Kicker",
+   "url": "https://www.kicker.de/hitzige-debatte-in-mainz-und-ein-ungehoerter-appell-gegen-die-spaltung-1276703/artikel#omrss",
+   "img": "",
+   "ts": "2026-12-01T06:17:40+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Transfer",
+   "title": "Oklahoma City Thunder beendet Pleitenserie: Isaiah Hartenstein überzeugt bei Sieg gegen Brooklyn Nets",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQLWExZnpPNmQ3blJ5eHFrWnJtT1lGOUE1em5NUlk2aHBKVlNQX2d1OXVFYkxfb1BXcWtMWVFGaU1ZUHctdVlPQ3lwa3owQXllOWRrSkw2UHMzM0gzZ3NHRHNSOVRnT2pod2o2Q0VVeXluRzRqZDlkaTlxc2plQWlaeXFqcmc4ZmdvdmhPekRRSHNMWjJKMHZQbFhrUkxBdlR4d0dUdFQtVXhDekdDZjhXSUtLMmQ0Nkl2aS1OYjEwamdQWnpsNGxqS3lhLXNxNmJfYk1HYndDaUo0cm5aVzRsVE5vZw?oc=5",
+   "img": "",
+   "ts": "2026-12-01T06:07:00+00:00"
+  },
+  {
+   "club": null,
+   "league": "DFB-Pokal",
+   "tag": "News",
+   "title": "Wer überträgt VfB Stuttgart gegen Dynamo Dresden heute live im Free-TV & Stream?",
+   "summary": "Vorjahresfinalist gegen Zweitligisten: Im Achtelfinale des DFB-Pokals empfängt der VfB Stuttgart Dynamo Dresden. Wo ihr die Partie heute live im TV und Stream verfolgen könnt, erfahrt ihr hier.",
+   "source": "Kicker",
+   "url": "https://www.kicker.de/wer-uebertraegt-vfb-stuttgart-gegen-dynamo-dresden-heute-live-im-free-tv-stream-1276534/artikel#omrss",
+   "img": "",
+   "ts": "2026-12-01T06:00:00+00:00"
+  },
+  {
+   "club": null,
+   "league": "Bundesliga",
+   "tag": "News",
+   "title": "TV-Rechte: ARD und ZDF bedauern Verlust der Bundesliga",
+   "summary": "Ab der Saison 2027/28 laufen nur noch sieben Spiele der Frauen-Bundesliga live im Free-TV statt bislang 32. Warum die ARD und das ZDF trotzdem weiter auf Frauenfußball setzen.",
+   "source": "Kicker",
+   "url": "https://www.kicker.de/tv-rechte-ard-und-zdf-bedauern-verlust-der-bundesliga-1276713/artikel#omrss",
+   "img": "",
+   "ts": "2026-12-01T05:26:19+00:00"
+  },
+  {
+   "club": null,
+   "league": "DFB-Pokal",
+   "tag": "News",
+   "title": "Wer überträgt FC Bayern München gegen Hertha BSC live im TV & Stream?",
+   "summary": "Der FC Bayern München empfängt im DFB-Pokal-Achtelfinale Zweitliga-Tabellenführer Hertha BSC. Wo ihr die Partie heute live im TV und Stream verfolgen könnt, erfahrt ihr hier.",
+   "source": "Kicker",
+   "url": "https://www.kicker.de/wer-uebertraegt-fc-bayern-muenchen-gegen-hertha-bsc-live-im-tv-stream-1276521/artikel#omrss",
+   "img": "",
+   "ts": "2026-12-01T05:00:00+00:00"
+  },
+  {
+   "club": "BVB",
+   "league": null,
+   "tag": "Gerücht",
+   "title": "Drohender Abgang von Serhou Guirassy: BVB beobachtet angeblich Shootingstar aus der Serie A",
+   "summary": "Gemeldet von SPOX.com",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQaUZDa3hMbGR5Q2xRQ2wyVXZpVUxHN2t5N0NoX0tGeGVMcko1ZHpWMl9udG1aSW4zY2toREdOM21wOXk1RjF3WFR4OXRfS2x1aEc0eFFiYjlDVTB3VktROXg1RF9WY1VEeVRGaHJyVklqemVmSXpXS3dianBBcTVJZURhM2ljUXQxRXpuUlp6LXZfc01Rem9DYzNGT05iNWl2c1VxRHp5a3M4SG5LNUQzZHNucVBndmxlYW53WnJnbTNHQWV2S2tZeGsySHdwNk5FR3pKOXRjVUZQOVhBNmNkUGl2SHlpbkJjMW9mcjdkV2VxS1RlNm1uMl9EM3NTanJaUHg2Tl9aMzhab3p6cFZrc2RB?oc=5",
+   "img": "",
+   "ts": "2026-12-01T04:25:40+00:00"
+  },
+  {
+   "club": null,
+   "league": "3. Liga",
+   "tag": "Transfer",
+   "title": "Manchester United mit überraschender Transferoption für die Offensive",
+   "summary": "Gemeldet von fussballdaten.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVGxINTFhaFVYbk5oaFpkTjdlR2U2b0xQcmlaSTMxWE9ZOUo2alZMZ2JHZEdKZF8yZm9DZFE4MzlndmZTZnRXY0NwR0tPeDJVWlRuWmFNUWUyLWFUMGxJYlBnX1R6VllVWEszYmlSVWRxWlNTbWhWUmVOVGxMYWpKWDhzS05YbkVpRjljMjZRdGRHd1RGWE1oQw?oc=5",
+   "img": "",
+   "ts": "2026-11-30T22:15:00+00:00"
+  },
+  {
+   "club": "HSV",
+   "league": null,
+   "tag": "Transfer",
+   "title": "Transferzeugnis: Zweimal Note 5 für den HSV",
+   "summary": "Gemeldet von Fussball Transfers",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdzhieXVNeW1DaWo1TVdOUEZOc3p6QUtwU1czaUVRYVFYR21UY2U4N3lKalJyTXMxLXh6ajg1MS0yeWJHa0tkQ01zbmlRYkpIZlI1TW9WcDhNcjlSSkpmTnQzNUhDcGpoZ3dScGUzUF9HSExfUlkzWVFoczFWaVJacVV2SmR3OTBlY3MtMzBMbWhyUFZzSEp0TjZuV0toWVU?oc=5",
+   "img": "",
+   "ts": "2026-11-30T22:03:00+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Gerücht",
+   "title": "Transfer Update - alle Wechsel & Gerüchte im Überblick",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYS1obVBINFNfS25LaDVuVUtFbjBsZ1B1Tnd4WmZ1VWpYcC1qTWV0RndyTlo4Rml3V0hmSDZkTWZlcld1eUM2YU5WQjJkenAzQTNlSmtub2dsbEN6NkFFTzluWTBxNDhLYjB6dFlpVUV6MWxPaWlBSktfM1Q5ZGtYdkltOUFZcVIyckl5N2JSOA?oc=5",
+   "img": "",
+   "ts": "2026-11-30T21:50:00+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Gerücht",
+   "title": "Transfer Update - alle Wechsel & Gerüchte im Überblick",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZGMtU2ZzMjd3dTYzeHBNMDlabXFENmtUQ0pYUHluN1dCMTVNQzduUmRTSFRxUFl1c3ltVFNlcnFCd0N4ZWd3TjNWMWw0YVByTEFvOXBzNmM4Vk5rZjk3U1UzLXdTZ2xfc1NJS0Y4c2xHUjJoVDhUeFktNHBWZ1BSZnRYLTU3cHBaUGlnX0V6aw?oc=5",
+   "img": "",
+   "ts": "2026-11-30T21:50:00+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Gerücht",
+   "title": "Transfer Update - alle Wechsel & Gerüchte im Überblick",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTDZMcVNZVVA4RWs5VlBBR1l3UUp4QzZmdzgwaHFOalE4dnd2TVROV0hEQUZWT0hlQXJDVVpXaG42ZzFQRUpzSE1BZ2daRWVXRUk5ckdtSVZIQXo1YjExSERuOGtBWExodmF1MjE3MWdWc2NvdVl6aEk2LWtJQ2djd3NYaEFhTDBKbFJfQnNSZw?oc=5",
+   "img": "",
+   "ts": "2026-11-30T21:50:00+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Gerücht",
+   "title": "Transfer Update - alle Wechsel & Gerüchte im Überblick",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTEM5TWxPbW1heVh6QjB2S3Q2VUdwNEFjekZvQWJSMUxWUnJ1QmZYdUUzLXpYRlc1aEhTaFRUb1dTeENZU0ZpSm5iN0xXczQwUmhncnpyR2pjeUFXdGt3V2NFYXVxcFFJZVplcWJpMnY1VXUzTDMxclYzRDNReWpnT29ndnhrcHRYSUs3WWs1aw?oc=5",
+   "img": "",
+   "ts": "2026-11-30T21:50:00+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Gerücht",
+   "title": "Transfer Update - alle Wechsel & Gerüchte im Überblick",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX1BYcXVaa25YUGlKdVR6VWtCN2U1UEQ3bEI5bmktMjhlN2g0d2tzWC1USU50M3VYbmNlTUpaQXl4LWlSX3RxTDVRQnVNNGRNaHQyRDZpeDdPMVloM0JKNmdqQmRBWTlxejQzQ19fRm5WOUtybmsyNkw4Z2xXSDlIZXF4bjZNaUNnZTVhTWdCTS0tYXc?oc=5",
+   "img": "",
+   "ts": "2026-11-30T21:50:00+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Transfer",
+   "title": "Glanzparade – die Show mit Buschmann, Fuss und Wagner #197",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQalM5Q1lTc2p0Zlg3RU1NbnRYX2RLXzJWbVptb0pyZXRDVUhvM2lWMEc1QnhGV2N3S3BuTW8xQ3ljXy1GTU5NdDBHekFQR0wycjVVMjZqWGhKdTNCSjdadlp6VTJVLTVsU2lqTXhyNHVkQXhETkdnbXVyY1l6RVRQZzh3Vl83UnZXWXNRY3g0WXBzOW9lN0laa0dhU0RKeGpjMWttSm53bjYyTEk?oc=5",
+   "img": "",
+   "ts": "2026-11-30T21:44:00+00:00"
+  },
+  {
+   "club": null,
+   "league": "3. Liga",
+   "tag": "Transfer",
+   "title": "West Ham will ihn von der Gehaltsliste streichen: So billig wird Niclas Füllkrug für Werder Bremen",
+   "summary": "Gemeldet von Tribuna.com",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMGxUUFQtZnBhVU5ybmlrWmgydVlGRmlGODgzSWR5VVByVlhIYVZJeTdIUndXWWh0X0FUdDdQREFKUEFkN0pneDRNZ04xMnVzMHh6Q2Q4Q3R5eGdvWDNycldxc1drLWx3SkNxX1lzNzUzSUkycEM2VHR1T0FOM2ZkZTRCNDNubjRYTURiU09ra0RNQVVQNWRzaGN1djhQVUxscURqak9md1RwVHNtX3RDN2VfY0ZQZEpvWUc0aE95M1ZoT1M4MXlqWFdteF9mQdIBzgFBVV95cUxNMGxUUFQtZnBhVU5ybmlrWmgydVlGRmlGODgzSWR5VVByVlhIYVZJeTdIUndXWWh0X0FUdDdQREFKUEFkN0pneDRNZ04xMnVzMHh6Q2Q4Q3R5eGdvWDNycldxc1drLWx3SkNxX1lzNzUzSUkycEM2VHR1T0FOM2ZkZTRCNDNubjRYTURiU09ra0RNQVVQNWRzaGN1djhQVUxscURqak9md1RwVHNtX3RDN2VfY0ZQZEpvWUc0aE95M1ZoT1M4MXlqWFdteF9mQQ?oc=5",
+   "img": "",
+   "ts": "2026-11-30T21:36:00+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Transfer",
+   "title": "Mainz 05 erzielt Rekordumsatz: Conference League sorgt für Millionenplus",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeC1XY2Z2ZndiTlJyTFkzaFd6Xzd0T1BxdG80VGpZTWllQXIweG91MDF0UlBrMUdMNTVSWEJPVW91azduSE4zekN1THhsNG9oeXFfNWpXU0gxcjRZSDZMSmhZaHNxckhqRXRtS1dabFBCRmEtcnFFRmd3aVNSbTdKY3dqTUdhT3lHVkxDTGo0VUpORkRHTXNZakI2YmhWTGY5ai05cWUtWFRWM2lmNXhTVVV1eGw5ZTVoekQzQkliSXI3NFU?oc=5",
+   "img": "",
+   "ts": "2026-11-30T21:14:00+00:00"
+  },
+  {
+   "club": "BVB",
+   "league": null,
+   "tag": "Transfer",
+   "title": "Niko Kovac [Trainer] - Borussia Dortmund - Forum | Seite 872",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM2x3ZnhxR3F6dWJDazBPb2FmOExLNEE4UGNrWHIxRU44dXQ3MTFJSlgyZXpEdHo1R1hsOTJBSjhCTGJsdHd1RHNyQnRKM2MxR0ctaEFFMXJTN3F5Y0s0a1lnaVlKZXYxZTBneGE0NlAyYVRpLTJlRWJueGhQODBSX01HTVl0MkpKX3ZzUWJIbUZlQnFJZnZmUHpTT0VYUQ?oc=5",
+   "img": "",
+   "ts": "2026-11-30T21:09:00+00:00"
+  },
+  {
+   "club": null,
+   "league": "3. Liga",
+   "tag": "Transfer",
+   "title": "Geheimer Wunschspieler im Visier: An diesem unbekannten Transfer arbeitet Bayern hinter den Kulissen",
+   "summary": "Gemeldet von Tribuna.com",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeDQ5Z2pxNDUxSG1RQUpKcnQ0ZTNualo4VEg2STdiOURTNkFRU0dvdGRteW02MTVUajRHb29DU2xhRDdEMElzRE4xbmhUakJUWFQxcGNBVkR0MFpmT2MtN1lZRmJQZk1mNDlZSDBIQzRlMXdmdUdUeTF6aTRpbDgzZDZwNFJaN08zMEppZThoM0JIMXFYeTBkMEg0LUxzZ21PazdSVERjbkRFRkUzTGpxZG9VLUNRaXdkc2VjbjA0UmlRVHJFV0poT2J0NE5oQdIBzgFBVV95cUxNeDQ5Z2pxNDUxSG1RQUpKcnQ0ZTNualo4VEg2STdiOURTNkFRU0dvdGRteW02MTVUajRHb29DU2xhRDdEMElzRE4xbmhUakJUWFQxcGNBVkR0MFpmT2MtN1lZRmJQZk1mNDlZSDBIQzRlMXdmdUdUeTF6aTRpbDgzZDZwNFJaN08zMEppZThoM0JIMXFYeTBkMEg0LUxzZ21PazdSVERjbkRFRkUzTGpxZG9VLUNRaXdkc2VjbjA0UmlRVHJFV0poT2J0NE5oQQ?oc=5",
+   "img": "",
+   "ts": "2026-11-30T21:08:00+00:00"
+  },
+  {
+   "club": null,
+   "league": "Bundesliga",
+   "tag": "News",
+   "title": "Thorups Warnung an die Spieler: \"Dann kriegst du Probleme\"",
+   "summary": "Der Däne Jess Thorup ist neuer Trainer von Union Berlin. Bei seiner Vorstellung hat er ein klares Bild von sich als Coach gezeichnet und den Spielern klare Grenzen gesteckt.",
+   "source": "Kicker",
+   "url": "https://www.kicker.de/thorups-warnung-an-die-spieler-dann-kriegst-du-probleme-1276681/video#omrss",
+   "img": "",
+   "ts": "2026-11-30T21:03:50+00:00"
+  },
+  {
+   "club": "BVB",
+   "league": "2. Bundesliga",
+   "tag": "Transfer",
+   "title": "Als der BVB sein Stadion verkaufte…",
+   "summary": "Gemeldet von fussballdaten.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBlODZKM1JlQ2hhb1R0cVhRb25VdWFmczYzc0NxeTZCU19rNndzc0FJUm4xTUlHNHhkTjduUV9NU2NsZDhETndnZm40aG1Kd1FFb0h0VEFXWmN6YTdESmRTSHV4UjdaWDBOcnRnR05wMXRGQWNOYU5Wbg?oc=5",
+   "img": "",
+   "ts": "2026-11-30T21:00:00+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Transfer",
+   "title": "Jamal Musiala droht beim FC Bayern Ausfall bis in den Februar 2027",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSzVSMlJmNVVCRndUaUVzajN5MWh5Ti1FWDZ3bW5SQmJ6WjQ3b1ZTWXVMZ3p1ODZVMFp1MjkwU0ZreTdaTHZIUUY0YW4tbVBpblVJdkZXc2wwLTF0MnEzWUJfWkN1cVdHUnRmbFZwZmFLUV9ZQkRCNVFQTVhDcGphZHo3aGZ2bDBuN2ptQUFIaTNzcEgyR1ZBQUFCZDZMZk9FY2VKeHdnMkx0Nl9uazB4blExUzh5NEQ0WjF3?oc=5",
+   "img": "",
+   "ts": "2026-11-30T20:49:00+00:00"
+  },
+  {
+   "club": null,
+   "league": "Bundesliga",
+   "tag": "Transfer",
+   "title": "Bundesliga Top 5 Saves | Matchday 11 | 2026/27",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CdS1OQUdlYmVnbk1LaFpDVWdaQmRyR2tVQ1g5VVhRX3AwYkU5TTZHbmZBZ2F0b3pRRHJKZWQ3SER1NDRpbkQzN2x5SjZ1bnB0VWJJNHRkeEJyOU0?oc=5",
+   "img": "",
+   "ts": "2026-11-30T20:35:28+00:00"
+  },
+  {
+   "club": null,
+   "league": "Bundesliga",
+   "tag": "Transfer",
+   "title": "Patrick Schick - All Bundesliga Goals This Season So Far",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ueG1QOWtDdzBvSHg4d0JwTVlhNldxeVl6dVBndzMxLWNfSjVNejBqX04ybFNzSE9maDhKQS12WnlCNU1WYmc0X19YNUY1RFZ6NnlGbGF0SGFfVHM?oc=5",
+   "img": "",
+   "ts": "2026-11-30T20:35:27+00:00"
+  },
+  {
+   "club": null,
+   "league": "Bundesliga",
+   "tag": "Transfer",
+   "title": "Bundesliga Top 5 Goals | Matchday 11 | 2026/27",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hVkNlNGxscWM3b3l4MDlESjJweTcwMkMzNEpNNzg3d1EwLVNZWDN4TDBpZDVfbUNjTWR0Q190RVltVlhJRi10QzFhc1Y5ZlZiZ25HYW5FQ0o0VG8?oc=5",
+   "img": "",
+   "ts": "2026-11-30T20:35:27+00:00"
+  },
+  {
+   "club": null,
+   "league": "Bundesliga",
+   "tag": "Transfer",
+   "title": "Leipzig holt späten Punkt: Freiburg verpasst Sprung an die Spitze | Bundesliga Highlights von BILD",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3UnExcWZIdW11RVZjeUQ2U1o3MklOcXZGZWh3YXRXTTJuTURxVEd3M3NrMFNtYWprdzlJSC0zTkZ1aENpeVZ4dmlKU1A0WDZ2UFA3Y0VVdnVZTm8?oc=5",
+   "img": "",
+   "ts": "2026-11-30T20:35:25+00:00"
+  },
+  {
+   "club": null,
+   "league": "Bundesliga",
+   "tag": "Transfer",
+   "title": "Ebnoutalib sichert Frankfurt Punkt in Stuttgart | Bundesliga Highlights von BILD",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3RnpZOHNyNExBZmZpVTRuOHozYkZBSm5RNG5PWlFnTjRRMzUyM3hRejhLZVRjYmx0N0VQY0tkc0VmRVpnekVNYmpKRGRMaDdoQ05qTjNkajJidzQ?oc=5",
+   "img": "",
+   "ts": "2026-11-30T20:35:24+00:00"
+  },
+  {
+   "club": "BVB",
+   "league": null,
+   "tag": "Transfer",
+   "title": "BVB an Monza-Knipser dran! Füllkrug-Wechsel | Transfer Update XXL",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQW53SFhKSlNDLS1Ua2IxRlMza05tMmtVbnlkNXppLW1ReDJVNGpvdEVnM1Vic3laTVlvcGZaSU44RE5MemxZU2xJVEFBa0lFRUdhWGxrcE1LWkVlWWM1blpUUGlGQzdMM2lfd2NOUm9ESC1rZXEyLVV1NzI3XzdIZnh5R3FNazRKbmc4dHBTTm4wRjh2cmpYTENxOVdVV28xOEpRbkJQcmdMblVMejNCeFdQN0g4cG8?oc=5",
+   "img": "",
+   "ts": "2026-11-30T20:10:00+00:00"
+  },
+  {
+   "club": null,
+   "league": "Bundesliga",
+   "tag": "News",
+   "title": "Dank Conference League: Mainz 05 meldet Rekordumsatz",
+   "summary": "Auf der Mitgliederversammlung am Montagabend vermeldet Mainz 05 bei den Einnahmen eine Bestmarke. Der Gewinn 2025/26 bewegt sich knapp oberhalb der schwarzen Null.",
+   "source": "Kicker",
+   "url": "https://www.kicker.de/dank-conference-league-mainz-05-meldet-rekordumsatz-1276658/artikel#omrss",
+   "img": "",
+   "ts": "2026-11-30T20:08:44+00:00"
+  },
+  {
+   "club": "BVB",
+   "league": null,
+   "tag": "Transfer",
+   "title": "Niko Kovac [Trainer] - Borussia Dortmund - Forum | Seite 871",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV2s4ZmtwTEZKYkhTaFBiUW5nOXBITkVSM1RJTjdyN1ZqN3BEdWtnRXliclUwNmNiVS1YaURiYTRFMVJPR0ZSX3lfdklEOEhjdzRjY1VnSUMtTEJJSGlMX05OOGNXTWVWQTZNQjA5VzUyWTQ3N1IzcWI4VGpZLTF2aTVaX0IyM3BDX05HMHh0T0JuNVQ2S1pXRmpNSEIwQQ?oc=5",
+   "img": "",
+   "ts": "2026-11-30T19:51:00+00:00"
+  },
+  {
+   "club": null,
+   "league": "Bundesliga",
+   "tag": "News",
+   "title": "Hoffenheimer Nickerchen und Nackenschläge",
+   "summary": "Die TSG Hoffenheim kassiert in nur 40 Minuten vier Gegentore, verliert das Spiel und einen weiteren Verteidiger. So kämpft Trainer Christian Ilzer gegen die Unwägbarkeiten und die drohende Krise an.",
+   "source": "Kicker",
+   "url": "https://www.kicker.de/hoffenheimer-nickerchen-und-nackenschlaege-1276511/artikel#omrss",
+   "img": "",
+   "ts": "2026-11-30T19:33:17+00:00"
+  },
+  {
+   "club": null,
+   "league": "3. Liga",
+   "tag": "Transfer",
+   "title": "Tippspiel 3. Liga 12. Spieltag - Bor. Mönchengladbach - Forum | Seite 1",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSGJzdndWWDVBVWFOa0J0UXgwMkFVRkItbDNtcGhLTmZVU1NrRWQ1YlB0di1WY0VPVnFDbk0wOGl1NXdOLXpaalR4emdCc21jSzE5M3J4RllkcXRqblZPM2oxd3JpUS1xb0stUFpyUUFwaTdWbWs1WG4xakVIdVNwejNHSWxjbFhndHZVVi1jWUhmMzA4?oc=5",
+   "img": "",
+   "ts": "2026-11-30T19:29:00+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Gerücht",
+   "title": "#0042 - Pokal-Prognose uncut! Kegelt Hertha die Bayern raus?",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSGM1WXZWbkU3VjdCSkVHZVhJMU51N1gwa0x6dmVVODB2WmJNcEJhckRJdEREMjQxXzBZMHYtbDNtYjZoNzl1ZWFOYlo1bGo3cFZ5a1JnejFXZm90dWxvTVczNUZjYnMtNG9HZmJPODI0dFhyRGdKTGpJbzNHclZOcURGSDZUbXUwYXZWS2pPOUFSZ1JSSkhJT3Izcy1XNnJUSVlNMWFNa2xSVUtB?oc=5",
+   "img": "",
+   "ts": "2026-11-30T19:18:00+00:00"
+  },
+  {
+   "club": "BVB",
+   "league": null,
+   "tag": "Transfer",
+   "title": "„Sky“: BVB beobachtet Monza-Stürmer Varela – Nur Malen in Serie A mit mehr Toren",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc3BVUjdiaTFlbjVhLVpSRHZjSE9XN1J5MWNaV1pkWFZPYVVNYmxKQTJLSkk5QWdIbGFTT2NzbnctM1QzZ0M5ZXhuNlpiQm5wRnB2NGxTXzQ3X1o2UmM5NHkxZUdOcVctcGNjSDFsNHVjTjdZLXlBOHpVYk9ZQVUyLXFXUXM4NmJmdFJMMzdJRERXTktMWkNJd3k1X0doRDVHb0puOUZfMTlpaDc4SDRKT1hrbHQ1OGdDeUNCS0I0eWlET2d6MlE?oc=5",
+   "img": "",
+   "ts": "2026-11-30T19:11:00+00:00"
+  },
+  {
+   "club": "BVB",
+   "league": null,
+   "tag": "Transfer",
+   "title": "„Sky“: BVB beobachtet Monza-Stürmer Varela – Nur Malen in Serie A mit mehr Toren - News-Forum - Forum | Seite 1",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZHpCNFZ6bUtnRF9DVS1NSDAxLTBobjNGS09hTjhSZno5SV9mRjlJWHhPRHQtbndjUGE5UXVXR01BbFduSWEyTEJRRlpFNUl4VmJjXzJHNEZXTEhuNVNLTmNqVkZuamowYlVMenlkMjg5dG92bHpKMlAzRjN6WnFoejhzeV90WEhIeHNtYzUzOHF6WHgxaHpPNzVueVRTRDd1X0dQdnlqUmxIcV9vV3dobTJIMTRSRlhrV0hCYWtFd3dBQzEtcjJoTUFHQXpWZ3NUZjlBNEM4OEpmcHI1?oc=5",
+   "img": "",
+   "ts": "2026-11-30T19:11:00+00:00"
+  },
+  {
+   "club": null,
+   "league": "Bundesliga",
+   "tag": "Gerücht",
+   "title": "Die 2 Bundesliga 2026/2027 Was wird sie bringen? - Karlsruher SC - Forum | Seite 47",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaUZTVWlqV1ZqVEphNFE1a18wR0lucjlnRWlPRmlxdTdzVmZ1dlhIRmdNVWE4cEY4d1hBTlFoU3JtbTNVRFNTakxkOFE3ZkFRTDYwUmtfalJWdWZjWmdtS0FYVThKM3dTQ1NzWlpsc3R0ekd1NXQycXo3ckRvMVFEZ2piWWxfQlpnUVVTWF9qX2Z6M3VBcHpHa185aWZXWm9RZWhlcktmdzMzLVhjMkd1bWxITktTZzB0Rnc?oc=5",
+   "img": "",
+   "ts": "2026-11-30T18:27:00+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Transfer",
+   "title": "Infos zur Jobsicherheit von Miron Muslic und Edin Dzeko beim FC Schalke 04",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHNsaWFfcWJDWW16a1BMTmtZVDY1TV9XTUR4NXhsVnJaVFU4YXRFS3NhNzlpRWtnREw4a0I4NWJza1J2NDMzZGZZUzN0Smk2SlRoeVc0Z09Fa2gxVDRiSlVyckF4MlV3ZElXM052Wmc1UXRmSkNCemxVMEFCM085ZDNnSXloSXEyNDlqUERmYVlQeHZSaEVUOU1Gam1ucEdKSGNTdVhmZU1FUExyNENqRDRnMVdxWm1Vbmh2RFBqZTc2TDZlYlE?oc=5",
+   "img": "",
+   "ts": "2026-11-30T18:23:00+00:00"
+  },
+  {
+   "club": "BVB",
+   "league": "Bundesliga",
+   "tag": "News",
+   "title": "Eine vielschichtige BVB-Niederlage mit Folgen: Was in dieser Woche auf dem Spiel steht",
+   "summary": "Die Aufarbeitung der ersten Liganiederlage von Borussia Dortmund ist kompliziert, denn allein mit Schiedsrichterkritik ist sie nicht zu erklären. Nun wartet auf den Klub eine ganz sensible Woche, die bereits über die Wer",
+   "source": "Kicker",
+   "url": "https://www.kicker.de/eine-vielschichtige-bvb-niederlage-mit-folgen-was-in-dieser-woche-auf-dem-spiel-steht-1276446/artikel#omrss",
+   "img": "",
+   "ts": "2026-11-30T18:19:40+00:00"
+  },
+  {
+   "club": "BVB",
+   "league": null,
+   "tag": "Transfer",
+   "title": "Unsere aktuelle sportliche Situation - Borussia Dortmund - Forum | Seite 3711",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQVlzMlRfbWhhc2pSRjlfNmFNbG00RlJmMk45ckVVeXItTFd1eERnMnJtdU4wRXhIUkxvZTNmU05aOUdkRzVBSjFoemY0V2tEQWJvNkYxal9qeU5QSWh1dTctRE5ZTGEwcTNVc0dYaW1Qam1fSmpEajFFUGhYcmpfMGl6a2ZicWNhRXoyYUdJY0E4T1JDbXllXzVuZllrUGx1N2c1bm44QWk2U09h?oc=5",
+   "img": "",
+   "ts": "2026-11-30T18:19:00+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Transfer",
+   "title": "Bayer Leverkusen verlängert Vertrag mit Ibrahim Maza bis 2031",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbFhqN0dhNWY2SHZDT0piYlJZSXJwSXVDODY4RFdxYUpvaTlvdTBtWUdOaDN3OTNhODdfcUI3OW1BWlh6MklxU0dQTXZGdVFnMnp5NC12WWlaT0JXZlNjRjhrOUVFaVZaeFI4YkJCNDE5NFc5X2tCX0NoSXlvbHNweERDMGhjb21kMDI2RHRFN3d4NkIxbDIxNHAxc1hSd3hKYUVhNkp0M3B1TnlmZ0NtMnBlTmRPQQ?oc=5",
+   "img": "",
+   "ts": "2026-11-30T18:14:00+00:00"
+  },
+  {
+   "club": null,
+   "league": "2. Bundesliga",
+   "tag": "Transfer",
+   "title": "Liveticker Dessau-Roßlauer HV 2006 - TuSEM Essen | 13. Spieltag, 2. Bundesliga 2026/2027",
+   "summary": "Gemeldet von sport.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTJqN2RrcWhPeXB5TWM1WDFTRmRfOUFwUC1hQ2FBZEhaMW9EUjZwRDhLejRYUm5McmtkVzZIWDN0MmtNYWFydzlKcHZ3ZUdwaXNPVXEyZjdfRjZHWlN3VGNuN0M3SGVhbGdqNHA4Wk1GNl9sRUE2QXgzNWpZMWFUc2R0M2VmWTFzQmlqTkxKOHNiX2pRTnA4MVhrQnBfWk1JQjRuczVUcWw0TWs?oc=5",
+   "img": "",
+   "ts": "2026-11-30T18:11:50+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Transfer",
+   "title": "Werder Bremen arbeitet an Fest-Verpflichtung von Niclas Füllkrug",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQellwTGVZU1ExM3lIWE1qT1Y4M1cwOW5leVV6RzBiVG9oYkJJaHlud1dhaGdOT0VUTHBaeG51UkNlMTgyOVJ1MW0wQmo2SnptLTNWX3VOSkZHVjAzZ1J5enA0WEtUUlFYMlBkekIxazVfQlVSM0JYQTVOcVJBSWg4SW02czVTOWJ1V2U3bnc4Z3VYcXpWQVNjQm5hb25yTm9aVjdVb28zVXlNRTVQNG9IckM1MUd1NkMybFE?oc=5",
+   "img": "",
+   "ts": "2026-11-30T18:10:00+00:00"
+  },
+  {
+   "club": null,
+   "league": "2. Bundesliga",
+   "tag": "Transfer",
+   "title": "Nicolo Tresoldi bleibt für den FC Bayern im Winter eine Option - Sky",
+   "summary": "Gemeldet von Tribuna.com",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR29TdmZnUk8zYWRNaVRtZ1BYSHNnOW52UE9Wb0VzWTNNQk5YMElMZDVob3gxaWpVaFlRQzJoWnZFa1JWVWhoWmt6OEF6UzVlSWl6QUZhWXVGV0JDS2NqUUJodm1EeHVQX2hoX0MxWW5oTjF4SzhRUjVEd1BWUHZEd014a0dvd0NRdjdaMUU4Mjd6NHF3M2x3U0c2WFZhV3gzNDl6MWthVVVkSzkwUGFr0gGvAUFVX3lxTE9Hb1N2ZmdSTzNhZE1pVG1nUFhIc2c5bnZQT1ZvRXNZM01CTlgwSUxkNWhveDFpalVoWVFDMmhadkVrUlZVaGhaa3o4QXpTNWVJaXpBRmFZdUZXQkNLY2pRQmh2bUR4dVBfaGhfQzFZbmhOMXhLOFFSNUR3UFZQdkR3TXhrR293Q1F2N1oxRTgyN3o0cXczbHdTRzZYVmFXeDM0OXoxa2FVVWRLOTBQYWs?oc=5",
+   "img": "",
+   "ts": "2026-11-30T18:07:00+00:00"
+  },
+  {
+   "club": "BVB",
+   "league": null,
+   "tag": "Transfer",
+   "title": "FC Arsenal diskutiert Leih-Abbruch von Ethan Nwaneri bei Borussia Dortmund",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdVN1Tm0yZzhDTTVhN281VjNQY0lfdVRXVXBXM0RzcXpXdEJpUThuQl84QU1XcWljaHVkR29lMWFTWVZwb1RROTVCN240eThHZXNOMEJLc1l5cDQyaENjbVZoVmYxa2Q1YnZnSk1pTkM5ZjY3THVGYlpEcndjNXZQenotOW9SWHQ1SlhOLU5uOEcwVzduR2pmYWNDLVhHU0lWTGdNOHZtRVBBbVhyRVpDcHdIM1RXS2lnWnM3clBBSVowMUM3QUE?oc=5",
+   "img": "",
+   "ts": "2026-11-30T18:05:00+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Transfer",
+   "title": "Bayern bangt um Musiala: Ausfall droht länger als gedacht zu werden",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTXExVllMb0hhYkwzSVQwOTZQUkxXN3llVExrS3ZINzZYU3c3OVpLTFZodEdSUjUtUkt5NDhuMGItQmpuN1ZNOFpGTTBjOUdJS3NMalp0S1h1bDZDU1pxbThGNjk4cXpHVVZIdHhweEhQZ1hpUVFXQVNTTzhFY1pwZHc0cndnU1NqUkNhTC11RDlhU0RraTV0dE1XMXN0S2hFZWxiUXkzdXFkNkswRFd5c2ZLZFRaSTk1Z0JYUg?oc=5",
+   "img": "",
+   "ts": "2026-11-30T17:50:00+00:00"
+  },
+  {
+   "club": "HSV",
+   "league": null,
+   "tag": "Transfer",
+   "title": "Geld, Laufzeit, Klauseln: Was wirklich im besonderen Vuskovic-Vertrag steht",
+   "summary": "Gemeldet von 90min.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaTBhN0ZJY3I3VmtnT1NobTBFaTliMmF3X3NlVXNkdXZQVFg1U1NxalV2eVV2dmVMWXFITFlBRmxUV05NUS14dHA5eklrSzJ3Mk1kLVktV1VmWDNDOEVNVmh2bnZlckdYN2xNa0RWRnVUZXBjZHZHMWR4ZnFIdWdsbHBKOVNCZHhKcGJLTHN4ZnZiNXNfeEVFNA?oc=5",
+   "img": "",
+   "ts": "2026-11-30T17:47:33+00:00"
+  },
+  {
+   "club": null,
+   "league": "Bundesliga",
+   "tag": "News",
+   "title": "Herthas Adewumi: Im Eins-gegen-eins zum Eckpfeiler",
+   "summary": "Am Dienstag gastiert Hertha BSC im Achtelfinale des DFB-Pokals beim FC Bayern München. Dabei setzt Trainer Stefan Leitl auch auf die zuletzt so überzeugende Offensive und damit auch auf  Oluwaseun Adewumi, der mittlerwei",
+   "source": "Kicker",
+   "url": "https://www.kicker.de/herthas-adewumi-im-eins-gegen-eins-zum-eckpfeiler-1276538/artikel#omrss",
+   "img": "",
+   "ts": "2026-11-30T17:45:44+00:00"
+  },
+  {
+   "club": "BVB",
+   "league": null,
+   "tag": "Transfer",
+   "title": "BVB prüft Guirassy-Alternative – erster Kontakt zu Monzas Torjäger",
+   "summary": "Gemeldet von n-tv.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWkMtZl9fTDI3WEIwd3ZXLUZpTjdTYWZ5Ukp3aVBFbkVDUkx6YUNVT0VBMmtMZGxCdDY3VFZDUmhpdUloV2QxZ2FnRUVOdTlMNHYxeGkwM2t5bUE3VUU5bXZPMWpDWGFXd1FLRFpEZnRlaHRKSDFMdVNWZW0yUkRzS19LMFlPWnp5X2NYWnRlN3E5OFRvc2VhVjFfSzlJc3NCUkdXZmkzeDhLT1hDZHRvVTFBS0hCUk1Kd2s1NW1fTkhTbnVoeEoteGNQU2VhZmFXaE1VV3A5UHN2NG1iU0x4d2pKRQ?oc=5",
+   "img": "",
+   "ts": "2026-11-30T17:45:00+00:00"
+  },
+  {
+   "club": "BVB",
+   "league": null,
+   "tag": "Gerücht",
+   "title": "Beim BVB nur Joker – holt Arsenal Nwaneri im Winter zurück?",
+   "summary": "Gemeldet von n-tv.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNVZPZ3R2QWtwTFE1YnNSUE1EMVVyQXE5LWNHOERQSC1QLXIzXzRHUmlLdnJlUHJiREZNVUVfN0NNWUdNMnJ4ZUVIbk5KSzRDRE9DNmNreEx6NncyOFNYZXNpOFRoNlAyMHllNjJ0X253ZTc3cVBDRkF6NWhPUjNhZDNtVFZpMkwtZXVLbko0TnVocGUtakVhTnh4TUZtdXc1QlhzQ281UGcyR2hQZFNoaXBzdk9SaWhmMURCaXJFVmJVVG8xcVBjNllFT196YzZXNHNqMmJVYTlvRUEtU2dKT0VYSFc3SnhMelhLeVp5cTlOa0c4LVE?oc=5",
+   "img": "",
+   "ts": "2026-11-30T17:45:00+00:00"
+  },
+  {
+   "club": "HSV",
+   "league": null,
+   "tag": "Transfer",
+   "title": "Bayern-Einsatz löst Klausel aus – Vušković bleibt bis 2028 beim HSV",
+   "summary": "Gemeldet von n-tv.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQnFqVmNxajh0U3NpNnpONE9Ub0RUTVJ6NHV5N2EtVGF1dHlLQndpTmRjOE1nYlR0ZFhRR1ptX0VzZl9HSXZLeF9wUFd6a25GWmpCSU41UzBCZFNWbWpIV3pKQ3lNb21scTFOODNtUVlTQ2NyUlVSNV80enlybHo5aDRLSTVpUmVkN0pjVk02YlZWSFZ3aFNQRVNKU3lHcDZuVW5DWG8wMno1LXRzRW94VkFnVGpTV3hSY0txeDF6d01nOHZ1TTFMUkc3V0RXZEZjaFVaZ3huYnNvdXc0N3VzLWJFRGxRZw?oc=5",
+   "img": "",
+   "ts": "2026-11-30T17:45:00+00:00"
+  },
+  {
+   "club": "HSV",
+   "league": null,
+   "tag": "Transfer",
+   "title": "Nach Polzin soll auch der HSV-Sportdirektor verlängern",
+   "summary": "Gemeldet von n-tv.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWmJsZHJLRFZSbGxYejRWSUtqQkxVcTZVQVdHMGR6RmZ1MjRyMkJaV2RYck04Y1dYeXVqVnBHMnlocHJES0cxMGI3N2dVUGQ0cWNNcXNVZnBEa3lwTThabXlWeHNqRDJPOXMxNl9XczVKUExOYXl2WDRQMmpqVHpjQzcydE1fTWlmeVVoU3B4YmhTZlp5TkRjMWlMX0tOaHhPbVlnZTZlaHF5TmxkVnh1d1FpcnhkaUxBajZEZHExZ0RqdzBudlN5d2Mzdk5CWXdhVzZIcENid3owcmZBaXF0aFlmYlY?oc=5",
+   "img": "",
+   "ts": "2026-11-30T17:45:00+00:00"
+  },
+  {
+   "club": "FCN",
+   "league": null,
+   "tag": "Transfer",
+   "title": "Ibrahimović bleibt in Augsburg – im Sommer hat der FCA die Wahl",
+   "summary": "Gemeldet von n-tv.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbTljMmJfcnpjellMa3hqaFZob194WE5EeHVNZkVVSXdRN2VoczByYnlEeGJSSVN1SEhSM3d5bG5vTjgtU2VDRkR0a1dIVmxPa0dHazBXSEJYMlZOYWpyV0dGY1hVaHdwOW1Hd0V4UlVTOGZQQ0NrOXFOcEZBZ0tDWDFHZ3h6eG9CMldsVmpMU2ROR0hhbnBYYVFyNUh4dXRCTW5SbklUdDVJYWxrMlVsVUhzbEpQRUZVNnQ1bFdNMjlnemhrc3VfYlhieWNVNkctYW54STVtVDBEN0lnZG1ZaFdBTmlGNmdI?oc=5",
+   "img": "",
+   "ts": "2026-11-30T17:45:00+00:00"
+  },
+  {
+   "club": null,
+   "league": "Bundesliga",
+   "tag": "Gerücht",
+   "title": "Gouiri als Kane-Ersatz? Das ist dran am Bayern-Gerücht",
+   "summary": "Gemeldet von n-tv.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRm50TURhZUZObFcxWTl2Tk9Vc0ZoYlp6OVdGZzUyLWxibUp3Wk9pck0zZW9oQ2hrVmpDZGlpWU1SRnhsQlZKekcyYWNQM3piNjJDNURRR3g2RzNrSWVLOTdRMnd6NXBrRHZUZ21SX3djaE04X1c5VmcxNzFuNkRTUlhZNW5oRDVMTGpxQlZ5cWYza1J6eDRYSWxqb1k1VGhBZDRVMnJyR3ZGUWF5OERLcGRJdUZtRU1obERFRDVrY1cxZ1dGSUZnRlh0MjNIZENHLUJJeEVkNV9XMll4ekJRRU9yemFjS3NUMlV2d0g1blQwem8?oc=5",
+   "img": "",
+   "ts": "2026-11-30T17:45:00+00:00"
+  },
+  {
+   "club": null,
+   "league": "2. Bundesliga",
+   "tag": "Gerücht",
+   "title": "Wolfsburg ist an Binder dran – gibt Bayern sein Talent im Winter ab?",
+   "summary": "Gemeldet von n-tv.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZzlfMjhPMHFUNXh1NW1Jak1PMEotNEJvYk16VHRraWJ5SWRQNUNVb2JtZm45VWZRNkQ5Rno5ZDM1RG9DNUhac24xdWg4WTlBbWVwU2M3LVB3ajNNMVhFX0QwOEY5X01QenJBazJ3eWRsaldPUWJoSm5YZTg4ZGVCOUdhY3RMWUFFM3RaTWNwdmZjZGdieEMxRk5sT3pQYUgya0ttbDBLakZkeHVwZUZFRXJlS1YzREltUzh0V2l0VW1XSURCbWlpdWlDY2xKT3paUTFxMld3?oc=5",
+   "img": "",
+   "ts": "2026-11-30T17:45:00+00:00"
+  },
+  {
+   "club": null,
+   "league": "2. Bundesliga",
+   "tag": "Transfer",
+   "title": "Augsburg hat ein Hertha-Talent mit auslaufendem Vertrag im Blick",
+   "summary": "Gemeldet von n-tv.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZ25fZnplLUpXS3VVdEhaNURaUDA1bmN0RUNxcVdtT3l5S0E5cDB5aGZmc2Vkb2xjdF9YYmRJNGdWbmp0ckZOTjJpbXh1TktWazJaV0hSOXNtUURiN0VGd29qYWhHd2p6WlJsVWhpSXlhUVBBZDVxTGRfOV8wM1NfVHNPcFhGbTdSWXNob1V3Q1JjTmNqdmFWUEtMMHI4blQtb1NfR1U5c2pVRV9DQnJaem5jZTA4TkRINEY5WGIxb1hrdEhtdWprQy1HMkRXS25VWFR0b08tUjlxeC1uVzFfNy1R?oc=5",
+   "img": "",
+   "ts": "2026-11-30T17:45:00+00:00"
+  },
+  {
+   "club": null,
+   "league": "2. Bundesliga",
+   "tag": "Gerücht",
+   "title": "Interesse aus England – Matanović könnte Freiburg im Sommer verlassen",
+   "summary": "Gemeldet von n-tv.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZld1aUMzQS14TGpxMFhXbWVualFDTnR2TEM4cFRaam9XWlZqQkJqSFhTdkR0bFJveEM0Um1kZXJjclRmNmJXRHV6N1E5RUtvZG5jRUg5U1V2X3h5ZUxWMS10cFhSOERUdGp1UUR3R0t0M3NhZFI5NmVJSS1xR0JtVzRqSGE1SFJBVFlrZ0gzT2RrVHduc0dPaFh3bUF4VFViWDZVS3k3YXZnVEpOdWxyRU9aaEFPUGVCbXVQQ1ZfcHBpY0RfMzA2ZDMtR2JLdFc5SGo4NlZn?oc=5",
+   "img": "",
+   "ts": "2026-11-30T17:45:00+00:00"
+  },
+  {
+   "club": null,
+   "league": "2. Bundesliga",
+   "tag": "Transfer",
+   "title": "Wolfsburg macht bei US-Talent Wesseh Ernst",
+   "summary": "Gemeldet von n-tv.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPclV1TFRiYkxJUldiOFVjRHc1Y3EwRTliczk4QVdLRmYxMWRrek1WMTlwU2FsZ0o3MGtmcjNyNG0xbXRqMVNUa1VVRjBVX2xxN0RQbHRTRnJsNWhIMzVRcXRSM2poSEV5RmJ4UFZnMV9rQnRXOGdQQVNXb29MUkN0Zy00SmpZV3ZqYTZCZTc3NGU2T003Q1A0NHd0MHJLVVBya2dhd1dncDR3VjlIQzhZcDFSOWZ3SlJFeG9XeHJ5dmdmWXE5bzBPRFFB?oc=5",
+   "img": "",
+   "ts": "2026-11-30T17:45:00+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Transfer",
+   "title": "Marc Marquez kehrt für Ducati-Test zurück: MotoGP-Legende sitzt nach Karriereende wieder auf dem Bike",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSExqd2tEN0d4Q21rWGN2cU9KUm05eVI2akZGZGU4MnBrckJvM3BvMHoyZFdoWG1XTkl5elhjQkFCQTZTbk96LXRHa3dPV2hQMGxld0YyN216U3NsS01HaklfQmdIZ2hIek1pZldWRTFYckdLVlRBYjFNNUROZnRid1Z4bFY3X2lfLWVjTWxjSk44bGdNWlNQbEc4UWlCcS1mWjhEU3I0RU1fUkFVX1pTRzYwc2pQd3VxcjUwU1p6SGlBOWcycFJMaXRpSFcwYnBSQXpmeXdGcFNyR2N2QlVydHVaUWJDby0tS1E?oc=5",
+   "img": "",
+   "ts": "2026-11-30T17:44:00+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Gerücht",
+   "title": "50 Millionen? Freiburg-Star Matanovic weckt großes Interesse",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb2p1SFNwQ0RIYmI4bGtYdDVLRk9NdjUzNFUxRUN6YWJ6QVRvcVhobDZuTGxwQURULUxNa2ZNbFVKSnplcmpHc0NTZl9Yc0k1YjloN1g3Q2V1YVZQejZEd1l4OFgwaU9LS09LbDdJRGJuaDNTYktHcEY5cEdHNzJ4c0V3OUdVcVJwTGlmbHZNdmZYT1pRVmpXY083SjBodGFQYlAzeFE2VmUzZmlwY0RuVC0zTQ?oc=5",
+   "img": "",
+   "ts": "2026-11-30T17:40:00+00:00"
+  },
+  {
+   "club": "BVB",
+   "league": null,
+   "tag": "Transfer",
+   "title": "Borussia Dortmund beobachtet Gustavo Varela vom AC Monza",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVlpXdUZQdTJmQXNOTkFZTG4zb1NrTWdyMFVUSTdMSXJKaU5NNWlSYWxnSjAxbnJrTlpKTF9UQTA3MTJiV2pZS2QxOXNFMVpyeVR0dWhvb2tKMUpPTzZMcXZSd0p2eUF4enYwUDREZGgxNm9CdnBoOVQxMkQ4anZsMkhXQlVFOUtvWnZFTDgtcFU5cHlVUFExdlJXOUR1ek1WV2xPMU5XVldYUVdGLUE?oc=5",
+   "img": "",
+   "ts": "2026-11-30T17:39:00+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Transfer",
+   "title": "So plant Bayern mit Ibrahimovic und Choupo-Moting im Winter im Sturm",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWEJITnlKcjBwTFJJYm5tS0VvT2lTY1NWYWF5OVV2TUJyX2NLanNCMk4tZmZHdXpnT1Z4dklscjljc3hQd0Q2bjhrVWRVT3dTcVZBcU1PZS1pR2FFOURoYTRuMjR5ck1HNk9CT295RkdYb3ZpZlRQVDRMS1RyWkw2SEJWcnBfb3M2d3kxMnFaejN1SzRTdkdqaS1qYkFQMmhHN0Zyb0twSDJQTmJiQXk3ejY1N19ORHVkR1NQLTdR?oc=5",
+   "img": "",
+   "ts": "2026-11-30T17:29:00+00:00"
+  },
+  {
+   "club": "HSV",
+   "league": null,
+   "tag": "Transfer",
+   "title": "HSV will Vertrag mit Mario Vuskovic bis 2030 verlängern",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORGtkSmZLaG5pZTZWWlVBaWJQdDhiRGN0OXRSTDV6c3dWLTNjLU1NYWMyVHp0N05UcmJ0UGRxUF8ySUlZaVVuNzFkcDJwMUcweEVXRHAzb1p4clVpMThkWXlnSHRjeEZOUlROcWFUR3pCMVpiSFU2NUQweERXOUdZTmF5TGVERjhoV1RNcHlkLWxDckRNdkNmSUNXTTA2U2g0ZUFCZm5NOGJnaXRyOGc?oc=5",
+   "img": "",
+   "ts": "2026-11-30T17:25:00+00:00"
+  },
+  {
+   "club": "BVB",
+   "league": null,
+   "tag": "Transfer",
+   "title": "Guirassy-Nachfolger im Visier: BVB beobachtet Torjäger Varela",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRm9UUGdoeHloa1V5X1UtMnZqUVMtMEQyVzIxbXNEb1ZLQnpaSXhmT1VwaWdFQ254cUhGeDlmbWVDRXZwNUg1aU9heFRaTkZIYVNGcDBZaDYtbGZ1NWJVMDRDRlNhVEsxOE4xUjQ1SnJlUjdrVk93dHY2ZWZNam54VmZ1c3p5SDRSNGJONWlPelpOX0N6QWZRLWN4eGdrU2x5RUhFQ0JlTXp3VDRJRE1FQWZZTUs?oc=5",
+   "img": "",
+   "ts": "2026-11-30T17:18:00+00:00"
+  },
+  {
+   "club": "BVB",
+   "league": null,
+   "tag": "Gerücht",
+   "title": "Arsenal prüft Leih-Abbruch: Nwaneri vor BVB-Abschied?",
+   "summary": "Gemeldet von Fussball Europa",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNWtfZGdzMUQ0MXZKdENsODdQaklYU2xGNkZZR2FlTmpmYXg3akN3amxwczk1UDlTT2JUeFRYN1FQVzRMTWktQmNsbk0xV3liYlVOOFJZLUFqaHJZTktEeG51dVg0bnN0Z01EUTZGX3R3OTBUVVVvU2FnalhQMldLY3R5WkMzZjVnTXp5MlE4dVpsbWhmbjVFZ0oxczg?oc=5",
+   "img": "",
+   "ts": "2026-11-30T17:17:02+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Transfer",
+   "title": "Fester Füllkrug-Wechsel rückt näher: Werder und West Ham bereits in Gesprächen",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYlFLV0Q0YmM2bThLM2tOUG9qUjFtbmNPSnJBaFdHblRnYnRrTUEydjVPTG5RcWhwVVp5VTVQazdMZVRWMHFNb184UGsxT2ZYa3c1bTVQdUVZRWIyMmJrVlk4bTUxekxCOWlDM2ZGc0QxZ0dBZlVxRGxjVzIyY1NTVkc2WGRRaUhqeEgyZ2tZdkVyOWota1NaUHVEZ3diWEo4NHJmLV9NRlpjNEY2QzU4NzNQWnEyZEFvZnRDaUwtdzQ1RVpGN3dXdWRiSXI0UXc?oc=5",
+   "img": "",
+   "ts": "2026-11-30T17:16:00+00:00"
+  },
+  {
+   "club": "BVB",
+   "league": "DFB-Pokal",
+   "tag": "News",
+   "title": "Ist der FC Bayern so verwundbar wie lange nicht?",
+   "summary": "Der FC Bayern bekommt es im Achtelfinale des DFB-Pokals mit Hertha BSC zu tun. Die Überflieger aus Berlin erwischen die verletzungsgeplagten Münchner möglicherweise zum günstigsten Zeitpunkt. Gerald Asamoah ordnet dieses",
+   "source": "Kicker",
+   "url": "https://www.kicker.de/ist-der-fc-bayern-so-verwundbar-wie-lange-nicht-1276636/video#omrss",
+   "img": "",
+   "ts": "2026-11-30T17:14:19+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Transfer",
+   "title": "Maurizio Pochettino nach Pleite von ManUnited gegen FC Brentford in der Premier League",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPT0RCeDJMVExFcXdUZEdsSld3NndZeld6Y2c4UTZKNXYwd2tvZzJKQlN1ZE92SUxlV0hMS2E5SHRrY3gxeEFvYVFiMnVxOFl5T3hNeDJoUkQzd3pvR3o3UXpyRXRjUTJwZTZMT1hMSExGVjNJcDhzS0hDU3VGSUNNSDFOZVljbWhrakFwZ2NxcTZTaWtCMDRWVHVqOE00XzU3ZDZxN3BqZGkxNkc3dlkwbTkyRkU1RmxiUXJjaUNWNXRkMUdNTnBHNmVHcGZfMk9pWWVJb3dR?oc=5",
+   "img": "",
+   "ts": "2026-11-30T17:07:00+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Transfer",
+   "title": "Verletzungswelle beim FC Bayern: Winter-Transfers wieder ein Thema",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS0Q2d0NSaDRIampUdkRzTGxfeEZOTFotZE1yaXJCbE5sWTFjcFdHM1dRUkFDUkltQ3ZyY1FRTXIxbTVjVHdEWWxXT25TSFhLVG1CUUxYWU1Dc0U5WHlPb1VyOWlpRjBkZTluVHBieVlEY3gzcHpMVnFYdFBtQWdvb0UwTy1WenZpZXVzUXBZdnRycDZjQlhxVlI4a3NiVmgzNDhMQXBBaWllaVd1RVNSdk50ajNKWnB6WEE?oc=5",
+   "img": "",
+   "ts": "2026-11-30T17:06:00+00:00"
+  },
+  {
+   "club": null,
+   "league": "Bundesliga",
+   "tag": "News",
+   "title": "Umfrage: Gehört Pyrotechnik für dich zur Fankultur?",
+   "summary": "Das Thema Pyrotechnik sorgt für gespaltene Meinungen. Gerade in den Ultra-Szenen heißt es immer wieder, dass sie zur Fankultur dazugehört. Wie denkst du darüber?",
+   "source": "Kicker",
+   "url": "https://www.kicker.de/umfrage-gehoert-pyrotechnik-fuer-dich-zur-fankultur-1275632/artikel#omrss",
+   "img": "",
+   "ts": "2026-11-30T17:00:00+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Transfer",
+   "title": "Kevin Kuranyi im exklusiven Sky Sport Interview über den FC Schalke, Muslic und das Revierderby",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNV2tEZWZFX1hrMWJGbVpMWFY3LU5YV1Z4Rk14UWdsdjRLQnVNcWNQbVZHWXAza3BzYXBWN3dzbnNTQnJVTDRpSjZ3Z1ppcG5KaVQ2b3pVdlR6bGRaTUtBckFDYXBIOFVuQ2p1ZzJiR3Y5aGtPNHFoUmI4Q2o2RHliQ2Y4V0JNcmtFa05lSm9XVWNZdWtfcC01ZUIzd3BqOEFOM1BRelZZN0NSem1QYlhJMlRmNlpmUjVUTnVVUlR5Q1JWVnFpSzJMZXl3UGZNaE1XRG4wQTE0cWQtbWs0S0VrZEt3?oc=5",
+   "img": "",
+   "ts": "2026-11-30T16:56:00+00:00"
+  },
+  {
+   "club": null,
+   "league": "DFB-Pokal",
+   "tag": "News",
+   "title": "Viertelfinale im DFB-Pokal wird am 13. Dezember ausgelost",
+   "summary": "Die Viertelfinalspiele im DFB-Pokal werden am 13. Dezember ausgelost - live in der Sportschau.",
+   "source": "Sportschau",
+   "url": "https://www.sportschau.de/fussball/dfbpokal/viertelfinale-im-dfb-pokal-wird-am-13-dezember-ausgelost,auslosung-viertelfinale-120.html",
+   "img": "",
+   "ts": "2026-11-30T16:53:40+00:00"
+  },
+  {
+   "club": null,
+   "league": "3. Liga",
+   "tag": "Gerücht",
+   "title": "Wintertransfer ist unwahrscheinlich? So sieht der Plan des FC Bayern mit Amine Gouiri wirklich aus",
+   "summary": "Gemeldet von Tribuna.com",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc3ZpSEtKZWJRMnl0UGpRV1lITVY5andwVDlJTk9ZcS0xS0pHX0w2WW5RS1I0eFlVZmxwZmUtVXFEZldvQTI5UkdKcGEzOHF1cWRQRXR6WE1VMjRJUGJodTdSNzIwaGltNkUtbG1tbHJ6SnZSek5XVno0OVlsRFVxc2oyV2xGVmR4N1UzWTZwSXBBT2QwdnJmclBpN0dIaDBuVDR3NTRRcHV5cWtyVW5tOUExVzJ2c3ctUUdxOXRCeVkxU3RhNTRmVERHdVgzZ9IBzgFBVV95cUxNc3ZpSEtKZWJRMnl0UGpRV1lITVY5andwVDlJTk9ZcS0xS0pHX0w2WW5RS1I0eFlVZmxwZmUtVXFEZldvQTI5UkdKcGEzOHF1cWRQRXR6WE1VMjRJUGJodTdSNzIwaGltNkUtbG1tbHJ6SnZSek5XVno0OVlsRFVxc2oyV2xGVmR4N1UzWTZwSXBBT2QwdnJmclBpN0dIaDBuVDR3NTRRcHV5cWtyVW5tOUExVzJ2c3ctUUdxOXRCeVkxU3RhNTRmVERHdVgzZw?oc=5",
+   "img": "",
+   "ts": "2026-11-30T16:50:00+00:00"
+  },
+  {
+   "club": null,
+   "league": "Bundesliga",
+   "tag": "News",
+   "title": "Frauen-Bundesliga weiter ohne Playoffs",
+   "summary": "Die Frauenfußball-Bundesliga wird auch zukünftig ihren Meister ohne Playoffs ermitteln - es bleibt bei einer Liga mit 14 Klubs.",
+   "source": "Sportschau",
+   "url": "https://www.sportschau.de/fussball/frauen-bundesliga/frauen-bundesliga-weiter-ohne-playoffs,ohne-playoffs-relegation-100.html",
+   "img": "",
+   "ts": "2026-11-30T16:49:22+00:00"
+  },
+  {
+   "club": null,
+   "league": "DFB-Pokal",
+   "tag": "Transfer",
+   "title": "DFB-Pokal: VfL Bochum - FC Augsburg - FC Augsburg - Forum | Seite 1",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMnNDQmdHckVlRVlodF9wR25yZ255TVdidThvblFpU3RNTGdGME1yUlBDRndyclBtZkRGUTVsTE5HZlBuU3VWcTBoY2luekh1Z0JMT2hkc1pIdnNiQjJiTXZ6R0pENEI0WGZDaEx2WkN4UHBscFA0Wmo0aDY4NnNLRGNfT3NUWjl5NWRGOTVpWng4LXZ4NFFJQQ?oc=5",
+   "img": "",
+   "ts": "2026-11-30T16:49:00+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Transfer",
+   "title": "Cristiano Ronaldo Jr. trainiert erstmals bei Al-Nassr-Profis",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTE9FU2dadU10NHdSUFBxY1ZNWEpzNzRKZVBDbFJRSDlEVVlnTlVSU1dZajJLaE84TFRFMGdyQnNSX19NcGpJRlZWVEJMLThCMVM0X1RaeVpRXzFPa25nSWtGaE91dEE2Yl9VSkhEVTgwSmpBdXJCUWFKM3pFTklxM2tsX1RQOFAtQmNLdVJMdFZRNXhsaWx2OGJkRFpVX05za0tVWUtWN3J5Z1l3akdxeUln?oc=5",
+   "img": "",
+   "ts": "2026-11-30T16:46:00+00:00"
+  },
+  {
+   "club": "BVB",
+   "league": null,
+   "tag": "Transfer",
+   "title": "Neue Spekulationen um Transfer-Knall beim BVB",
+   "summary": "Gemeldet von sport.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT0hyT1d6WHNZb3JVZjNYR1NNZGs2OWtLWkVpQWRQQWJKcTVSX3BwRFZ1cGlEVWwta3NqeGQwX2FoYnlSYThiSjFZTGN6d19mM3R2djZhdjMxenpKQ0VHcmJGQVE5VkUxSkVacjB4c2VWY3ZrYUNOdlVzT3NIb19SQVktcEtMZ1J5LUR3?oc=5",
+   "img": "",
+   "ts": "2026-11-30T16:45:00+00:00"
+  },
+  {
+   "club": null,
+   "league": "Bundesliga",
+   "tag": "Transfer",
+   "title": "Jess Thorup als neuer Trainer von Union Berlin in der Bundesliga vorgestellt",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeWs2Z1oxbGdGTi1mcjhKNEtPc0hmV0NWQ3NxUm1VcmM0OHRyWERmYXhIMFlWWnhwSUR6Y0M4MmVpMndyNFJvUzRRUFRMZ2ZJVE1FNFl3OXowRW05cHBHdkk5bW9sbFotMm9GcEdXNXFCN2JFWFZ3cTBWUW5uLUpDbHN2NnNlbkZWVXRVbFItNXJiM3d0MkJ2UjZHdTBOdnpGQlFBaE9qbHlrYWEwODFlbTdZbVlZNzdWZWdrRVE1eHFITTRVV2p5Mg?oc=5",
+   "img": "",
+   "ts": "2026-11-30T16:44:00+00:00"
+  },
+  {
+   "club": null,
+   "league": "Bundesliga",
+   "tag": "Transfer",
+   "title": "Kevin Kuranyi reagiert auf 1:8-Pleite des FC Schalke gegen SC Paderborn in der Bundesliga",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQakNuaWJScFhGeFVpMXV4OTZfVEUta1Q3Z1JzOXFiUEJWTHRxSndPMGd1Q19NRUd2TnRTWWx5ODdjbUdZaGpPUFA2WjR3WVFqV0F5WWpjSnpIMDBzSWlNYlIwLU8tanFzSkEzaUJyakg2RWp1MHpMYjNMZDVzNXU2YThXWHlpU29mb2h6OUM4UFhoRzlFTzR2dTJWai0zc0htSEN0NEl0WXM2QWdVQXhQWGd4YjlKX2RCOXpxd2Q0RnFhSFh6SGlpNEI1dDVpekJpYl9UUmczUVBmZw?oc=5",
+   "img": "",
+   "ts": "2026-11-30T16:36:00+00:00"
+  },
+  {
+   "club": null,
+   "league": "Bundesliga",
+   "tag": "Transfer",
+   "title": "Kevin Kuranyi zur Kaderqualität des FC Schalke 04 in der Bundesliga",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUFRoQmt4dy0tY1VleFJIbWZDZ3dRMFBpWVZrOEV1cEJPczd4VEJTYWxCMDQ4VVY5OFkxelotbTJmN1ZJWGotWllHdGhlN3F2bGxYdFU0TVF6SnRDNlpsaEkwRERrcW5qS0YtSm9UNUZVS3ZmelgzWUVOcWhjNDZwdzk3QllaY3kxX3FJQUxTaXhUaXhHYVhVejJ0dFYxd2xOLUVyRG1QQWdSSEkzVWlvT0FlLU83SzJBa1hZR1ZR?oc=5",
+   "img": "",
+   "ts": "2026-11-30T16:27:00+00:00"
+  },
+  {
+   "club": "BVB",
+   "league": null,
+   "tag": "Transfer",
+   "title": "Konstantinos Karetsas [19] - Borussia Dortmund - Forum | Seite 78",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNekdHUlVJQTMxWlJQeUxYc1lkZWt0dVdxcFllbUl4VnZIZTM2Z1kzSmEwamJSOFZlazVUV1lmS0RCWktBYlBud2JPRGFJV0JYSmhRSHk1dEpGMlQ5allRQ1hycnpSaG91THZvQ3lBX1lzLVQ0TzQySjZXeklGdE5sRVVfXy1VYkUxdXEwcDdLeFdwNTY4LU52MzhZQ01xcDAxeENWQXl3?oc=5",
+   "img": "",
+   "ts": "2026-11-30T16:18:00+00:00"
+  },
+  {
+   "club": "BVB",
+   "league": null,
+   "tag": "Transfer",
+   "title": "11. Spieltag: Borussia Dortmund - Bayer 04 Leverkusen - Borussia Dortmund - Forum | Seite 76",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNVRTRXA4YzR6SXZOMlhnWjlZdklYMHlYenVsSUZTZzYzZUliNUo3eVRCYTRsWHBMVGpFbDFEV0dnMUlqQkFneUt5Mkd2QkEzVG0xRE12NEFYeS1FSnhCQ19kbGE1Ti1NZDExVkVBbWhxVkh6LWUxdFdBZmlBbW5rbTJweUdzRUhfZTBZekEtTWJIQzRzUDZoOGlXZkxHUUNaNnVYVDFFRlU3aWVZX21GZnVORE44OTNXRmRHZGdURGJiNEpSZVE?oc=5",
+   "img": "",
+   "ts": "2026-11-30T16:13:00+00:00"
+  },
+  {
+   "club": "BVB",
+   "league": null,
+   "tag": "Transfer",
+   "title": "Niko Kovac [Trainer] - Borussia Dortmund - Forum | Seite 870",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcjkwXzZ3WEc5OGdGUWZBaW9KMUFvVUNLNDd3MUNUcDRVU0RMZE54Vl9JWU5QSlZ3RTItQjA0MzBLMnhLUTdPMUZhRVNqRkl3V0NreVl3X2dVUlY2OWtFeDZwemJBZ3VlS0VrbENyMGZMWm5KR0VVdmt3ck5JeFZSTVJqdEd6MlNjbUJJSWJiaU1YdENv?oc=5",
+   "img": "",
+   "ts": "2026-11-30T16:10:00+00:00"
+  },
   {
    "club": "HSV",
    "league": null,
@@ -46,6 +1014,28 @@
    "ts": "2026-11-30T16:02:00+00:00"
   },
   {
+   "club": "HSV",
+   "league": null,
+   "tag": "Video",
+   "title": "EIN PUNKT GEGEN DEN REKORDMEISTER 🔥 | Inside Matchday | HSV vs. FC Bayern München",
+   "summary": "",
+   "source": "YouTube",
+   "url": "https://www.youtube.com/watch?v=uPNgXDc48lw",
+   "img": "https://i2.ytimg.com/vi/uPNgXDc48lw/hqdefault.jpg",
+   "ts": "2026-11-30T16:00:10+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Transfer",
+   "title": "\"TM.de-Ethikrat\" ☕ - FC Bayern München - Forum | Seite 23229",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeURCT09lWWRBMUxSZUNIeGdQeTJyY01EdUpOTi1FZWNGSW01NDd3Ty1CWTJ3QlpsQ3lhRVdFOFB3eU9xczMwX1MwcFhBS3J4UldVWGtzSktWV1R3cE1kOUhzblBWRV9BRnQ1TmFCRE8yaDhMLUxlZTlfTTh1eFNMQnZNanItci1yNmItSDN2VjdDR0dWMU1CakxEdVlIMXpkUVE?oc=5",
+   "img": "",
+   "ts": "2026-11-30T15:50:00+00:00"
+  },
+  {
    "club": null,
    "league": null,
    "tag": "Transfer",
@@ -68,15 +1058,15 @@
    "ts": "2026-11-30T15:36:10+00:00"
   },
   {
-   "club": "HSV",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Erstes Spiel gegen den HSV: Konkurrent wechselt Trainer",
-   "summary": "Gemeldet von t-online – Hamburg",
-   "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc2NhMVhveHlRaXItREVtTGRDdVZnRGFESkp0Z256dkI2cmVfQ0IzVFBKVGFKWnMzSVZIZG9kenMwSXpsZGRKbVo1U2ZITHFjOTFJeF9mV0xWZEpXWGIwMWNuWkctSzMxY2hGbFV4UGhNRWMwMmR3ZkJnT1dzbjE2Qk9PcGFKMDVab01oU1NkUkVHU3YybThpNVk4TmItVGhRVEVfNldUNzh3SGFucW5WOUFwTTc0Vy03MlE4bVUxYnByMEttMzh0UEtpa3hiQQ?oc=5",
+   "club": null,
+   "league": "Bundesliga",
+   "tag": "News",
+   "title": "\"Eine Herkulesaufgabe\": Wo Thorup bei Union als Erstes anpacken möchte",
+   "summary": "Jess Thorup ist der neue Coach bei Union Berlin. kicker-Reporter Jannis Klimburg war bei der ersten Pressekonferenz dabei und teilt seinen ersten Eindruck des Neuen an der Seitenlinie.",
+   "source": "Kicker",
+   "url": "https://www.kicker.de/eine-herkulesaufgabe-wo-thorup-bei-union-als-erstes-anpacken-moechte-1276619/video#omrss",
    "img": "",
-   "ts": "2026-11-30T15:28:10+00:00"
+   "ts": "2026-11-30T15:31:38+00:00"
   },
   {
    "club": null,
@@ -113,6 +1103,17 @@
   },
   {
    "club": null,
+   "league": "2. Bundesliga",
+   "tag": "Gerücht",
+   "title": "Adamsen: Der beste Sommer-Transfer?",
+   "summary": "Gemeldet von LAOLA1",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYlNoZTgzTDhTZ3RweXlUUnVMeTRCMDB5LU9mZ1FVNUtYanY1TTRXeldNMFBDekRybl9DcGU1eTFEdEU3VXFzOXZYY3JVT2xjQzUwZ1N2bkVDV3lVbU9zMWNfSkNEMnc2b01iR1hZSWgtOFIwd2RZb2JZNGk5Ymhoc0x3UHJuakh6RUE?oc=5",
+   "img": "",
+   "ts": "2026-11-30T14:59:39+00:00"
+  },
+  {
+   "club": "BVB",
    "league": "DFB-Pokal",
    "tag": "News",
    "title": "DFB-Pokal-Viertelfinale: Wann findet die Auslosung statt?",
@@ -182,6 +1183,17 @@
    "league": "3. Liga",
    "tag": "Transfer",
    "title": "Hanning: Über Wolff-Transfer und Köster-Verletzung | Handball-Kolumne vom Füchse-Boss | Video",
+   "summary": "Gemeldet von www.kicker.ch",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZHR1NWpYSGE1Z0RRMExlZlJDOHY2NW5LUlF5TzhGTmxZWEU1ejBVS3BxUVdWZWI1SjlxeTRKWjQ4blFQQURsZ3FnTUl4dGF1MmxjU0xGTDlodnE2dTlwYllHZnhheDdaWlZNcXJ1WVpGRUNCZ1NtV2Vfd0VQVWJ6OTdqdDVlbWg1UFBqWElfSjE?oc=5",
+   "img": "",
+   "ts": "2026-11-30T14:30:00+00:00"
+  },
+  {
+   "club": null,
+   "league": "3. Liga",
+   "tag": "Transfer",
+   "title": "Hanning: Über Wolff-Transfer und Köster-Verletzung | Handball-Kolumne vom Füchse-Boss | Video",
    "summary": "Gemeldet von Kicker",
    "source": "Kicker",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdjdSbUROYWQ3NFpOQ2xsTlFOeTMydnh5Smp4dy04OFpDcjVpUW1PQjZncTY2QkM3YXUxZ1NJSTFuMk9HcDV1b3hoUzdZSDhDNWZoV2JMX1FWNmxHZUdmejR5RmxacW9EZ0oxMGhRRjFNNnNqS3hoMV9KU0FRR0ZYRWdadWhLem9uc3NIUFZYRTU?oc=5",
@@ -217,6 +1229,17 @@
    "title": "Albert Grønbæk [11] - Hamburger SV - Forum | Seite 55",
    "summary": "Gemeldet von Transfermarkt",
    "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPenQtRWpEa2pCVXh1Q2RJVmZsSTVIOW5ZS0lTQ3kzSi1aVzhUcGlLMk1zUGtYM2t4MnZvLUxfaGJnRkxfZkZ5WWJOemRRUjVVMTNUblotYlAzODZWeTQzODRnLWZoNF94UWtBQzVSNXZDck9XS1ZHem9hWVQwTWNZaklOMG5JVVNwX1hOa3lqdk92U2c?oc=5",
+   "img": "",
+   "ts": "2026-11-30T14:05:00+00:00"
+  },
+  {
+   "club": "HSV",
+   "league": null,
+   "tag": "Transfer",
+   "title": "Albert Grønbæk [11] - Hamburger SV - Forum | Seite 55",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUEIycnBYbW1pb09iQ3RfLTVleTdRTm5JM1NpZ1hVdF9lYXlkbGRhUTBvQ1RJMjdMQWwwOUY0UnFTREdfajVBQzZXYTlyckFrekI5M3I4X2ZCV0l5S0RZV1J0Nk5KOFMyTmQ2djVIaVpRNUFic1lEV05PT09ObDBFd0dBZmRhdkxSb0N4Vm5QdG5URDRFWUtFLVdZemtfdw?oc=5",
    "img": "",
    "ts": "2026-11-30T14:05:00+00:00"
@@ -244,6 +1267,17 @@
    "ts": "2026-11-30T13:49:00+00:00"
   },
   {
+   "club": "BVB",
+   "league": null,
+   "tag": "Transfer",
+   "title": "Transfer-Hammer beim BVB bahnt sich an",
+   "summary": "Gemeldet von sport.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSW1YOWZRTjlDRFI2U1psOTQ3cGdsQ0VpX0R3UDM4LVJxYW5Fdzh4OFV5NGRHZE9IUWh0V1JOWVRsSHVaQV9hS2RSRHl6b3hFUjh6WURMQjhXaTFjM2dzSHFxSFhFUlZ6cVJrOHFLeHc0ejZ6N1QxRkE4X1hScW1DMXRB?oc=5",
+   "img": "",
+   "ts": "2026-11-30T13:45:00+00:00"
+  },
+  {
    "club": null,
    "league": "Bundesliga",
    "tag": "News",
@@ -258,12 +1292,23 @@
    "club": null,
    "league": null,
    "tag": "Transfer",
-   "title": "Keine Ausstiegsklausel! Leverkusen bindet Maza langfristig bis 2031",
+   "title": "Keine Ausstiegsklausel! Leverkusen bindet Maza offiziell langfristig bis 2031",
    "summary": "Gemeldet von Sky.de",
    "source": "Weitere Medien",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRndQWncyVHhFRjBOdHlHQm9jTl94X1FFWGRiSW9OT09LMEJGZWVtTThtaFhXdGtOVWx4YWFITmQ5SUYtUE1LQ25lUTk2a1lrMTlfWmRQV0NBd0R5RUZDNlZzM1NwUHZYWmhLcHpVdEx2ejZ2OHd4VVNZMG05U2NlbnlmX1JobHhFeVkxYi1SNUF3WElrYmxtVDNhRi1Rb0VEMGRPbWZBTHFaN19qVEFGWU9Hay1EY1Bud1Nz?oc=5",
    "img": "",
    "ts": "2026-11-30T13:43:00+00:00"
+  },
+  {
+   "club": "BVB",
+   "league": null,
+   "tag": "Transfer",
+   "title": "Niko Kovac [Trainer] - Borussia Dortmund - Forum | Seite 869",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN0FVUjFQRlV4VHhudTZQeVZVNERlTDB2Ymw5dDlPVm51bWNESlRjblZLcHVwOUpkTkZrblowdF9CTVFlOHhmb1NjQ0NqQ2lyZko5NXA1T25JTjZUSHdBVVNWTWh5bktEUTRfVWxzbGt5eEhoM2NFYVZadXc2cTFYXy0wbFZ6QWliRENTMVJxRmFRbDBR?oc=5",
+   "img": "",
+   "ts": "2026-11-30T13:23:00+00:00"
   },
   {
    "club": "BVB",
@@ -297,6 +1342,17 @@
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONTM5UmM3SERZQUpTaVEzYmJXWnNMWHF1Q25ZemtYRzJMUE1sSG8xNnZIeDlxTl9OZVdXM1A2a20xWnR4eHVUeXBmOWdXbFN4Mk1uX0J6S3pEUHpUbkVSeExqeFYydlR5MHVjRm5JblVSd2tLRGxiX2VzRG5MVmZFWTQ5ZzBSLVhIMjRHX19KanYtVTNWQmhrWUJ5UXZjWEFSN3Vxd2pZeHV3aTNYLUxTeDEwYnVvMWVqRHFxQVF0T2pxU0pETlN0dmc1WDc3QzdERzhBWTdnNHAyWkgwdnV0aVFNN3FHbEdYMEJDMHNqdHZVUQ?oc=5",
    "img": "",
    "ts": "2026-11-30T13:19:00+00:00"
+  },
+  {
+   "club": "BVB",
+   "league": "DFB-Pokal",
+   "tag": "Transfer",
+   "title": "DFB-Pokal: Eintracht Frankfurt - Borussia Dortmund - Borussia Dortmund - Forum | Seite 1 | Seite 1",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdndOakZzMF9hUUN3N0QyaV9fVDJZTGJKT1M2RW1MNXVtQTdDOWNVVEVGM2xHbmwyRUZrZmh3WUdsZlprRDBDdlBGRGVJYnh3aTVHbXVVUlFTNlF2Yjh0RzFZSjR1aXR1Z1Q1bmdPTGFMQkZIdVlINVh1YVQ3UmlPbEdxV05mMmNMemJHUXZld3N1SUhwQnBabGVRejQ1Z0NSVjBKYVRuQ0c5UTBma0t6akpYYlIxRjg?oc=5",
+   "img": "",
+   "ts": "2026-11-30T13:13:00+00:00"
   },
   {
    "club": "BVB",
@@ -363,6 +1419,17 @@
    "url": "https://www.kicker.de/viel-mehr-als-eine-nervensaege-warum-roessing-lelesiit-erst-jetzt-in-den-fokus-rueckt-1276498/artikel#omrss",
    "img": "",
    "ts": "2026-11-30T12:12:39+00:00"
+  },
+  {
+   "club": "BVB",
+   "league": null,
+   "tag": "Transfer",
+   "title": "Unsere aktuelle sportliche Situation - Borussia Dortmund - Forum | Seite 3710",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX2RXR2lwRXlCWkFMdW4wel93NVlqZ3RPZGk3RUJ0MmZKMEhjZlFlTTF5cFU4aVE2VlB1TEJvZElhbi1qMHRJazYtZXhGVnVaSmhQSXp1S2FQQVZFTXdIc2prOHgxdUpVaEFUU2pkbW5QWlhaa21WUGplLXdrX0JvWFg0dHFJYms1ZUc1WkM4Q05NQldHb0dKSFNYUDNKY2hQZWROQkNYRm5Vb3VI?oc=5",
+   "img": "",
+   "ts": "2026-11-30T12:10:00+00:00"
   },
   {
    "club": "BVB",
@@ -453,6 +1520,17 @@
    "ts": "2026-11-30T10:50:38+00:00"
   },
   {
+   "club": "BVB",
+   "league": null,
+   "tag": "Transfer",
+   "title": "#74 BVB Niveauflexibel : Leverkusen-Dämpfer, Pokal-Pflicht & Derby-Fieber",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZGdmVWpkeGdFRnBiTFVSTTIxd0FwZDNZaWR6SFgtOWhuWEhWZEV4NThMOHgxTzY5Vl8tbzZBMDRUNEctVFkwOHlQY3V3RjVpd25kQmpvcklEams5eS1MLXZzVUNxSHc1dmFKVFFRcmNBTGpicG45dkVra0xfQmtfZnMyNEd4VjN6OWdvcFAwT1NvZVFESzNYSGoweHY5QVl5QXRsbTRJelgxd1V6YVJjUEhwczZXVGQtU3JteU9B?oc=5",
+   "img": "",
+   "ts": "2026-11-30T10:50:00+00:00"
+  },
+  {
    "club": null,
    "league": "Bundesliga",
    "tag": "News",
@@ -465,7 +1543,7 @@
   },
   {
    "club": "HSV",
-   "league": null,
+   "league": "2. Bundesliga",
    "tag": "Transfer",
    "title": "Elf des 11. Spieltages: Marino & Bülter räumen ab – TM-User machen es wie HSV-Coach Polzin",
    "summary": "Gemeldet von Transfermarkt",
@@ -509,6 +1587,17 @@
   },
   {
    "club": null,
+   "league": null,
+   "tag": "Transfer",
+   "title": "Kompany über die Integration der Youngster im Bayern-Kader",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMUxTN3FiaHI1aEhjNC03X25BVk5ORElpbkprY0paazBqTnJDTTJjX0xyVG4xX2hwTXBkZ1YzSXBGMVlIVzljSUdIdUVuazdPSjJvTjdvVC1mVU1zZ3FnaFNCcUR1N1hNaXhOdTlxNHhnSlpXdzVFem85amZyNE1zR05PU2tSamhONDdNRlNmWEwtZG4wMHp4QVJuMnBsd0NpbUtTbGpXZmZxWVZGdnFqVDdR?oc=5",
+   "img": "",
+   "ts": "2026-11-30T10:24:00+00:00"
+  },
+  {
+   "club": null,
    "league": "Bundesliga",
    "tag": "News",
    "title": "Wie der \"Spielerentwickler\" Kompany die Misere nutzen kann",
@@ -528,6 +1617,17 @@
    "url": "https://www.kicker.de/leitl-blickt-auf-bayern-zeit-zurueck-war-zu-schlecht-um-da-mitzuhalten-1276495/video#omrss",
    "img": "",
    "ts": "2026-11-30T10:19:16+00:00"
+  },
+  {
+   "club": null,
+   "league": "DFB-Pokal",
+   "tag": "Transfer",
+   "title": "⚽ DFB-Pokal - FC Bayern München - Forum | Seite 297",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWk9NT3ZwazVFT1Y1cThSbXFjVXpBdUtmM0RraW9JMml5UHhvTWthY3M4WFFpWUhTYlZHdWR0ZzdRbDhyS3d0RmJjampYaEpUWFRZOGZBQWRseUNsNFg3LWd1cVVEOXcyUi1GcDBfdFBpMHBzQldTTkpKb3V4RkRxNmJQYU9GX3V5d3c?oc=5",
+   "img": "",
+   "ts": "2026-11-30T10:05:00+00:00"
   },
   {
    "club": null,
@@ -561,6 +1661,17 @@
    "url": "https://www.kicker.de/kompanys-comeback-ranking-olise-entscheidung-am-nachmittag-1276441/artikel#omrss",
    "img": "",
    "ts": "2026-11-30T09:34:11+00:00"
+  },
+  {
+   "club": "BVB",
+   "league": null,
+   "tag": "Transfer",
+   "title": "Niko Kovac [Trainer] - Borussia Dortmund - Forum | Seite 867",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVWdydHFCU2x3N0dJdVJreEh3M21xQ3plUTlPOGlQZGxBbXY5ckphcWx6eGpVTy0xZThtdGFMd2tCMUNBYWJYX09aLTFKYTBpcjlmLTdfZzlkV1dtMlhYblZsb2xaeUlnRjZIZWVpa2U5STNVenIxSTNBTDF1SlpUMW1VZ3BGZXZkUkthRDNqRWRWTDRnLUFZZDYwbWtTZw?oc=5",
+   "img": "",
+   "ts": "2026-11-30T09:30:00+00:00"
   },
   {
    "club": "BVB",
@@ -630,6 +1741,17 @@
   },
   {
    "club": null,
+   "league": null,
+   "tag": "Transfer",
+   "title": "Jess Thorup [Trainer] - 1.FC Union Berlin - Forum | Seite 1",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYnF2SFBMWGxIbWd2Z1FOLW1SQU5oTno3T29yNG53Y1UxYUh3QWdaZy1nc3gyTy1UT0oxaW5CdmFqRXZ0aEdkdnRxamp5ckJjQnFCc21XR1RMa0FmdlFPOV9GUmsyMGRsbXFiS3lhSGUtYWlacDlhTHlESEdnQlUxVHFmdGNWMmRt?oc=5",
+   "img": "",
+   "ts": "2026-11-30T09:06:00+00:00"
+  },
+  {
+   "club": null,
    "league": "Bundesliga",
    "tag": "News",
    "title": "\"Eine anspruchsvolle Aufgabe\": Thorup wird Trainer von Union Berlin",
@@ -638,6 +1760,17 @@
    "url": "https://www.kicker.de/eine-anspruchsvolle-aufgabe-thorup-wird-trainer-von-union-berlin-1276204/artikel#omrss",
    "img": "",
    "ts": "2026-11-30T09:05:28+00:00"
+  },
+  {
+   "club": null,
+   "league": "2. Bundesliga",
+   "tag": "Transfer",
+   "title": "Pressekonferenzen der Bundesliga und 2. Bundesliga live im Stream",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM2V6MnoyT28wejVmb0dYV0NMcnp2aDAwN2VUTWk2dUpyU2wwWEdmOXhaaXc1aFFRS2dweHNqM1JfcnA4aURaUmx4YzBDTlpaeklqRE9wTDE1R3JHOWxnTUZ0dlhkdjZ0UEYwV3ZKX041TW9OME90c00zYkpxUm9TMGVQOHVkd3dsTFR1ZGF6WXVQMFlsSk5TdzNLZ3RJVzV2VnFWcV9fbmI1ZUhUdG5aek1ZbEQ1cnRpQWNZ?oc=5",
+   "img": "",
+   "ts": "2026-11-30T08:57:00+00:00"
   },
   {
    "club": "BVB",
@@ -649,6 +1782,17 @@
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORTNUMTJMQnp1a3BtWmZtUmJjZV9xV2J0YWlaVzIyeXNaZVp5akw1S2s3cEJLMlBKa1c0NjJpUUJUcnNzNE9TbnRCSlBnUUtXck12YndLZ1RMamVQcGtJaklZRkNscm83cy1ET21TYUFmR0hJRU1oZlc0Sy1fRElwZHNFSmZEYWZFd01hZlQzb20xdw?oc=5",
    "img": "",
    "ts": "2026-11-30T08:48:00+00:00"
+  },
+  {
+   "club": "BVB",
+   "league": null,
+   "tag": "Transfer",
+   "title": "Konstantinos Karetsas [19] - Borussia Dortmund - Forum | Seite 77",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcEV3cjA4a21jNEwzWTVpVXJXWHdVVS14V1phMmQwT3dyblhHaXZXTW1vWFJ6MFRiaFhCMFRNQzBiZ1p5VktVclpsVVZZTmg1T1RFYWVuZ0NXSHdTWldHUU96WUxMOWk2aTNTcFBLdHQxOVk5NWY4c0VTaHg5U2ZWVUk4eGV4Nzl3RU43WVpsWnVjTUs4S0dHUnBuTQ?oc=5",
+   "img": "",
+   "ts": "2026-11-30T08:42:00+00:00"
   },
   {
    "club": "BVB",
@@ -685,7 +1829,7 @@
   },
   {
    "club": "BVB",
-   "league": null,
+   "league": "Bundesliga",
    "tag": "News",
    "title": "Beherzte Leverkusener ziehen dem BVB den Stecker",
    "summary": "Mit einem beherzten Auftritt hat Bayer Leverkusen nach frühem Rückstand Borussia Dortmund die erste Liga-Niederlage zugefügt.",
@@ -704,6 +1848,17 @@
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzd3M1dXdGV0UWJuVkFXWkNaZWRqQld4b0FoSHBNZjgzRlFnVHZGWkx6cURpczRYalZvVkpjcWhyU192b1hDSTFiTjFIUWh6ZlFFLU1LTzVockhJdWF5WnBvdzI4MDBRR2RpZExuVmRFVTBNSXEzMml2NExFb1pNOER5cFZuSkF3VGdyVTBTMGtDaDNFTjRFSnZWcV9TRlZQalE?oc=5",
    "img": "",
    "ts": "2026-11-30T07:54:00+00:00"
+  },
+  {
+   "club": null,
+   "league": "3. Liga",
+   "tag": "Transfer",
+   "title": "Rot-Weiss Essen: Hüning überragt und hält Trikot-Versprechen für jungen Fan ein",
+   "summary": "Gemeldet von RevierSport online",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVzN1ZUNsQ2tZWWZBYWdPM0Q3UEdhOFNVRFhUQURCNDBJWlBqb0JSZklfSTV4S2hLMnRDSVBjUGRQSWhod25MVHZhazJyNXpJSlJTSmRYWWZzX2F2aGI3R1RGWG8tQkFvbF9KTWZpU1MyNm95eXBKR1Y0cm9OVnppMkxYOFFfNlREQVc2SVJycWpFajhEM1FGcVZlSjZ5WF83Q1hrMV9FRFVDNTF3c29yV0UtRHZRZmw5blpkMnVSQ3Z6QzVzbU5kWHRtZw?oc=5",
+   "img": "",
+   "ts": "2026-11-30T07:39:00+00:00"
   },
   {
    "club": null,
@@ -726,6 +1881,17 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYWE4X0V6V1p0U3c1b0hDNmRwZFpPdkppNEtEdF9YRzVoZGowdkhJN1ZFTHNjazd2MEZXSV9BYTR5MFRTZ01DU29fekpxWkJZTFY0VmMyczFLUnlkU3J1TXd6MUQzRXo4SE9VemthdUdfRm9LX0l2VDlSd1dONHc1dzd4Q2JIbWdsd2J1cjFaNHdDdjFiTnA2aFBKb1dwWkFQeUN2VlN6WWlNd1dLaWlaYUctdGpIVGJu?oc=5",
    "img": "",
    "ts": "2026-11-30T07:34:28+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Transfer",
+   "title": "WM-Dämpfer in Argentinien: DFB-Frauen kassieren erste Niederlage des Jahres",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS1lxZVpxWjlXV1Y2TDFjMElsMnVFWVhBbUFqbWpfUExoanRMRDBpelp0VEU0clMza2RFX2kzdEFzTzRzY3MwZlprdkl6b1VqOS0xQzVLVzNXWnVxOFBMVGFUajJpaXBCRk9oYTZYZXJPLS1zQ3dlWVByWGMyMlIyN0FsX3YxLUFmWTFZZTl1SWRXV0hhRFZYbW1LQzctcUpQVnlSNTVXb29PVC0xTFNqUGRQTldpSHVCVkRPQ0ZPTjlNdjBTRnRz?oc=5",
+   "img": "",
+   "ts": "2026-11-30T07:29:00+00:00"
   },
   {
    "club": "BVB",
@@ -759,6 +1925,17 @@
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeDh5RXZrYmhkWGJmUE1YNGJDUEpiY0p5dTg1MFBPSzZ6ZDdheGUwbjIxdEVJeDNvcWY4TlBJYXhwNXhQeFFvQkdheXozbGFZRDFZSlJWSFFia0FmdC0yQUhncU9INHBoR2s2Rm9pZy1fTk9vTHZkdWZtdmR6WHo1UHRtOG1PaTV0aU85YzNYZG1jVFljQVF0SC1TTU94UTJvaHlpRy1ndERDUHAxX2hOc21ndGsxQkd5R3hhMmpDaDkySWE1YlJWOUw5ZnRONXNaaURWem1aZw?oc=5",
    "img": "",
    "ts": "2026-11-30T06:59:00+00:00"
+  },
+  {
+   "club": null,
+   "league": "Bundesliga",
+   "tag": "Transfer",
+   "title": "Bundesliga kompakt - 11. Spieltag 2026/2027",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVlNYYmNNcG41SGcxUExLRkttbFowV2E2eHlqelRLMTM3M2tNWEdfQ0NOU1FqU1hhUzlNNHFEOVpIYVVUdEZLeEpiUTNTVmhMMW5vVTlkN3J6RXd5UENoLW1yZTBiN0dONmE2NlNwTmw4NHJiX09aU29vSUZrbmlDX3pBczNHZGNwRk9pX3lpMmFDNnpqRmo4aQ?oc=5",
+   "img": "",
+   "ts": "2026-11-30T06:39:00+00:00"
   },
   {
    "club": null,
@@ -880,6 +2057,17 @@
    "url": "https://www.kicker.de/gruber-und-amiri-der-durchbruch-fuer-zwei-mainzer-chefs-1276087/artikel#omrss",
    "img": "",
    "ts": "2026-11-29T23:25:56+00:00"
+  },
+  {
+   "club": "HSV",
+   "league": "Bundesliga",
+   "tag": "Transfer",
+   "title": "Unsere Bundesliga-Konkurrenz - Hamburger SV - Forum | Seite 513",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPenJYdHhQMF9WLWZFaTYtZUZUNnBGWm1PYS0xV2hmVFZlc1RNNHh5NTY3ZlNDMm83aVFWWnJDSWZWQmQtQ2RXN0lXREtEck1oUGt2UEU2Y2FjWWZFZXNYczRKWGV1ZmJfamdJLXpnejN0N3dzVDBMakx0TEJsblc4d0w4czZETlhRdkpCTFFGNEdaMmFNbGJYZDdKWlByVmU4eHh6TVVYcTQ5UQ?oc=5",
+   "img": "",
+   "ts": "2026-11-29T23:22:00+00:00"
   },
   {
    "club": "HSV",
@@ -1026,7 +2214,7 @@
   },
   {
    "club": "BVB",
-   "league": null,
+   "league": "Bundesliga",
    "tag": "News",
    "title": "Leverkusen kontert Nmechas Sololauf eiskalt",
    "summary": "Borussia Dortmund verpasst die Chance, seine Tabellenführung weiter auszubauen. Gegen Bayer 04 Leverkusen unterliegt der BVB nach Führung mit 1:2.",
@@ -1037,7 +2225,7 @@
   },
   {
    "club": "HSV",
-   "league": null,
+   "league": "Bundesliga",
    "tag": "News",
    "title": "Kimmich-Blackout verhilft HSV zu Remis",
    "summary": "Der Hamburger SV holt gegen einen dezimierten FC Bayern ein 0:0-Unentschieden. Die Bayern erspielen sich trotz Spielkontrolle kaum Chancen und verlieren wichtige Punkte im Meisterrennen.",
@@ -1108,6 +2296,17 @@
    "title": "Niko Kovac [Trainer] - Borussia Dortmund - Forum | Seite 864",
    "summary": "Gemeldet von Transfermarkt",
    "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSWdJM1lfNkdsaEExdFloSDJsR0RDVzZmSFJQWWhTbnlXX1ZYR3M3S01kZG1GOVhKZG1Zb29kUGd1X1A0ZjZ0NnhoN3hCcWJEV1lCNkhhVExPcU5KR09jRUZTdXBfV1M5MXpQMnZzODNZM0UtR1loY19kSkJYMEU3VWota3JWbXFqRER1M0RpMTB4cGZU?oc=5",
+   "img": "",
+   "ts": "2026-11-29T22:59:00+00:00"
+  },
+  {
+   "club": "BVB",
+   "league": null,
+   "tag": "Transfer",
+   "title": "Niko Kovac [Trainer] - Borussia Dortmund - Forum | Seite 864",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaU4wbW5lekxlaThhaHc4YlFkY3ZlSFM5eW1GbGc5QUE2QXEzUzNUUFE3aUJiODVtS195Y21laFhLT0wyNUg3VWd2Y3dsckRGbEVPUGQzYTdvMERzVHV6S2dxSjVJSkwxdGd4amduZm8wWjF1R0ExNWZUOGtFMlNYWWR0VmpuN3d6WGpNaWY4MFM0NTFDcG5ucHE2Z3ZuZw?oc=5",
    "img": "",
    "ts": "2026-11-29T22:59:00+00:00"
@@ -1136,7 +2335,7 @@
   },
   {
    "club": "BVB",
-   "league": "Bundesliga",
+   "league": null,
    "tag": "News",
    "title": "Kovac hadert: \"Entscheidender Punkt war das nicht gegebene Abseitstor\"",
    "summary": "Nach der 1:2-Niederlage gegen Leverkusen hatte Niko Kovac vor allem Schiedsrichter Daniel Schlager im Fokus. Der BVB-Trainer war mit einigen Entscheidungen nicht zufrieden.",
@@ -1147,7 +2346,7 @@
   },
   {
    "club": "BVB",
-   "league": "Bundesliga",
+   "league": null,
    "tag": "News",
    "title": "Dortmunds deutliche Schiedsrichter-Kritik: \"Zwei Fehlentscheidungen Minimum\"",
    "summary": "In einer zu passiven zweiten Hälfte hat Borussia Dortmund nach Führung gegen Bayer 04 Leverkusen noch verloren, wozu es aus Sicht der BVB-Verantwortlichen um Trainer Niko Kovac in erster Linie wegen Schiedsrichter Daniel",
@@ -1158,7 +2357,7 @@
   },
   {
    "club": "BVB",
-   "league": "Bundesliga",
+   "league": null,
    "tag": "News",
    "title": "\"Manchmal rächt es sich eben\": Die Gründe für die BVB-Niederlage",
    "summary": "Borussia Dortmund verliert gegen Bayer Leverkusen mit 1:2 und kassiert die erste Saisonniederlage. kicker-Reporter Patrick Kleinmann erklärt die Gründe dafür.",
@@ -1300,6 +2499,17 @@
    "ts": "2026-11-29T20:35:00+00:00"
   },
   {
+   "club": null,
+   "league": null,
+   "tag": "Transfer",
+   "title": "Spiele ohne FCB-Beteiligung - FC Bayern München - Forum | Seite 46196",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbUEtWmJoN0pJSW5sYnIwdF8wbTdvWDdHYlhuWHFjMFBEakxud19WRlkzNmo1cF9fb0E3ZVJfZ2VXVVFGX2FJSTdtekl4V1VpSjExcjJON1NCYi11RzB3TFFmdE8wckNWT0RNM2lIY2NMT0I2dnlBWFp0el81S1JDLTNxRXRodjNHbmlva1FqTDhMNVoxUzctWnRNTzN5Y1JmMFluc1NITWFWMzg?oc=5",
+   "img": "",
+   "ts": "2026-11-29T20:31:00+00:00"
+  },
+  {
    "club": "BVB",
    "league": null,
    "tag": "Transfer",
@@ -1323,6 +2533,17 @@
   },
   {
    "club": "BVB",
+   "league": null,
+   "tag": "Transfer",
+   "title": "Unsere aktuelle sportliche Situation - Borussia Dortmund - Forum | Seite 3706",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVEFnem9lLXNIN2RVUE93dlcwR0FENkJfR1FtdE1GVzhIZjM3b0tIc0NpbXhFcXlSQmwweDBmSl90LWhJZ0RzbmlwOVdFSUVObFQ0X2VoWC1pYmwxVENQdndOcjVRdUhfSURrMDFLUi1GRzRMVFNMZzMySG51VjZtSzZmQ0VKMmtFdVRRNDJvaVdKaUtQb1BteVlWUVczN1FXUGRpTENhTjctTFFB?oc=5",
+   "img": "",
+   "ts": "2026-11-29T20:29:00+00:00"
+  },
+  {
+   "club": "BVB",
    "league": "Bundesliga",
    "tag": "Transfer",
    "title": "BVB kann sich nicht absetzen: Bayer 04 dreht Spiel – 100. Bundesliga-Tor für Schick - News-Forum - Forum | Seite 1",
@@ -1342,6 +2563,17 @@
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcHRTVm1aYVhlaTBITHN0di12NW9ZLU55Zzd4N0RwTE5vNW5iUEF0b3RpZ25IeUZxa3JQR3MzRUQzZlY0Ylg5bjZKaDRfYk05VDRqYTdVZ2JaVXdSWnpEMmhjMGh5OUJuUDNCbTNxWWhvWWhnNjBzV2I0bHZMWDI2Y1M5TXgtM19LQUpueWszVUxhWXhKTGtpNmhsem5WMkFXUGlRdU9QNHhiS21vZm16NjRqVnd6NVZreW9YYi10bXNJNE1rbnpvTzRUSzd4Qm5mbzgzX1kzdkk5OWNjZU9HdnpJZw?oc=5",
    "img": "",
    "ts": "2026-11-29T20:27:00+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Transfer",
+   "title": "Spiele ohne FCB-Beteiligung - FC Bayern München - Forum | Seite 46195",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLUdtbW1fdE5PbjY4UjNEWGZub2dFYlY0RVNFX2QtUDYwMi1FWjByU0daRWJuNTFTUDd2SklhSGRUcmdMcWRVYWVHeTBGVGdLLVBvalJFQ2JQOVFpWENSbVh4VlZGcHpZUjJXSndYTkt5WnR1d3FocEpiY05lTDBPcTFjRWNVZ2RUMWQtU0JyVER0U1dMQS1JMDJsSTZmeDZzdlhz?oc=5",
+   "img": "",
+   "ts": "2026-11-29T20:26:00+00:00"
   },
   {
    "club": "BVB",
@@ -1378,6 +2610,17 @@
   },
   {
    "club": null,
+   "league": null,
+   "tag": "Transfer",
+   "title": "Spiele ohne FCB-Beteiligung - FC Bayern München - Forum | Seite 46193",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMkJvakJGVVhZLWJ6czNxTG9BanhiaHgycUNsWEw1VC1XYmhSbGZKRkRlS1NIbUZjUHNqVF9JUGtNWDJidlhsUlB0M1ZGS1lRNmxOSmN4R09VUFp0UHUycmNiYTVSTVVRYTZhNS00RXNGMW9PYmU3VTdsbWV6SWNSODBGdzJwaC00ejBCbi1yZFFtZE1WMTZvSGNIUGRKUk9NLVdB?oc=5",
+   "img": "",
+   "ts": "2026-11-29T20:01:00+00:00"
+  },
+  {
+   "club": null,
    "league": "Bundesliga",
    "tag": "News",
    "title": "\"Ärgerlich\": Frust und Stolz bei Schuster und Co.",
@@ -1410,6 +2653,17 @@
    "ts": "2026-11-29T19:35:23+00:00"
   },
   {
+   "club": null,
+   "league": null,
+   "tag": "Transfer",
+   "title": "Spiele ohne FCB-Beteiligung - FC Bayern München - Forum | Seite 46190",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYS1ZN2tjcDhRVHd1eXdZRy0xTTJtdjd4NjZ2Q1NVN3JCR1pCcC1oeHp5V3ByRE9iT1VkWHB1V0ZLNWFKeWZMcXZyTVN5VTMtNTJZSmpacjQxajUyWmlvdGp5UTNlRzU2cWlwUU84U3F6NHJVZ21tZFVBSFhHeVFSU3I5dzF2djBDM0REa0xYVTZrelMxMTNQVjNXbjBEMDlXWWI0?oc=5",
+   "img": "",
+   "ts": "2026-11-29T19:35:00+00:00"
+  },
+  {
    "club": "BVB",
    "league": null,
    "tag": "Transfer",
@@ -1430,6 +2684,28 @@
    "url": "https://www.kicker.de/kann-gut-antizipieren-gluecksmomente-fuer-baumgartner-und-henrichs-1276281/artikel#omrss",
    "img": "",
    "ts": "2026-11-29T19:30:00+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Transfer",
+   "title": "Nerlinger und Hamann über Musiala-Absencen beim FC Bayern",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTjBvRnRUQ1g4SXg3eV96S0NFVUE4d1RHd1Y0bGpPMzNpV2JXbmo2MGJORGYxRHZQQV9JbEphcUZmZmd4M3RXUnFMVC1sQkt3UUVNVElNZlFxTHFMZ2ZRb010cU5XTEl0R3lDS1FuX2dVWEJVUHNiS2c1YzNhWGZvV0VHLV9kTE5rUFp5bG5xSXd4TXlOTHh4YUROMFl2TW16eFBialROZXY4RUNkNzVVdA?oc=5",
+   "img": "",
+   "ts": "2026-11-29T19:08:00+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Transfer",
+   "title": "Dietmar Hamann spricht FC Bayern die Wettbewerbsfähigkeit ab",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUlVqUVRoUjhBLXRSRndGNjNESVk0TlJtNHpnS1JRc0hYSHRyekRVSG9aZ3lyNDNKUldrVVRQZ1VvVzEzS29Ub3BiOEtBcFVyX0ktbXB5eWdacWlfVmRSM1NiU1dZWG5XdW1nYkJ2ckloQ1FoV1FBNXR3S05KSEF3dTR4eV9Zcmhqb3owb1VQM2hvNElic2ZtS29vR1AwWWxqdUxVOTJReUdZV25qelgtelJWOXg?oc=5",
+   "img": "",
+   "ts": "2026-11-29T18:59:00+00:00"
   },
   {
    "club": "HSV",
@@ -1463,6 +2739,39 @@
    "url": "",
    "img": "",
    "ts": "2026-11-29T18:30:00+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Transfer",
+   "title": "0:4 schon zur Pause: TSG Hoffenheim geht gegen FC Augsburg unter",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWVRMdGgzbDNsS09wTllNUW83dUxWQmRqZmJZajNFaUtXeVJHYXFWOE9xSzloUTViWE1IM29oWjJtSUNlVE8wNjJvMm04WV8xdWR3Z3ljZEZqanR0OExhN3VQaGFJVGRqUndFMkdJUFg3ejRaOVNXY2UtLWRTcUU3NndqRVRNY0ZobFBUVzA0S0drSTJNWGhFLUJUcEZZSHgzWHM4czhmLUJwZVIyNUE?oc=5",
+   "img": "",
+   "ts": "2026-11-29T18:28:00+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Transfer",
+   "title": "Christian Nerlinger über die öffentliche Debatte um Jamal Musiala beim FC Bayern",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaF9CVE1iOVRFaUVkSEVuSHZOM3hSWTBGdHVHdl84MktMTkdJcElLRmFEQnB6Rmtfc2Z3MkdNeWpObkFyTWdXVlpVTW9mbTJMQ3c2U1JfQUxmUTdhU3BsNVNyZ2RHeWx5NWh2NWlKcWdndkF3YU40bzB4R0MtRU1WaWZkYmUwZmN1RjdSOGZkV0s0OUd0bXVqOG1tLWhYMDd4RUExazJhdkVvTkdHTHZ6c1cybEYyZWoyaElvXzBuRzVENU9wWEZFMTU4dlRyNW1k?oc=5",
+   "img": "",
+   "ts": "2026-11-29T18:23:00+00:00"
+  },
+  {
+   "club": null,
+   "league": "3. Liga",
+   "tag": "Transfer",
+   "title": "Aufstellung FC Ingolstadt 04 - Jahn Regensburg 1:1 | 15. Spieltag, 3. Liga 2026/2027",
+   "summary": "Gemeldet von sport.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaGJGUGdUNGNoanNKVTJSUzJHR1ZrWDZUa3N2MkhYQ1JtRFpIRnNubWZhU0hqVzd5a2xyNjhhWHJXRzJUNklvczl4XzVCcHdvWlZxeFhydk9PbnJQRXdaZ0xlZXF0c3dyNnhhdnBCOUdHVmJrTnN0Zm43Mjd5ZTBmX0lfdHlVYmZySmNXcXo5TWJUdC1nSXZNXzg1bk42cEVlQnQzc3dMTzQ?oc=5",
+   "img": "",
+   "ts": "2026-11-29T18:05:54+00:00"
   },
   {
    "club": null,
@@ -1520,6 +2829,17 @@
    "ts": "2026-11-29T17:39:00+00:00"
   },
   {
+   "club": "BVB",
+   "league": null,
+   "tag": "Transfer",
+   "title": "Liveticker - Borussia Dortmund : Bayer 04 Leverkusen",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ub2pwZUtvX1h4RVVrbHNLSTd1TmlEb21ISFdMLW1ObThCT0VaTWlFTFpjdkhqaG82Ym9DOEpyRUVQSUdDOHZGOWxSRVBrYWJDZ2FpZEozTFlRV0xXMUJlV2MzSXNKb0pmbkE?oc=5",
+   "img": "",
+   "ts": "2026-11-29T17:34:42+00:00"
+  },
+  {
    "club": null,
    "league": "3. Liga",
    "tag": "Gerücht",
@@ -1529,6 +2849,17 @@
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX1lFZllDS1hHN3owQ0FIMHg2bEllQm5Qa252RVB2eExVMXBtZ0pVYVN5NGZJNk5YdlY1MzVOMG9ON2F3ZGlHV00xUi1PX25Oak0xeS1tTHJ6V0pLdVdqR2hQMlRVT1JqRmFCay1jUG8yOElTSFhscnpEZWgxaVFkNy1TbUJtMWZIMVEtVlVjZm1DVFFva1V3?oc=5",
    "img": "",
    "ts": "2026-11-29T17:32:28+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Transfer",
+   "title": "Allgemeine Transferdiskussion - FC Bayern München - Forum | Seite 12513",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSjBPRDFtYmd6SHlJX3Q0aWF3c2RORkZQTE5RYmpkQlRINDZsakVCZy1xaGhWME9aYmlYbnZibzdaU3JjTi1ObVF6QnFCZW1JMVZUZzZwQ2JZMm5ZSTJJSDhBbWRHYTJDRlcwY2RmcS1vellLSW5wVlJ1SXZXaE5qWHBQZEtGSUFIZUpidXFXMUI1TzlGeUxtaW5QM0JpSGlXWU9MR0Rn?oc=5",
+   "img": "",
+   "ts": "2026-11-29T17:17:00+00:00"
   },
   {
    "club": null,
@@ -1620,6 +2951,17 @@
   },
   {
    "club": null,
+   "league": null,
+   "tag": "Transfer",
+   "title": "Spiele ohne FCB-Beteiligung - FC Bayern München - Forum | Seite 46180",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdDNlRDZIWU5KRE5WWDNLWnBjNXlnR1dpNkNGZGJjZnptSGtPMm9FVktsc3hMQVNSRXV0Mm9aa0t6RTFNeENiYzl4T2QtZENrZUdieWJxV2p3cTdieVNrSC1xRHFPdldFMU5reDZtRDhNTHpmc3hhc2lzMGF0SFFnSzZ2dmlXZER0MW9TQXUxamk5QWhtZEpCd1h3QXNrYWtuMkhZ?oc=5",
+   "img": "",
+   "ts": "2026-11-29T16:34:00+00:00"
+  },
+  {
+   "club": null,
    "league": "Bundesliga",
    "tag": "News",
    "title": "Baumann jetzt Dritter: Die Rekordkeeper der Bundesliga",
@@ -1688,6 +3030,17 @@
    "club": null,
    "league": null,
    "tag": "Transfer",
+   "title": "Florian Neuhaus [10] - Bor. Mönchengladbach - Forum | Seite 1115",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXB5X2JwYXk4YWZ4SWZxSEUzajlkNUJxd3U0Y05YVVo1ckxNdkpsV05JVDJxM2VYT2d3SWxqVm1obENFY3pOR3dDbEUzbGJ6eTZOZEtjYWdXbl9yOFBha2o5TUxPRUhWdnZNT010STR0Rm9BX2RPV2hLdWRiWkFXamtwaUVfRm9pdHIyMWtRV0NMSWF4Yjc5OWNBbUpVQQ?oc=5",
+   "img": "",
+   "ts": "2026-11-29T16:19:00+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Transfer",
    "title": "FC Arsenal gegen Manchester City - das Topspiel der Premier League im Liveticker",
    "summary": "Gemeldet von Sky.de",
    "source": "Weitere Medien",
@@ -1705,6 +3058,17 @@
    "url": "https://www.kicker.de/vfr-mannheim-gegen-fsv-frankfurt-2026-regionalliga-suedwest-5238914/spielbericht#omrss",
    "img": "",
    "ts": "2026-11-29T16:17:09+00:00"
+  },
+  {
+   "club": null,
+   "league": "2. Bundesliga",
+   "tag": "Transfer",
+   "title": "2. Bundesliga - 1. FC Kaiserslautern - Forum | Seite 1989",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNUZQbEJxTlFoSDhiSDUtNmpDUHFOWnlVeUlvV1RvSVMtSlk2MnNndW1pcS1hZ2dmVHVEOWhsMkU2clV1c3dBYkxvbnRwM2dXdWJyS3ZFeUZicmRJbFhkNEltSFh0ekREZWk5aEd5dzB6cUtZNndzcVBsWXM3TUdySVZHRnFiV20xYkNlX2gwNGJwdHFG?oc=5",
+   "img": "",
+   "ts": "2026-11-29T16:12:00+00:00"
   },
   {
    "club": null,
@@ -1900,7 +3264,7 @@
    "title": "Transfer Update - alle Wechsel & Gerüchte im Überblick",
    "summary": "Gemeldet von Sky.de",
    "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcHpqSHcyS3VNVWEzTG1iejZjMElpdHFwaDBnOHFhbmxXS1JBV2VyZkFPY3NncHhOX01wWG9VWkJrNUt3bVRYbWpwbWZyZE5qd1REMWI3VDZ6NVdUM0dhUWxad3U0R3k0X2MtQjR5b1FBTkJFOWxhc1lBNmIzNFlrZjdoQkJPbURPLTVZWUkzLTQ4bjQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSUk4N20yd09WRExfa1VRY0dEWVV3aHQ4YlMwV083czdMcUhUNWJQdnplQkJ4V0Q5LVVpSnFGR1lJdHBLM0JlWmdIU0t5RDJIWkQ2V2pzNXQ0cFFyZHFkdUZjSXJJbUM5bF9LQmt5eHZiQkVUU2w2X09OemJZREpmSS1QbjZremE0anNCVnYwSG85WUU?oc=5",
    "img": "",
    "ts": "2026-11-29T14:34:00+00:00"
   },
@@ -1911,7 +3275,18 @@
    "title": "Transfer Update - alle Wechsel & Gerüchte im Überblick",
    "summary": "Gemeldet von Sky.de",
    "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSUk4N20yd09WRExfa1VRY0dEWVV3aHQ4YlMwV083czdMcUhUNWJQdnplQkJ4V0Q5LVVpSnFGR1lJdHBLM0JlWmdIU0t5RDJIWkQ2V2pzNXQ0cFFyZHFkdUZjSXJJbUM5bF9LQmt5eHZiQkVUU2w2X09OemJZREpmSS1QbjZremE0anNCVnYwSG85WUU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcDRpNl9jTkg5SmczMnBJRTNnVWRET0U2d1VDeDlIdTBidTVSOXVMQ09udlIyTVI1NWhhNGxHZ2Z5cUlkSGtxLWdkMzkyZ3lNZWFYWTZQVC1udi1UaUN6b3F2alktVTFzWEtiZDMza0FUQXg5Q2J6WHFhYk5LeXdFWVZIWDBwd3FJNXIzYTBySXhHNEE?oc=5",
+   "img": "",
+   "ts": "2026-11-29T14:34:00+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Gerücht",
+   "title": "Transfer Update - alle Wechsel & Gerüchte im Überblick",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcHpqSHcyS3VNVWEzTG1iejZjMElpdHFwaDBnOHFhbmxXS1JBV2VyZkFPY3NncHhOX01wWG9VWkJrNUt3bVRYbWpwbWZyZE5qd1REMWI3VDZ6NVdUM0dhUWxad3U0R3k0X2MtQjR5b1FBTkJFOWxhc1lBNmIzNFlrZjdoQkJPbURPLTVZWUkzLTQ4bjQ?oc=5",
    "img": "",
    "ts": "2026-11-29T14:34:00+00:00"
   },
@@ -1969,6 +3344,17 @@
    "url": "https://www.sportschau.de/fussball/bundesliga/sc-freiburg-gegen-rb-leipzig,audiostream-sc-freiburg-gegen-rb-leipzig-110.html",
    "img": "",
    "ts": "2026-11-29T14:15:00+00:00"
+  },
+  {
+   "club": null,
+   "league": "3. Liga",
+   "tag": "Transfer",
+   "title": "Rekord in der 3. Liga: Leo Sauer kehrt beim U21-Spiel des VfB Stuttgart nach Verletzung zurück",
+   "summary": "Gemeldet von Tribuna.com",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVURBZ0t6WE04aFdUR05VVURucG92WEVFUEdXaW93ZjYwaFRZRFlRaTY1ZW1Bb2U1ZzJfQWFocHhlMDZGN0YzcDZPV25TdXNkZHNpRzQ2dm9PUEUzcVVOa2tXREtBejFfbHdVUEFXcjdBRGRNWlNhdTFEX2lxUkRMSC0xYlFVQmxkbTBaWk5BSEhlU0tPWks2X3FTaUFSWEo0LThsOGlCV3ZtQVR4SFBmXzhpamQwWm1XalNkRzBzQzdrb3kxd1llTNIBzgFBVV95cUxPNWRFcUJyYmVuRWRMRS1xMUdzZXBCY09mVW52d3VWcXRseXJ1T0hrY2lZcGtQVlV0aUtSamZjaC0xaFRpVUtBNjJQUlktTDN2RERaejU1ZFlWWUliUHVmQkRBWHdLZXNTOGpWdlhZUU5KWFdINWJlTDNXam5QdWl3N2d4a29LWDl2X09WbGRyeHJXTTVrNzNmSnpBTlJWLTEzbWZTOGxiQnZ5eWlBRjlUMnN5ODlYUFRPU2dBXzhBcEhHcnM2ck1PUzU2MTFaUQ?oc=5",
+   "img": "",
+   "ts": "2026-11-29T14:09:00+00:00"
   },
   {
    "club": "HSV",
@@ -2038,6 +3424,17 @@
   },
   {
    "club": null,
+   "league": null,
+   "tag": "Transfer",
+   "title": "Uli Hoeneß sendet Kampfansage an die Konkurrenz",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZGZVLWRQYlV3N3djakZudXdDUU90c0t5SEl4RmljVVpmUjRCdGZzTTN1bDVKWXNWdmNCN2lNTkctQWdXcjFlVW54Rm40S2FRazc4YXFTYUUzVWtyRmk1U3FBaG9uaG1KVm9LQlhEdE14dzhiWHRNWWhSMEhYc1duMVZRZVlwbGN2T3JjV0stWmJybXFGZ2t5ako4UUFxS0cyZWU4?oc=5",
+   "img": "",
+   "ts": "2026-11-29T13:23:00+00:00"
+  },
+  {
+   "club": null,
    "league": "Bundesliga",
    "tag": "News",
    "title": "\"Hoffe, du vergisst das nicht\": Kettemanns bemerkenswerte Botschaft an Muslic",
@@ -2060,10 +3457,10 @@
   },
   {
    "club": null,
-   "league": "2. Bundesliga",
+   "league": "3. Liga",
    "tag": "Transfer",
    "title": "Rot-Weiss Essen: Die imposante Siegesserie verändert auch die Transferpläne im Winter",
-   "summary": "Gemeldet von WAZ | Westdeutsche Allgemeine Zeitung",
+   "summary": "Gemeldet von WAZ",
    "source": "Weitere Medien",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYXY2NVJuODZSbkE0UEEzMkhoMWExamp5cFFYQzZFQl9BSmdTNV9BSXY4NVByd0lfZVZmVlRzWnFJazhKNTc4QlAzOXVZNnNwMnl3RVo0NDhLak1TY1UwWVI4QTJTeDd4NHdCZElrWENpSHhMYlQ0M0JZNkFsRFd6VTFNNFFUY0x4ZUpiUUlZT2ZhWFVWNXFrTjQ3b3ktUm9rWVA4bXNsYlhVeVF5Y2xtUFNnRUxlZ0xWWml1WjRHQko5b28zV0lldkg4cVNsUGhmMmhV?oc=5",
    "img": "",
@@ -2807,6 +4204,28 @@
    "ts": "2026-11-28T22:01:00+00:00"
   },
   {
+   "club": "BVB",
+   "league": null,
+   "tag": "Gerücht",
+   "title": "Transfer Update - alle Wechsel & Gerüchte im Überblick",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9oYnBnbms3UUJGbjNGalJsZVNKbXJmYnNtdGFfenhKU0pVYmR4YmZ2QXFDOUJSRVJKQ2hBR3pWRnhPUDNTM1dGYWM1SWtBb2xtTlk5dU1ibG9LeWtpdzhqZkltZFZKMF9tN2x0VWFPTjE3WEFib1RNSk1VQ3VFZw?oc=5",
+   "img": "",
+   "ts": "2026-11-28T21:49:11+00:00"
+  },
+  {
+   "club": null,
+   "league": "Bundesliga",
+   "tag": "Gerücht",
+   "title": "Transfer Update - alle Wechsel & Gerüchte im Überblick",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZSGdha2YxVTN0aGRsbHhRLURLVWYxeWM2QmVEeHVPaG42R2NXa0FFeEo4czRuU0ROLVk4RWVJdU9vVFR6eE1mR1NrbDNjajZZNEJMbmZqeUhpalcyMlpWcGFjVUdyWjl6NGRGTU5VeTUtdzVsZ2c5MC01ZC1qdw?oc=5",
+   "img": "",
+   "ts": "2026-11-28T21:49:11+00:00"
+  },
+  {
    "club": null,
    "league": "Bundesliga",
    "tag": "News",
@@ -2830,7 +4249,7 @@
   },
   {
    "club": null,
-   "league": null,
+   "league": "2. Bundesliga",
    "tag": "Transfer",
    "title": "Union Berlin trennt sich von Trainer Mauro Lustrinelli",
    "summary": "Gemeldet von Sky.de",
@@ -2841,7 +4260,7 @@
   },
   {
    "club": null,
-   "league": "2. Bundesliga",
+   "league": null,
    "tag": "Transfer",
    "title": "Union Berlin trennt sich von Trainer Mauro Lustrinelli",
    "summary": "Gemeldet von Sky.de",
@@ -2875,6 +4294,28 @@
   {
    "club": null,
    "league": null,
+   "tag": "Transfer",
+   "title": "''Unterm Strich ist es zu wenig'' - Stimmen zu VfB gegen Frankfurt",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWGlnV2lGTWVmRnNtZnh5Z0VnQXZYelpLVXktUmJzOFVqNm9qaEJndXMxODZsWlVzQXFJTWNiWFZ5WDJFOTdMVDcyLWtLVFNKOHZsYW96aG44dHFLVWVKaWkwTExsR25GZEZGdU5OclBqczA2cGg3ZTl3MlV6TXM0TW1aTWxKODdEaS1EOXBnd01MX2J6ZlhyT3NoYV9MaTAzazd1djMwQUxSQmdGRXlRRm1CZw?oc=5",
+   "img": "",
+   "ts": "2026-11-28T20:51:00+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
+   "tag": "Gerücht",
+   "title": "Transfer Update - alle Wechsel & Gerüchte im Überblick",
+   "summary": "Gemeldet von Sky.de",
+   "source": "Weitere Medien",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSE03VEtHT1JheDNRa2ZtM0RKbUVlZUFMUlN2NFFyNHkxZXRVZk51QUZzY3p6cG9IMjlqbndib1lDQUNvZDItblppZGxISUxXZ014U2JTYXd3d3FjSVdMcjRBd3lXMlZyT0FUMFJrNWRxY2NISzZBQXF1YmZyOG8tWTZzMTI1TVE1aU5XWWlzUy0tbXc?oc=5",
+   "img": "",
+   "ts": "2026-11-28T20:49:00+00:00"
+  },
+  {
+   "club": null,
+   "league": null,
    "tag": "Gerücht",
    "title": "Transfer Update - alle Wechsel & Gerüchte im Überblick",
    "summary": "Gemeldet von Sky.de",
@@ -2901,28 +4342,6 @@
    "title": "Transfer Update - alle Wechsel & Gerüchte im Überblick",
    "summary": "Gemeldet von Sky.de",
    "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSE03VEtHT1JheDNRa2ZtM0RKbUVlZUFMUlN2NFFyNHkxZXRVZk51QUZzY3p6cG9IMjlqbndib1lDQUNvZDItblppZGxISUxXZ014U2JTYXd3d3FjSVdMcjRBd3lXMlZyT0FUMFJrNWRxY2NISzZBQXF1YmZyOG8tWTZzMTI1TVE1aU5XWWlzUy0tbXc?oc=5",
-   "img": "",
-   "ts": "2026-11-28T20:49:00+00:00"
-  },
-  {
-   "club": null,
-   "league": null,
-   "tag": "Gerücht",
-   "title": "Transfer Update - alle Wechsel & Gerüchte im Überblick",
-   "summary": "Gemeldet von Sky.de",
-   "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcDRpNl9jTkg5SmczMnBJRTNnVWRET0U2d1VDeDlIdTBidTVSOXVMQ09udlIyTVI1NWhhNGxHZ2Z5cUlkSGtxLWdkMzkyZ3lNZWFYWTZQVC1udi1UaUN6b3F2alktVTFzWEtiZDMza0FUQXg5Q2J6WHFhYk5LeXdFWVZIWDBwd3FJNXIzYTBySXhHNEE?oc=5",
-   "img": "",
-   "ts": "2026-11-28T20:49:00+00:00"
-  },
-  {
-   "club": null,
-   "league": null,
-   "tag": "Gerücht",
-   "title": "Transfer Update - alle Wechsel & Gerüchte im Überblick",
-   "summary": "Gemeldet von Sky.de",
-   "source": "Weitere Medien",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWndseGV6WUJHRmpzdzN5dHRjTnp6RmxJVlRJdlo0a2JOdHVKTWlhQzJMTlpESlZnOTZULURrdFdQUFg5cXBQNTBFZU4zMktYZ0hCaDcwZ0pjT1dNYUlsNDQ0d1g2ME01eDdPQXFPaUJ6SEl0SzhUVW85QTktWVVKbWZTdjZrMWNvWjRnLVNVaElvbFk?oc=5",
    "img": "",
    "ts": "2026-11-28T20:49:00+00:00"
@@ -2939,17 +4358,6 @@
    "ts": "2026-11-28T20:37:00+00:00"
   },
   {
-   "club": "HSV",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Vuskovic, Mario (500 Tsd. €, Hamburger SV) - Marktwert-Analyse - Forum | Seite 1 | Seite 1",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVFVsQ3ItSDQ4cGJaQnZsLTBMOTUwRVlCaktlUnNscEtoYUNGN2ozMUFPQi12WElqUG1HNkh5dUxCS0d5WHJ2TDBvNS1USTQtdE9YNWtrOURvMzludFliWGZTdlJ4cTdWVUhrN2NfM2NrZ1Rucnc4QVMtX2F2RWJvcVlacDgwQnp1UEc0SW5LY3c5dWtEWGQ3U2RxLUd1N2MwYjE3QnBRRzhUWUl6dGJF?oc=5",
-   "img": "",
-   "ts": "2026-11-28T20:28:00+00:00"
-  },
-  {
    "club": "BVB",
    "league": "Bundesliga",
    "tag": "Transfer",
@@ -2957,6 +4365,17 @@
    "summary": "Gemeldet von Transfermarkt",
    "source": "Transfermarkt",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaTVFazdkQUV4QzN5SFY0Ynh1Tkhha21KUVZUVmZIb0Z3R0JaTjgyd29JcGxWSDFBUWdVTXdvVThwS19VQVBZVm9XTGYwMmhBWG5IVHpENUhKMG9wRTRXcVM5a1M0Z0xGX2VfX3NteXVfcVZlMVFJSWRPRlJfckdjLXk4WkozbWFXNzN5VmNQVGN5T0lnVV9XOQ?oc=5",
+   "img": "",
+   "ts": "2026-11-28T20:28:00+00:00"
+  },
+  {
+   "club": "HSV",
+   "league": null,
+   "tag": "Transfer",
+   "title": "Vuskovic, Mario (500 Tsd. €, Hamburger SV) - Marktwert-Analyse - Forum | Seite 1 | Seite 1",
+   "summary": "Gemeldet von Transfermarkt",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVFVsQ3ItSDQ4cGJaQnZsLTBMOTUwRVlCaktlUnNscEtoYUNGN2ozMUFPQi12WElqUG1HNkh5dUxCS0d5WHJ2TDBvNS1USTQtdE9YNWtrOURvMzludFliWGZTdlJ4cTdWVUhrN2NfM2NrZ1Rucnc4QVMtX2F2RWJvcVlacDgwQnp1UEc0SW5LY3c5dWtEWGQ3U2RxLUd1N2MwYjE3QnBRRzhUWUl6dGJF?oc=5",
    "img": "",
    "ts": "2026-11-28T20:28:00+00:00"
   },
@@ -3038,292 +4457,6 @@
    "ts": "2026-11-28T19:22:00+00:00"
   },
   {
-   "club": null,
-   "league": "2. Bundesliga",
-   "tag": "Transfer",
-   "title": "2. Bundesliga - 1. FC Kaiserslautern - Forum | Seite 1988",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTF90QnFzb0txLVpnN3JHV3Boa0tmUThWTk9yOERfVjdJczdodC0yYlgzRC1UaWpseHo1RlpZeWhIbnc1SHp4LWJoZFpwN3hSbDlBYUI1T2hZTDI4cVZnc1RxTld3dUpqV3duQTR1UEhvWmpQeENVSEtDVnJ6YTdhWUVlX3p1dXozUXpyaQ?oc=5",
-   "img": "",
-   "ts": "2026-11-28T19:22:00+00:00"
-  },
-  {
-   "club": null,
-   "league": "Bundesliga",
-   "tag": "News",
-   "title": "\"Mindestens bis Weihnachten\": Kölner Torfestival beschert Wagner Ruhe",
-   "summary": "Der zuletzt häufiger in der Kritik stehende René Wagner wird nach dem Kölner Torfestival gegen Elversberg wohl erst einmal ganz in Ruhe weiterarbeiten können, \"mindestens bis Weihnachten\", prognostiziert kicker-Reporter",
-   "source": "Kicker",
-   "url": "https://www.kicker.de/mindestens-bis-weihnachten-koelner-torfestival-beschert-wagner-ruhe-1275993/video#omrss",
-   "img": "",
-   "ts": "2026-11-28T19:08:08+00:00"
-  },
-  {
-   "club": null,
-   "league": null,
-   "tag": "Transfer",
-   "title": "Nach zweimaligem Rückstand: Ebnoutalib sichert Frankfurt Punkt in Stuttgart",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUjNTRGJJUzhVdmFEeDlIY3Q3TW5WMWxodk53RHY3YmFmWEZCVTVuTGdldmJkbXRNekVEVm9oOFR1ZEhPaFBIZFYwYVhGMW5KbGYzcGNpTnZfWENoME9PdXNsaEhPa1VnaVNkbkdzbGw3TF9XNUR3OFRabnZsWE5WOTVGejJwa1RtOXNITl9HVGUyNmNCeGVLN2hRQ25HS08xbHczTFVLTzNVTGtmNGU1d0dKaGczcDZkY2xpdw?oc=5",
-   "img": "",
-   "ts": "2026-11-28T18:52:00+00:00"
-  },
-  {
-   "club": null,
-   "league": "Bundesliga",
-   "tag": "News",
-   "title": "\"Nicht bundesligatauglich\": Muslic nimmt die Spieler in die Pflicht und macht eine Ausnahme",
-   "summary": "Schalke 04 ist mit 1:8 beim SC Paderborn unter die Räder gekommen. Eine historische Niederlage, die Trainer Miron Muslic zu deutlichen Worten bewegte. Er nahm die Verantwortung auf sich, kritisierte aber auch seine Spiel",
-   "source": "Kicker",
-   "url": "https://www.kicker.de/nicht-bundesligatauglich-muslic-nimmt-die-spieler-in-die-pflicht-und-macht-eine-ausnahme-1275959/artikel#omrss",
-   "img": "",
-   "ts": "2026-11-28T18:49:06+00:00"
-  },
-  {
-   "club": null,
-   "league": null,
-   "tag": "Transfer",
-   "title": "Der Konkurrenzthread 2026/27 - Bor. Mönchengladbach - Forum | Seite 1678",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaTVrREh1aE02UkR2MndOdlZLc3hLYjk0bFQ1TXQxRW91amxOWGRFaGJmdVRJbkR4T0o3eXBpbkkzOHRhcGxVd2xQbUNLZm5qRUUtT3FFT3BoY2xPNC1MSERnT3d3dUQ2b2I0Q2NWaXpCaVJjbnZkWTlQeGsyZi1yazhZUW1nRjNWLTM3MFpWRHlEVlpOcFUwWEhxa01Qd1NJSmc?oc=5",
-   "img": "",
-   "ts": "2026-11-28T18:46:00+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Merlin Polzin [Trainer] - Hamburger SV - Forum | Seite 641",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM05iWE9yVUl2Z0xUenFVc085VkRyaWIzU2xYWTJWX255eUZpc3lHZ0J6Ump1dEF4bTZXd1pCRzVzTktBWDVOVDBtdGpFWmJBN2dFSEFuM1lnVmwyYmRYUHdkbWpnWTRmUDFDOG1KZnIxOGsyM2ZWNjlJSHBDRzVCbXJDWmpseGVBcXkwbGNoR1BxRHU2THRacw?oc=5",
-   "img": "",
-   "ts": "2026-11-28T18:43:00+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": null,
-   "tag": "News",
-   "title": "Polzin lobt Vuskovic: \"So aufgetreten, wie ich es von ihm erwartet habe\"",
-   "summary": "Nach dem 0:0 gegen FC Bayern stand beim HSV vor allem Mario Vuskovic mit seinem Comeback im Mittelpunkt. Trainer Merlin Polzin lobte dessen Leistung bei der Rückkehr.",
-   "source": "Kicker",
-   "url": "https://www.kicker.de/polzin-lobt-vuskovic-so-aufgetreten-wie-ich-es-von-ihm-erwartet-habe-1275980/video#omrss",
-   "img": "",
-   "ts": "2026-11-28T18:34:07+00:00"
-  },
-  {
-   "club": null,
-   "league": "Bundesliga",
-   "tag": "News",
-   "title": "Schalke 04 ist ein Gesamt-Kunstwerk des Scheiterns",
-   "summary": "Der FC Schalke blamiert sich beim Auftritt in Paderborn. Aber warum hat gar nichts funktioniert? Eine Analyse.",
-   "source": "Sportschau",
-   "url": "https://www.sportschau.de/regional/wdr/wdr-schalke-04-ist-ein-gesamt-kunstwerk-des-scheiterns-104.html",
-   "img": "",
-   "ts": "2026-11-28T18:32:00+00:00"
-  },
-  {
-   "club": null,
-   "league": "2. Bundesliga",
-   "tag": "Transfer",
-   "title": "Muslic nach 1:8-Debakel: „Es ist eine Schande“ – Rückendeckung für Schalke-Trainer",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVG92cnRFRG9HS1RPeFBvQy1JMG9BY2w2aGQxY1ZvdWxNUEgyWXlzRGNYMWpvdzNiSjBuTEdtazhvY2ZlZWk3QWxLaHRLUXZ4dnJjU2lELXQyN2h0RmFZd2Y3QjF3V1YtZ0pBd05zVmw4UnpuOHJFd0ZOM0NhaW1kS1FOYzlQdURLelVNVHVwUm43VllUSnV0VmxjWnFQaUF4blFFa1dubmYzenFUUzFvWEdrVUtvczVuYWg1c3JIcWV6ZHRpQlpr?oc=5",
-   "img": "",
-   "ts": "2026-11-28T18:32:00+00:00"
-  },
-  {
-   "club": null,
-   "league": "Bundesliga",
-   "tag": "News",
-   "title": "Konflikte, sieglos, Kimmich-Rot: Familienkrise beim FC Bayern",
-   "summary": "Der Platzverweis von Joshua Kimmich beim Remis in Hamburg wirkt wie die logische Fortschreibung der aktuellen Situation beim FC Bayern. Die Münchner stecken nicht nur sportlich tief in der Krise. Obwohl vor einem Monat n",
-   "source": "Sportschau",
-   "url": "https://www.sportschau.de/regional/br/br-konflikte-sieglos-kimmich-rot-familienkrise-beim-fc-bayern-102.html",
-   "img": "",
-   "ts": "2026-11-28T18:30:58+00:00"
-  },
-  {
-   "club": "BVB",
-   "league": "Bundesliga",
-   "tag": "Transfer",
-   "title": "Bundesliga Konkurrenz - Borussia Dortmund - Forum | Seite 5877",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMGU4aGh3dU9HYV9na0dwd0VSYW5CNENsVXNUOGZUTkwyTjlIb2xCOUdEeXBYeHdLTmhzSFVuRXpGQ3dKdjBPSVpGTF9OZ0FTTXFuclRSWnE0WjFQTUVsLVh4OV9pRE1lSmxIWm1mMTljYVpmbmViMWNfYXVZVkl2bEgwd0d3b1F6UzlZYWlHc212ZHVCSHhjcw?oc=5",
-   "img": "",
-   "ts": "2026-11-28T18:26:00+00:00"
-  },
-  {
-   "club": "FCN",
-   "league": null,
-   "tag": "News",
-   "title": "ClubMänner / \"Club-Gwaaf zum Spieltag\" \"Positiv bleiben!\"",
-   "summary": "",
-   "source": "FCN.de",
-   "url": "https://www.fcn.de/news/artikel/club-gwaaf-zum-spieltag-positiv-bleiben/",
-   "img": "",
-   "ts": "2026-11-28T18:25:02.293304+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": null,
-   "tag": "News",
-   "title": "28.11.2026 „Großartige Energie von der ganzen Mannschaft“ Männer Stimmen zum Spiel",
-   "summary": "",
-   "source": "HSV.de",
-   "url": "https://www.hsv.de/news/grossartige-energie-von-der-ganzen-mannschaft",
-   "img": "",
-   "ts": "2026-11-28T18:25:02.293304+00:00"
-  },
-  {
-   "club": null,
-   "league": "Bundesliga",
-   "tag": "News",
-   "title": "Erster Kölner Dreierpacker seit Modeste: Bülter \"weiß das alles einzuschätzen\"",
-   "summary": "Der Knoten ist geplatzt - und wie! Mit seinem ersten Bundesliga-Dreierpack hat Marius Bülter sein Torkonto in der laufenden Saison eröffnet. In völlige Ekstase verfiel er nach der Topleistung gegen die SV Elversberg aber",
-   "source": "Kicker",
-   "url": "https://www.kicker.de/erster-koelner-dreierpacker-seit-modeste-buelter-weiss-das-alles-einzuschaetzen-1275924/artikel#omrss",
-   "img": "",
-   "ts": "2026-11-28T18:23:05+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": "Bundesliga",
-   "tag": "News",
-   "title": "Kompany blockt Frage ab: \"Das ist nicht mal lustig, come on\"",
-   "summary": "Vincent Kompany spricht nach dem Unentschieden gegen den HSV über den Platzverweis gegen Joshua Kimmich und den Umgang mit der aktuellen Situation des FC Bayern.",
-   "source": "Kicker",
-   "url": "https://www.kicker.de/kompany-blockt-frage-ab-das-ist-nicht-mal-lustig-come-on-1275975/video#omrss",
-   "img": "",
-   "ts": "2026-11-28T18:21:10+00:00"
-  },
-  {
-   "club": null,
-   "league": "Bundesliga",
-   "tag": "News",
-   "title": "LIVE! Prömel mit Tempo, Knauff im Glück: In Stuttgart steht ein Remis zur Pause",
-   "summary": "Der VfB Stuttgart empfängt Eintracht Frankfurt. Der Trend stimmt in der Liga aktuell bei beiden - wer setzt ihn fort?",
-   "source": "Kicker",
-   "url": "https://www.kicker.de/live-proemel-mit-tempo-knauff-im-glueck-in-stuttgart-steht-ein-remis-zur-pause-1275272/artikel#omrss",
-   "img": "",
-   "ts": "2026-11-28T18:20:11+00:00"
-  },
-  {
-   "club": null,
-   "league": "Bundesliga",
-   "tag": "News",
-   "title": "Jetzt live - Knauff antwortet auf Prömel - SGE gleicht aus",
-   "summary": "Das Bundesliga-Topspiel am Samstagabend verspricht Spektakel und Tore: Eintracht Frankfurt ist beim VfB Stuttgart zu Gast.",
-   "source": "Sportschau",
-   "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12193885/vfb-stuttgart_eintracht-frankfurt/liveticker",
-   "img": "",
-   "ts": "2026-11-28T18:19:40+00:00"
-  },
-  {
-   "club": null,
-   "league": "2. Bundesliga",
-   "tag": "Transfer",
-   "title": "Razzia gegen Ultras Dynamo: \"Verdacht der Bildung einer kriminellen Vereinigung\"",
-   "summary": "Gemeldet von fussballdaten.de",
-   "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWUtSMTJoNjk2MDVMVjRHMDByb2cyZnF0SlYyWG5tUGJ0Z0g2Z2xIX1dxYlZZa0lwNFBVQ0JYYnc3LWtOazcwMEFUNW1oSTJGSzVySGVFMEpQSGRrZGpXTGNUc2lleW5uTFd4TGRTLS1pc3RMbFpXcGxKMFAtMXJPdnBIVmNENXFXN2JneTMtaXV6MnM?oc=5",
-   "img": "",
-   "ts": "2026-11-28T18:10:00+00:00"
-  },
-  {
-   "club": null,
-   "league": "2. Bundesliga",
-   "tag": "Transfer",
-   "title": "Liveticker HSC 2000 Coburg - SC DHfK Leipzig | 13. Spieltag, 2. Bundesliga 2026/2027",
-   "summary": "Gemeldet von sport.de",
-   "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONTAzOERrNDVDYXZsODIyM29hd3R2TV9OWThqaUdZTDRIZ29mWGlOZkNDREx1VWhld1E4M2NIOUtIUC1HdTRvVDgtaUJycGFOT3dXTElibDRvMHZvLUdIR1hTWjFQWHpia1UwMEVCRXVWUkZaQU5MUl92amNLS2tPUXA0S0I0QURlQ1dqSGx3Zk1yd2dTNkI5NUQ5WDM4R01vc3o0aQ?oc=5",
-   "img": "",
-   "ts": "2026-11-28T18:04:28+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": null,
-   "tag": "News",
-   "title": "\"B-Elf gegen B-Elf\": Vuskovics Rückkehr und ein erkämpfter HSV-Punkt",
-   "summary": "Der HSV hat sich einen Punkt gegen den FC Bayern München erkämpft, nachdem beide Teams \"personell gerupft\" antreten mussten, wie kicker-Reporter Sebastian Wolff analysiert. Im Zentrum der Hamburger Aufmerksamkeit stand d",
-   "source": "Kicker",
-   "url": "https://www.kicker.de/b-elf-gegen-b-elf-vuskovics-rueckkehr-und-ein-erkaempfter-hsv-punkt-1275970/video#omrss",
-   "img": "",
-   "ts": "2026-11-28T18:03:48+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": null,
-   "tag": "News",
-   "title": "\"Ich weiß nicht, was los war\": Kimmichs Rote Karte überstrahlt alles",
-   "summary": "Wegen einer Tätlichkeit ist Joshua Kimmich beim Auswärtsspiel in Hamburg vom Platz geflogen. Auch wenn er das Pokalspiel gegen die Hertha bestreiten darf, schwächt er sein Team damit weiter, analysiert kicker-Reporter Ma",
-   "source": "Kicker",
-   "url": "https://www.kicker.de/ich-weiss-nicht-was-los-war-kimmichs-rote-karte-ueberstrahlt-alles-1275963/video#omrss",
-   "img": "",
-   "ts": "2026-11-28T17:50:58+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": "Bundesliga",
-   "tag": "Transfer",
-   "title": "Unsere Bundesliga-Konkurrenz - Hamburger SV - Forum | Seite 512",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVlg4dGxja3docGZERVhuWkZ3NFdOQVVac2x0X3VIdWg5ZDg1OTJ0dnlCLUJuS1NrQ3RjN2QxQ1M4TWducVhEcTNZMTdONnJvNUVUeUtCTDgyaVFIQnVOelllbDlDRkRDUlBSX3FRRTdGcjNuQ3Bpd1BDYmFGTDVqOU54eWl5N01HOXNmN0xxbzYxVlZvYXdjY3A1Y25JWXdz?oc=5",
-   "img": "",
-   "ts": "2026-11-28T17:45:00+00:00"
-  },
-  {
-   "club": null,
-   "league": "Bundesliga",
-   "tag": "News",
-   "title": "Kettemann nach 8:1 über Schalke: \"Ich hatte erste Ahnungen so nach zehn Minuten\"",
-   "summary": "Der SC Paderborn hat beim 8:1 gegen Schalke 04 den höchsten Bundesliga-Sieg der Vereinsgeschichte gefeiert. Ralf Kettemann verriet nach dem Spiel, dass er schon früh ein gutes Gefühl hatte.",
-   "source": "Kicker",
-   "url": "https://www.kicker.de/kettemann-nach-8-1-ueber-schalke-ich-hatte-erste-ahnungen-so-nach-zehn-minuten-1275929/artikel#omrss",
-   "img": "",
-   "ts": "2026-11-28T17:42:32+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Mario Vuskovic [44] - Hamburger SV - Forum | Seite 386",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa3cwODN5M0dwNnIyd3UwU1V2ZWFyazdZRndlZjF2N1ZnYVRWclo1MnRydW9Ud2VZVXI3Q21mamxhOHY0WnVTTFpyd3hOdXhfUHVldEtzT2dyNy1sRXpDOUp2eUd6SGltLWdiSE10TjdEdFU5R18xUWhuRlNBMWQtNmVySEtSUHdZVEZnaVN5RV8tRzY3U3o4SDVPUms?oc=5",
-   "img": "",
-   "ts": "2026-11-28T17:42:00+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Mario Vuskovic [44] - Hamburger SV - Forum | Seite 386",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbVdFbmw0SGEyM3VjNUt1X3ZiWEtsdGtXRWdLdkJYbXNTYzJvUUpfbGhfeDRjVHlLOVBRZmFQYWdlaWdVY1NXQ1ZFejJCNEplOElDVmZOU3gwNGJ2ZTh2RjUxUWp2bFdxNlBueHdDTGF3S3I0cTBWZWY1Y2NzRlUwWXJyM0hXRDRESTE1dlFZVW5sWTA?oc=5",
-   "img": "",
-   "ts": "2026-11-28T17:42:00+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": "Bundesliga",
-   "tag": "News",
-   "title": "Kimmich zeigt sich reumütig: \"Völlig unentschuldbar\"",
-   "summary": "Beim Spiel beim Hamburger SV (0:0) kassierte Bayern-Kapitän Joshua Kimmich kurz vor der Halbzeit nach einer Tätlichkeit eine Rote Karte, die nun die Personalsituation beim FCB weiter verschlimmert. Anschließend zeigte er",
-   "source": "Kicker",
-   "url": "https://www.kicker.de/kimmich-zeigt-sich-reumuetig-voellig-unentschuldbar-1275933/artikel#omrss",
-   "img": "",
-   "ts": "2026-11-28T17:41:38+00:00"
-  },
-  {
    "club": "HSV",
    "league": null,
    "tag": "Video",
@@ -3346,347 +4479,6 @@
    "ts": "2026-11-28T17:36:28+00:00"
   },
   {
-   "club": "HSV",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Alexander Røssing-Lelesiit [38] - Hamburger SV - Forum | Seite 34",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOejhVV29selRYSkJDbDFTZktzVzNDY1FhTnJhcGR1eC16QXQwT3BjNWpLYmptMVlNTTZFalVENXIyNjAtUkE0QnhqMHNoNmRtT3A5RVBvZzNiZkdMdlVBbjRhb0h5WDNwYUtDeUpveE1jQVBEeGcwdmJaV3Rjc2loc1pWM01HSWdtbDNWbmtTbE4weWQ5SlhZYkV5OWVkeW8tcjdBRXM2dHZBNGht?oc=5",
-   "img": "",
-   "ts": "2026-11-28T17:36:00+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Alexander Røssing-Lelesiit [38] - Hamburger SV - Forum | Seite 34",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTWw5SG1jSkJ1Z2FRYzJKeXJiNGd5R24yZ1Z3ektmTmhySVlxRFFDM0gzaEgwbEhIZ0xnUlVJQ1pGSGQwX3FKeGlBSVd3bTFhS1ctcWNSSW1ZSElubGRsMUFEckJwWEhnRnJZRG94c054WWJxTVZLT1Z6N0lPRW9uOE00WlVwT1huejhPQnIxQ204RG16UWw4N3ZzeTZMV2dfMTRrZkNVTGcxQjd1?oc=5",
-   "img": "",
-   "ts": "2026-11-28T17:36:00+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Alexander Røssing-Lelesiit [38] - Hamburger SV - Forum | Seite 34",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMjhFNHFsT0JvY0VfNDBoTjNqZzJoZ04zUHBjSGdJYVlRbDEzNk9BVzVkazhZQ3JZSnl5alI1dUljTnNEYWw1dmUtRF9Qc2dESWwyaHlVUWZ0bG1BYVB0QXhZQ2Q0Zi1zUHAzaXQ1d2Y0bWxmSmNmeFFObDJFOWpzTXlZcWJTcXhfWHJHY2FOaTZYRDhwYW5xQ2VnS0gwRXhwWUE?oc=5",
-   "img": "",
-   "ts": "2026-11-28T17:36:00+00:00"
-  },
-  {
-   "club": "BVB",
-   "league": "Bundesliga",
-   "tag": "Transfer",
-   "title": "Bundesliga Konkurrenz - Borussia Dortmund - Forum | Seite 5876",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaVVNTmIzU3VyLUtZNy1TYnV4MDZQdGhzc0V6aUdRb3kwY3kxSUpHYnRfWVktRUNTVE9ENXRtQnJ2SHBPcGozS2lCampRU21mRDJTX2Y5WFZhVi1vN1FGaVE1QzJWMW9tQWNWV1lWNm1ja2M1X3FsbFZ4UWQwdk5hdkJld0JKYzZ6cmZsV21WeUZlVmFTc0szSg?oc=5",
-   "img": "",
-   "ts": "2026-11-28T17:20:00+00:00"
-  },
-  {
-   "club": "BVB",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Ticker Thread - Borussia Dortmund - Forum | Seite 9357",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUTJoZ3ZiUXdDMWVPM282eklQRVhfVWZ0a2tFcS10cDR4TDhxYlowSlUtdVNmZk16U003akx3clFKQWxNZXd0WVJlRy02X1lkMVBiWTRabDlFRlQxVU1zQ2tWZy1QTmY4eW94UGxEWHdQdWVfbjdTcE9VbHdYSDNRSHh2NzBtRHg0TkM2QjRn?oc=5",
-   "img": "",
-   "ts": "2026-11-28T17:20:00+00:00"
-  },
-  {
-   "club": "BVB",
-   "league": "Bundesliga",
-   "tag": "Transfer",
-   "title": "Bundesliga Konkurrenz - Borussia Dortmund - Forum | Seite 5876",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ2p4VEpRTmVYMUVJVlJiQ1gyTnZmbXdwcDNOdmFWQjJOdXZ4R3c5Q3FMdmlHQklzMEdPVVdqUWkyazA5WUdGYkFfSmlKLXZON0VIOG5STFBYbkNDdS1BOW1tZkhaNlRndDV1V0tYM1dIRWtSSV81MEdSNEpfUzRXTy0xY0VCaDl3Q2NRSTE2Z0JkYWgwSHM2aDFOdU9wRE8w?oc=5",
-   "img": "",
-   "ts": "2026-11-28T17:20:00+00:00"
-  },
-  {
-   "club": null,
-   "league": "Bundesliga",
-   "tag": "News",
-   "title": "Live hören: VfB Stuttgart gegen Eintracht Frankfurt - Bundesliga",
-   "summary": "11. Spieltag: Anpfiff des Spiels ist am 28.11.2026 um 18:30 Uhr. Eintracht Frankfurt spielt in Stuttgart.",
-   "source": "Sportschau",
-   "url": "https://www.sportschau.de/fussball/bundesliga/vfb-stuttgart-gegen-eintracht-frankfurt,audiostream-vfb-stuttgart-gegen-eintracht-frankfurt-110.html",
-   "img": "",
-   "ts": "2026-11-28T17:15:00+00:00"
-  },
-  {
-   "club": null,
-   "league": "Bundesliga",
-   "tag": "News",
-   "title": "Stuttgart muss bis Jahresende auf Senkrechtstarter Spalt verzichten",
-   "summary": "Der VfB Stuttgart hat weiter mit Verletzungspech zu kämpfen. So müssen die Schwaben bis Jahresende auf Yanik Spalt verzichten.",
-   "source": "Kicker",
-   "url": "https://www.kicker.de/stuttgart-muss-bis-jahresende-auf-senkrechtstarter-spalt-verzichten-1275923/artikel#omrss",
-   "img": "",
-   "ts": "2026-11-28T16:58:11+00:00"
-  },
-  {
-   "club": null,
-   "league": null,
-   "tag": "Gerücht",
-   "title": "Quo vadis, FC Bayern? - FC Bayern München - Forum | Seite 201",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ1BSR094UVFxZEZCa1d3MGNURFFiaF9KNUtUMEQzTUNySDd2ZUV5X0JpVURjWVBNNU9UYXgyd0xYd3VsSHdYZC1XUGI2M2RITVFCc0ZLNHBwajcwdFJ6UjBTd2NBUEV1T2xLQW1OTjc4SWRXR2tmYXQ3cWh3RXhVYW9oRHo4UDZNUHRzVUNIeTY4WkhOMnZj?oc=5",
-   "img": "",
-   "ts": "2026-11-28T16:55:00+00:00"
-  },
-  {
-   "club": null,
-   "league": null,
-   "tag": "Transfer",
-   "title": "Hamann: ''Für so etwas gibt es keine Entschuldigung''",
-   "summary": "Gemeldet von Sky.de",
-   "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdlc5d2ZiYjNYZzJqa2V4UG9OZDdYaURTSDhhR2ZzaUM2WFk5ZmtKSUwxUFFHc1NobGEzdzZ6Y1BOWlp4QlBhSkNpYWFzWEQxTVFyUHIwY1QzUEJEeXJZMXF6NlNBanFjRGtrWVM4WmZKWHVPX01DeFJwMmZvcDV1ODNvTmNuU0xBamJudXJyTS1zZ3FQb2QwWjlTUFNPM2NIbWM4Mw?oc=5",
-   "img": "",
-   "ts": "2026-11-28T16:51:00+00:00"
-  },
-  {
-   "club": null,
-   "league": null,
-   "tag": "Transfer",
-   "title": "Ilkay Gündogan aktuelle News",
-   "summary": "Gemeldet von Sky.de",
-   "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBYzBrZ2V1UjVBVWNTcVlhTUtxcndCU0Rva1BQc2FWbERPUTNSQ3dieGdaSU1ackVWNk9DdlhlYlBTS1o4Y2ZkMkxDSkVBcUE0UHVFMzNmSU5oVzFtaW9z?oc=5",
-   "img": "",
-   "ts": "2026-11-28T16:42:46+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Kimmich fliegt: FC Bayern lässt beim HSV weiter Federn – Debakel für Schalke, Köln in Torlaune",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPektKM0RvTGJ1X0hYSnBUbjlkb0lONEc3RXJwUGxrUzI0dnczQ19NTHBTbXJNZ2NwUFc0QUEzSXFCcDRlWi1kQVF3ZzlBRHVaTFlHVExidjJ2NGozSDMwNS1NbWd6akp4MFZCNFVIUVFyYW5mcWxLYU5IdGZaYTZfa0Y1N3JueVh4ZXp0d1dEd20zdV9jOGVGS2YzbTloYXZJelpESmdTUDZoUGEtZ1ZLekdzNU1jbXMydVFwQ2xjd2FLWDNxV1prdk5pWTJEdWItT2c?oc=5",
-   "img": "",
-   "ts": "2026-11-28T16:39:00+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Kimmich fliegt: FC Bayern lässt beim HSV weiter Federn – Schalke geht unter, Köln jubelt 5x",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQkhFSmVyZkF1eEJ1ci1PT1lZa0NpR1VORUVWSnZ2TG4tY3BMelFjckFmVGNDUHRraC01UElDaVVmNHZ1VEVQYjB0UGhWZWNnX191ZlpCSVg0U2hPMHdCRU85MkNhcGlNN291bWRfc01pTUxlYXEzZTRyM0J1WFV1SlJ5QzZYRjVtWVBHZEtsZHc4ZmJVWXZSZ01WUG10TFZseWF2bklJOTlUVG4xaE1NeFVTOTJMb3hhaVBQMXZmYWVQNHMwcmZQRl9iejI4UQ?oc=5",
-   "img": "",
-   "ts": "2026-11-28T16:39:00+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Kimmich fliegt: FC Bayern lässt beim HSV weiter Federn – Schalke geht unter, Köln jubelt 5x",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRjkzSVd0STRrVHVLRUpPQmdURy1sYUVmaHVTR3pnYmp6WVNvVlNPV0pBY1FPbGRkZ1UwYUozTE95RG5nNk1qb3Vvajl4TVUwb0FWeTQwWjRURDNMZFIxN0poMVZkNnhGQ1BHV3ZXVmVKVFc1ZnNwYjZZMWFELWZOSmZTLTU3UFl2am1wZF9SODFZaFVHQTlaV0dJY05lNEZqd05xZ1FCZzU2aXQwZG4tQ1I0RG5yeHlBc29xSXZVOTJQY2NlZ0NhSVItU1RLMG9RVkRubXo0S1dGWVM1NklWWW5QZHJKcEN6WDdsVmF3?oc=5",
-   "img": "",
-   "ts": "2026-11-28T16:39:00+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Kimmich fliegt: FC Bayern lässt beim HSV weiter Federn – Schalke geht unter, Köln jubelt 5x",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZHdnWXp6UVhkNlVTYmVTSDh5TTFyYUx3WHcwSzdWa0hTUUVuQTEwb2FXN0l3SFVzamYtTG9CUkc4QjlFbDZDVmlHMlRWMlVKOFlHT2YwYmt0allPOU5pVVQxbEJINEt2QjRMTk9rbkpfT1VLdkk3SW4wd2R4MFpwek1NSzVKdkJveFpFaFlyUVAzbGwzUXZmUkc0X0pGalViWmtBdjlZaE1TcFlWTFZuQVhQa0hnLWNwN0VYZjZONTd3Vk5VTlNsSDhlMnRxREFlUkZ2NnBLT3dKX25CYjR1cWpGRTBlRWJfRU90anhn?oc=5",
-   "img": "",
-   "ts": "2026-11-28T16:39:00+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Kimmich fliegt: FC Bayern lässt beim HSV weiter Federn – Schalke geht unter, Köln jubelt 5x",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZjFoQjlUb2VNNmJYOUJvenpoUzFDVVI2MGpZM1ltbF9pNC1BMzNjV2d5dGpjWFF1a0Q3bHRRREdVYk1vcFIzZlBVYjliZW81b2VaN1FlWExfVmJKY1JrYjZoejdtQjkyV2tlMzJQUVhqTWk2RnNhMkVRblExV1FuWHVtbGJKTXBNM25URkNNdk5XWEhRUW56Y01FMURpbXM0cFpMRDFwc0NmN3VrSG5lOU5qMXJORWRSd3Jha0dNTzZWSmJ3MGVxS1hvbnY1UHMyYUY2TEFYRkF2dXhBdTVCaExjcjg?oc=5",
-   "img": "",
-   "ts": "2026-11-28T16:39:00+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Kimmich fliegt: FC Bayern lässt beim HSV weiter Federn – Schalke geht unter, Köln jubelt 5x",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNc3lwZm1RaDRQVm5VdFlyUG5QTWU0MVNCYTU1VjRGYk93a0tFdnk0dkRDQkN3dlhnUHVKRWxtQ3U4blp2YVZ5UG1aS3AyaUlvVTd1eE5EcUQtU3JtZXVNVUNHRDNscnJfVGZzaHplaXpIMFJGbURLajBNZXZlaWRHdmxsdExmQXIzWkNpUHpIWVRHLWxzb3RzZ2p2dnU1eV9zRVBURURrSk9SM0dqNWNGenhRUzhucWlIbUJ6LVZJZWYtdzdmTnRMcU9OY0lodnhzNVhGLVAtWFFZY0o2bV9uMWpQRnA0YUt2aTcxdGZEem1qY1hNT21WRHB3?oc=5",
-   "img": "",
-   "ts": "2026-11-28T16:39:00+00:00"
-  },
-  {
-   "club": "BVB",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Ticker Thread - Borussia Dortmund - Forum | Seite 9356",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU251VlgtVXVYRG1GLTVJaHB1U2Z1T2lxeDlJdzR1SFQzUG40aDNBWkp1MFAweEdDdlVYVkVXdlB5ck5qOTRPcHUxZXRyTlFxQjFLZG12YXNmM0ltNDROOXN3Mlk1MWQ1MlV5UE9rdm1oYmc5WWhiaVA0bXJybS1kbWVmWEJTcTlob0xia3lR?oc=5",
-   "img": "",
-   "ts": "2026-11-28T16:27:00+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Der Taktiktisch (Aufstellungen, Analysen, Systeme) - Hamburger SV - Forum | Seite 497",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWk40ZDE5TDBia0V4dGpVeVlKUWk3NHBtcXNqWXZXdkQtOHFzNlJnZFAxMExONHJzdlVJOFBpNEVDa3BjZkVydklCTGVTYWVfTURkem15T29sTWRoTHdtUW11TWcyMDJRdEJ1LUNabVplNFBlaTRmMXZCcFZyOWRHMFc0VzFmM29CWE1nQUlTYmVnSE1XX1Y5V2k4TjNNZUtzLXhnQ1lLTnhMcXduWVhJbk5sYkQ5UWwwUHc?oc=5",
-   "img": "",
-   "ts": "2026-11-28T16:27:00+00:00"
-  },
-  {
-   "club": "BVB",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Ticker Thread - Borussia Dortmund - Forum | Seite 9356",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPODhFMjFxSVU2VU5WaXRDa3FvbnlnYlVQTnI1eExTR2I4NTFfckFJS29LWmVTTjR5ME9ka2luMVlEb19qYS1PY0RsOF8zT1ZPOWJCampmSzVxdWNRSzlrZnpBOFVtczM4RmxsV0ltQkZmVnFNLXgzek1VYU16X3U3V2xIRGRkcmRGUzJCNHkwYWlFQWRpT0E?oc=5",
-   "img": "",
-   "ts": "2026-11-28T16:27:00+00:00"
-  },
-  {
-   "club": null,
-   "league": "3. Liga",
-   "tag": "News",
-   "title": "Würzburger Kickers nach fünftem Sieg auf dem Vormarsch",
-   "summary": "Mit dem fünften Saisonsieg setzen sich die Würzburger Kickers etwas von der Abstiegszone der 3. Liga ab. Beim 3:2 (2:1) gegen Fortuna Düsseldorf präsentiert sich der Aufsteiger zeitweise dominant und resilient.",
-   "source": "Sportschau",
-   "url": "https://www.sportschau.de/regional/br/br-wuerzburger-kickers-nach-fuenftem-sieg-auf-dem-vormarsch-102.html",
-   "img": "",
-   "ts": "2026-11-28T16:24:53+00:00"
-  },
-  {
-   "club": "BVB",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Ticker Thread - Borussia Dortmund - Forum | Seite 9355",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTmtiSExkeEVxYUhSQ1RuMkNEVUhuSmJBRm1SbEpXS3pUMDdCekxvQkk0b1ZOUDJQaXg1ak9nWWJ6SGdFUVZxbEZRVW5BenpvLTYzN3VNbWdxRjN2V3hhd3RZWDFvY3RCdXFzd01iQWZqWVBNdUQwSkFCYmplaE1KMnVrMkhPbWZGNEQ1Vk9BYVJ2NkpoYWc?oc=5",
-   "img": "",
-   "ts": "2026-11-28T16:18:00+00:00"
-  },
-  {
-   "club": null,
-   "league": "2. Bundesliga",
-   "tag": "Transfer",
-   "title": "\"Ein Spielwitz und eine Leichtigkeit\": Herthas Gnadenlosigkeit gegen Karlsruhe",
-   "summary": "Gemeldet von fussballdaten.de",
-   "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLXNFNzNVNDd4WktiUzdkVHJDdGN0MUZDN0g0Tm9zX1NBM1l5SW55R3RDTmxZZGVUN1VuM1hScEpiS1FMRXU5cXB5VjZyczRheXZTbzFfcUhXNWpnYVY0dzB3SEdHUVN1UWY3bXNGSHBpNnNaMFpsLUNfM2RwYk04UE5Pc1FJZ2Y3dHBxTXdmaUtGcHl1MWpaNC1Zb1c4dw?oc=5",
-   "img": "",
-   "ts": "2026-11-28T16:10:00+00:00"
-  },
-  {
-   "club": "BVB",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Ticker Thread - Borussia Dortmund - Forum | Seite 9354",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU2IzUlhOZklFQ3lfTFdmeXNZbzVLLWN0TjE2X1l6QU1pS3pjT19kRWtTNW9ZV2dJeUkyRkNsQ1ltemRILUtGTnlaNDJJZG85cXNUc0JqTzNndXVZZ01ETTBPMXFuWU5hdTNZcGNnYklDTDlESXNhWUNIQ19nbGtRS3gzY3luSWhfeHZOZGpTd3BrZHd6cHc?oc=5",
-   "img": "",
-   "ts": "2026-11-28T16:07:00+00:00"
-  },
-  {
-   "club": "BVB",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Ticker Thread - Borussia Dortmund - Forum | Seite 9354",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaS1JbGpJelBfT1ZFYU14OFNmclE0c2FpTGFHaWF4Ymw3amlPdFFmRzFQN3ZUcm02dGFEWlV3LWR0TGd0X3ZscW9zNlJtQlRLY083azhoTnU2N0xQWjAxcjBPWjJsNTJuOGdxSG9tT0dnVE1TbVdCOVRWbGtMbzdMU2VFTXZEVkh0NmpyUVV3?oc=5",
-   "img": "",
-   "ts": "2026-11-28T16:07:00+00:00"
-  },
-  {
-   "club": null,
-   "league": "Bundesliga",
-   "tag": "News",
-   "title": "Jetzt auch Kimmich: Bayerns Personaldecke wird noch dünner",
-   "summary": "Als wäre die Lage beim FC Bayern aktuell noch nicht kompliziert genug, kommt mit Joshua Kimmich ein weiterer Ausfall hinzu.",
-   "source": "Kicker",
-   "url": "https://www.kicker.de/jetzt-auch-kimmich-bayerns-personaldecke-wird-noch-duenner-1275891/artikel#omrss",
-   "img": "",
-   "ts": "2026-11-28T16:01:08+00:00"
-  },
-  {
-   "club": "BVB",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Ticker Thread - Borussia Dortmund - Forum | Seite 9353",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaUREZ2Q0b3RTU3VQS3ZwYmhEX3MyLU1qNXFwVVdpVjZYa09PM1M4ZGsxWHlSamQtTzRxd1ZqVXpuYnNXNVhoaktaZHhyMnZmSWZmVVQycWJyU1JzYkYyQUJaa215SHVjYWFXRTFWTU01ZktkZk5DTUpSdFlaWWpRZmNfbnA3aG83QzktWmU2TFRtaU93Z3c?oc=5",
-   "img": "",
-   "ts": "2026-11-28T15:58:00+00:00"
-  },
-  {
-   "club": "BVB",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Ticker Thread - Borussia Dortmund - Forum | Seite 9352",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORWhCcHFiRFlDdHNsUmd1azNOUWw4Q0ZSWm9Gdm15NUtVVmdZLTFwb2dsaFFWRjRSRldjUzhrN1RSUTFDVFdqSzU0cXRfQnREcnAwcUIxQnZVaFlyQUFPaDZKZGFTSHBzRnVkdHV0YUpYZ1NMcEpwUkY2Sk9jVVFPNHl5X0UyVjMwZGlqX3pOdTVSaElMd0E?oc=5",
-   "img": "",
-   "ts": "2026-11-28T15:53:00+00:00"
-  },
-  {
-   "club": null,
-   "league": null,
-   "tag": "Transfer",
-   "title": "Dr. Stefan Stegemann [CEO] - Bor. Mönchengladbach - Forum | Seite 66",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb2stUzRzdFltckdzWXR0dEFNY0JEeWd2RklCeXFxbGtiaXpiekhpbUU0OHVBeWdRUnU4SjlaRWNtWHpkVENnUUt6YTNOSXJkRWRWXzA1VTl5MEdqcEtBcEdpXzdsdm1maXpKMzJtMXBaT19rY3luNlExamVldHBYOE51UHFIVG5BaUVEMlVNV0JadUtINUN6QWFR?oc=5",
-   "img": "",
-   "ts": "2026-11-28T15:52:00+00:00"
-  },
-  {
-   "club": "BVB",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Ticker Thread - Borussia Dortmund - Forum | Seite 9351",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSVZSUEZLaFZGcTJldldCY0gtLWFxb3UxdTZoanNrU21vNUFXWjJkYjVGbVBDRjB6N1lDeDJDeFFYbjI1dXcyaWFpX3lsQm9jcG5uQ0JSbHN3dURBSWphaUxaWG1kY00wWFdzTjkyNHFybWJlcXVESV9YeWxreUJXbXdyVWNvN0l3dXdOZnlB?oc=5",
-   "img": "",
-   "ts": "2026-11-28T15:49:00+00:00"
-  },
-  {
-   "club": null,
-   "league": null,
-   "tag": "Transfer",
-   "title": "13. Spieltag: Hertha BSC - Karlsruher SC - Hertha BSC - Forum | Seite 15",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMl9xU19fT0FBTUxSdnVWVFdzbUVLNzZEWmpGNEEyLThjSE1zaDBRZDB3RmNoRjZ1THN5ZEtUdG9vS2tncFVTS19kWW5QUGp5eFA5LUlVUDFSQU1pTUY4S0pISUp3N1pvUE5NWThhZk1vamJ1RlVQdGZlY09xYndyZ0swRXJjN1BTbVZVUldOS3JSZFZlMU5Ra2J5bC1Dei1YLUd4WHI0em1iQQ?oc=5",
-   "img": "",
-   "ts": "2026-11-28T15:47:00+00:00"
-  },
-  {
    "club": "BVB",
    "league": null,
    "tag": "Video",
@@ -3700,182 +4492,6 @@
   {
    "club": "BVB",
    "league": null,
-   "tag": "Transfer",
-   "title": "Ticker Thread - Borussia Dortmund - Forum | Seite 9350",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWVdPclFzRjdUby1mRERSd1A3cS1tVkZLcl81YWdDTkRjZW1oNnhScDJYVzV5Z1ZTeEVvUFFwN0lERFpwVjFQVHFYQVhmN3VCRU5RdnBOVTAwZExaekdicVoyZkNqWDk2TDJObXpScl9TTExrM2ljLUp3N0E5THRZekJPd1BwQkkydG4zc0YyaUt2NXBzYXc?oc=5",
-   "img": "",
-   "ts": "2026-11-28T15:35:00+00:00"
-  },
-  {
-   "club": null,
-   "league": "3. Liga",
-   "tag": "News",
-   "title": "Rot-Weiss Essen macht im Aufstiegsrennen Druck",
-   "summary": "Rot-Weiss Essen bleibt in der 3. Liga zu Hause ungeschlagen. Trotz schlechten Starts gegen die TSG Hoffenheim reichte es zum Sieg.",
-   "source": "Sportschau",
-   "url": "https://www.sportschau.de/regional/wdr/wdr-rot-weiss-essen-macht-im-aufstiegsrennen-druck-100.html",
-   "img": "",
-   "ts": "2026-11-28T15:34:00+00:00"
-  },
-  {
-   "club": "BVB",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Ticker Thread - Borussia Dortmund - Forum | Seite 9349",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdFJ5VEZJZWdreWRQLXFLODd1clRxdEJlR3lVV295SkU2WjRrSzVyWFE1ZHY4SC1FLXA3NmFNRzluVmFtX1ZScWc4aXZvR3hXX0V2QkgwVkJ3UDRzZUk1TVMxakFNQVZxWktDeUxtcFd0bHVvb1B3Z3hXYWtPX0hHLUhJTERMNVFxYzVVOVZoVkd6bUVnQ1E?oc=5",
-   "img": "",
-   "ts": "2026-11-28T15:24:00+00:00"
-  },
-  {
-   "club": null,
-   "league": null,
-   "tag": "Transfer",
-   "title": "Was für eine Szene! Kimmich brennen die Sicherungen durch",
-   "summary": "Gemeldet von Sky.de",
-   "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQUgtSDdZVURUSHRQbEhUSTdKbThwdXZnNGxDVmVXSkRWLUlXSF9fcnNkZ29WSWQ5aHVINnpvRDdDZzVpS1RKSEZFNXd1Rm8yazh4QVppc2pORFVhTENnZ25lQzJJWHJ2bkFWSlRVTFI4UVFHY284SWNBRTN4UktWTkVEWG8yeTRDbW1OU3pSU21KTkxYM29RZFBoN1hia2xLSFgxcUxXOGJ3YXVRbnlr?oc=5",
-   "img": "",
-   "ts": "2026-11-28T15:23:00+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": "Bundesliga",
-   "tag": "Transfer",
-   "title": "Unsere Bundesliga-Konkurrenz - Hamburger SV - Forum | Seite 511",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLWN0Wi1JazFPT1JCdkJoZHNyNjFQYzhtb2QxU2tmYVktM241OVlTU0JoLVRTdFpac1ZFSzRzUTZHVUZqeUJzVTRFMERsVXUzNWdXU3hleklxazN3VWFERXJWd2h2U2IxYUllRVFPTDQxVWVNbEF2bEpKLUN6NlEyeG56WGMwaVZzWC1VMGFyUVJYa19BbUVjcHctOGF1Skk3?oc=5",
-   "img": "",
-   "ts": "2026-11-28T15:21:00+00:00"
-  },
-  {
-   "club": "BVB",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Ticker Thread - Borussia Dortmund - Forum | Seite 9348",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTTBFN3E4UzlESzdNTFp5YXdmclRGcG5tSlowaGxQTXlGVkIxMldqeXhpcmhEbExMM2JIRm1lZDJYM3ZBaURuYlJkS2l5SWRIR24wTkh2SVYxZllqUlk2aHBWOUVUcGNMM2ZOYUFwRTRQZ1JfeEEwLWl2SmNaeVRUc1Fnc29CZkJuUmVKcG1keHJ2eG44T0E?oc=5",
-   "img": "",
-   "ts": "2026-11-28T15:18:00+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Nach Aussetzer von Kimmich: Zehn Münchner spielen beim HSV nur remis",
-   "summary": "Gemeldet von Kicker",
-   "source": "Kicker",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oR0Z2YVZEYnhkLVkzeEdhUWQtSnBqT1p6bG5qSmhLemt4SzVGWW5NLUczWllxT2l3bDdtMFBxT0l5WGlsdVhFcEVKOVhoRktfUFVlM2xoenN2LVN6b0VDNXhFOTFVMjFsMkwtOGdlRjRZQ1FfRUFMOA?oc=5",
-   "img": "",
-   "ts": "2026-11-28T15:15:02+00:00"
-  },
-  {
-   "club": "BVB",
-   "league": null,
-   "tag": "Transfer",
-   "title": "BVB-News heute: Bundesligist will Dortmund auf die Pelle rücken ++ Book will Italien-Durchstarter",
-   "summary": "Gemeldet von DerWesten",
-   "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYWtPWWMxcVVrbXZhLUZuN0syV2JveVNmOVVEaXlUQ056YWdJWW9zWjQzVnUtRzloRTlHdWJUM3NHVzVnY2owTW03MlFBTWtIcGliUEh6UFBqUjVUTkpVU3pZaWxWWEpYbWRCWWw0WjgxRUd4YlJNNVNQdnVpd0pXaXZkcWh0QzdoOFRJdVlZMG1lNGpkYTItd0lfZVFsdi1lTm5mbGFzdF8?oc=5",
-   "img": "",
-   "ts": "2026-11-28T15:09:59+00:00"
-  },
-  {
-   "club": null,
-   "league": "2. Bundesliga",
-   "tag": "Gerücht",
-   "title": "Vier Scorer gegen Karlsruhe: Brekalo zu gut für die zweite Liga?",
-   "summary": "Gemeldet von fussballdaten.de",
-   "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdG5XZXhtQzlhalBqQkRudldxdm5pNE0xTlR1bTlNc2VmVDJIanJDdF8xQ2R5U0dKdnNPaUwxWTRkQndDUlAyUzFhNTNXX3VSTXo2YUZnZlp3ZENGZzRMZ1M3SlFyRVZfczVoNGR0azJZQXBVS3V0V3RwVjMzcXUyc193X0wzT29aRk02b1RKRQ?oc=5",
-   "img": "",
-   "ts": "2026-11-28T14:50:00+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": null,
-   "tag": "Transfer",
-   "title": "HSV setzt Vuskovic gegen Bayern ein und verlängert Vertrag",
-   "summary": "Gemeldet von SuaraGarut.ID",
-   "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tT0VpRjBIN01DQlhVZmFfNDJWQVNzbUZyX3N1MkFGV2ZRM0ZsSVF5c3hLTHVScllXNkhfZkN3Sm80UHRnLVQ2Skt1eENWbkJrcFlIZEdCdlNXSEhaUmN3YWZB?oc=5",
-   "img": "",
-   "ts": "2026-11-28T14:45:00+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": "Bundesliga",
-   "tag": "Spiel",
-   "title": "Hamburger SV 0:0 FC Bayern München",
-   "summary": "Endergebnis",
-   "source": "OpenLigaDB",
-   "url": "",
-   "img": "",
-   "ts": "2026-11-28T14:30:00+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": "Bundesliga",
-   "tag": "Transfer",
-   "title": "Galerie Hamburger SV - FC Bayern, Bundesliga",
-   "summary": "Gemeldet von FC Bayern",
-   "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdmJWOGREb2oya1JfY1RqYUVtSTItVGFfd2RwMnZQWk5BTEpvVGxDU2Racjh0c2owVFJhbzRxMmJ2SGlEbHppc2l1SFQ3SkY0bkpoNDd5WUNpYS1jcFBUX2lHU0xRek1hcTJMajltWU42T2o5QVN0MGpSQUF5bmFPcUNwdldlbTNsQ1JnOGRRbHJOMXpjaUg0aE8wUU1rLVYxRzNWNVZmNXViR01MNXc?oc=5",
-   "img": "",
-   "ts": "2026-11-28T14:30:00+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Jannes von Diczelski [47] - Hamburger SV - Forum | Seite 1 | Seite 1",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeXRHa0IwejFmTzdzaUtNdEl1TGRnYl8td1hSbDBmWldXT0FmZ1A5VWdySGRIMUZNYy1WMlA1WDZmSFBxS29qektnaGFJR0xMRnFiNzlfRTg1RzdRNzczYlZpOXNHNUFWREMtWWhJWGkyX25xc2tKMXRqRUNNd0RDckNKTFdKNkRNSjhsQUY5eUY0ODRlQzZNYg?oc=5",
-   "img": "",
-   "ts": "2026-11-28T14:28:00+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": "Bundesliga",
-   "tag": "News",
-   "title": "Eberl über Musialas Rückschlag: \"Es ist eine menschliche Tragödie\"",
-   "summary": "Jamal Musiala fehlt dem FC Bayern erneut wochenlang. Vor dem Spiel beim Hamburger SV äußerte sich Sportvorstand Max Eberl unter anderem über den 23-Jährigen.",
-   "source": "Kicker",
-   "url": "https://www.kicker.de/eberl-ueber-musialas-rueckschlag-es-ist-eine-menschliche-tragoedie-1275866/artikel#omrss",
-   "img": "",
-   "ts": "2026-11-28T14:24:15+00:00"
-  },
-  {
-   "club": null,
-   "league": "Bundesliga",
-   "tag": "News",
-   "title": "Kiel landet Befreiungsschlag gegen Kaiserslautern",
-   "summary": "Schlusslicht Holstein Kiel hat in der 2. Fußball-Bundesliga gegen den 1. FC Kaiserslautern den ersten Sieg unter dem neuen Trainer Mitch Kniat eingefahren - und der fiel deutlich aus.",
-   "source": "Sportschau",
-   "url": "https://www.sportschau.de/fussball/bundesliga2/kiel-landet-befreiungsschlag-gegen-lautern,spielbericht-holstein-kiel-kaiserslautern-102.html",
-   "img": "",
-   "ts": "2026-11-28T14:20:02+00:00"
-  },
-  {
-   "club": "FCN",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Blick auf die Konkurrenz - 1. FC Nürnberg - Forum | Seite 648",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZWs0bEJyNUdMY2dNREtOaTQ4azNhcDNucU01dWJicExyaHJoM002dmRIUkNRYmF3Z3kyWjRrMDJEVW5XVldSc3MtMWtvT2NDVTBGSFF5VU1reWxYbDVkQ2RrNUI0bFZhZmxZSEhZTGtKTU1oMzA2b2VBQ1lHZG1sMDBTSlp2RFh0N1d2M3BPQk9mVm9oM2VObDRLRUFsR3J3VVl3?oc=5",
-   "img": "",
-   "ts": "2026-11-28T14:08:00+00:00"
-  },
-  {
-   "club": "BVB",
-   "league": null,
    "tag": "Video",
    "title": "This match is pure drama! 🤯 | Follow us around Europe",
    "summary": "",
@@ -3883,611 +4499,6 @@
    "url": "https://www.youtube.com/watch?v=Cwp6XK2VBVM",
    "img": "https://i4.ytimg.com/vi/Cwp6XK2VBVM/hqdefault.jpg",
    "ts": "2026-11-28T14:00:15+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Liveticker - Hamburger SV : FC Bayern München",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZTkRqWno2cVpoXzZQdTU4dXI0OEppYnRnQ1M3cFZ1WnFLaW1jVUQxY3BSSGZldHk2Tnc3ZmlHaEJRR1ZWQzg4UFd1aVoxNUl6ejFzVEZqMFhWZnJyWFNEd3NCbC13NHVwV2c?oc=5",
-   "img": "",
-   "ts": "2026-11-28T13:55:04+00:00"
-  },
-  {
-   "club": null,
-   "league": "2. Bundesliga",
-   "tag": "Transfer",
-   "title": "Deutlicher Heimsieg gegen Karlsruhe: Hertha macht die Herbstmeisterschaft klar",
-   "summary": "Gemeldet von fussballdaten.de",
-   "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ1ozeTgxVFZGeW1kc2ozZmtMbmQ1TnMybnFVOFJfc1NUYjI3Z1VmRmFkaVM2OVdOZmR2eWtFWC0wdThMNjhMWDJJYTlsQXYwTzZYWDZhTEV0Mk9OR2FKdUVTMUFZZk1RektLUXZzczNSLUN6TndsemEwTGpBTlN4dG9fbw?oc=5",
-   "img": "",
-   "ts": "2026-11-28T13:55:00+00:00"
-  },
-  {
-   "club": "FCN",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Liveticker - SpVgg Unterhaching : 1.FC Nürnberg II",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rQ1VyMFRscTFFLUg1NHkyUmpCQUhuREpqYmdVbjFBQ1V3U0g0Z0UtYkUyZTNSOWxsMFdJaExzclhBaEFBXzM5bk1GaEstczNnNEdOX1lpaUtvN0JxQWNLeTdVdmR1NGszTEE?oc=5",
-   "img": "",
-   "ts": "2026-11-28T13:41:42+00:00"
-  },
-  {
-   "club": null,
-   "league": "Bundesliga",
-   "tag": "Gerücht",
-   "title": "Endspiel-Gerüchte lassen Lustrinelli kalt",
-   "summary": "Gemeldet von fussballdaten.de",
-   "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQblVLV0pXTDRWN2NyeEdSZVMwdWNNNWpSUnE1VVBTbGtUU2RiY3hyQUFRUng3ZGMwSHZsOUZ1M2pxajJwYzFRN3hNQ0hraXdXNHdTUE5xdzRaclc4anFsQmJIcVMtc0NYZ0I2eC11cnMzaDVnM19tUi1aNU1QampDdFkwdw?oc=5",
-   "img": "",
-   "ts": "2026-11-28T13:30:00+00:00"
-  },
-  {
-   "club": null,
-   "league": null,
-   "tag": "Transfer",
-   "title": "DSV-Duo stürmt aufs Podest: Fichtner und Strelow verpassen Weltcupsieg nur knapp",
-   "summary": "Gemeldet von Sky.de",
-   "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYVIwX0lWQ3A5anRYSnZCZGpFVm1vdjhOb1YxTEZaam51d2I4Y25JUEF6SmFpYng0UFd0V0dfMTJFOEdPczhDenBFOWdqNG9mZ0hPNGtCbnQ4bEVfY0t2QU1SVGlGc29BcUlwRU9xbkx4aWtPVVdCbkh0NXI1bEU0SkRHQ2RrR1d3a2hDZWRqMDMtM2xjSWg3ZzBrSWc3OE9RdmJtVU5FVllBdjFwcVpIYzFKRkVGVkFzUmU2dG1JWTRZMHlGMGdvdXFpaHNIcngtTUE?oc=5",
-   "img": "",
-   "ts": "2026-11-28T13:11:00+00:00"
-  },
-  {
-   "club": "BVB",
-   "league": null,
-   "tag": "Gerücht",
-   "title": "Schnelles Konstantelias-Comeback? BVB-Boss mahnt zur Vorsicht",
-   "summary": "Gemeldet von fussballdaten.de",
-   "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORnUtY2ZoVjljMWdYRFBacXJyeTIxSE9DV2psZWhzTHRDTm1GZmlQcldIbmVaN0Z6Zld2Wm45dm9rOHp5Qy1mbzNvYXFGa1JPeGp5aUVTejU5YmdGYlJPVWdZRFNTd3o1SDhwdnFUMGJKNUVyMzBzMEc5OFp0S1ZZbGc4QnVSeHdSTUtjU09PY2Ewa1R2Unc?oc=5",
-   "img": "",
-   "ts": "2026-11-28T12:54:00+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Merlin Polzin [Trainer] - Hamburger SV - Forum | Seite 640",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeXBWOWpxTGZ0NlhtUGwwU05wYzQ3YW5BdHVQdzZyOWRGMF9sZHByOEdfc09FNkxEQTZMRDI4bWdRMnpMS1FIY0c3STcwcjFLdzQ4M3BSV0gtanppNzRKejFPQ3pBOWtDWm15OG45Nll3S1RvQ3ZJcWhOR0hxT0RFdU9icVhnaV9nUG0xWk9tOGtOZXNFVC1ZZg?oc=5",
-   "img": "",
-   "ts": "2026-11-28T12:39:00+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": "Bundesliga",
-   "tag": "Transfer",
-   "title": "Unsere Bundesliga-Konkurrenz - Hamburger SV - Forum | Seite 510",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbW5vbkgxUWt3U0tBR2h2OEFvQjBYQWRGVHdUdE5xRWo5UjVqUmt2UVBVS2kzX0lXaVktYlE0WUw2TndTMV90allUYnJPRk5FNlJYLUY5OGJNUWtBMjBrODRuWlVQVTlvX2dWblo0RkZHZWx1b25hNElqbVZUUnlYY0VLMGcwUzhtQkNaUDAwZFlfZ2ZwRWdzOGFMOHZ3SXdN?oc=5",
-   "img": "",
-   "ts": "2026-11-28T12:15:00+00:00"
-  },
-  {
-   "club": null,
-   "league": "2. Bundesliga",
-   "tag": "Transfer",
-   "title": "Dynamo Dresden - FC St. Pauli Liveticker, 28.11.2026",
-   "summary": "Gemeldet von weltfussball.de",
-   "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcUhyeWlEbG9hSmFzc0JqMHVxcUpCckI1TWY5Y19uaGswQmtzVl9QcmFaZlRTZ3BsaTZZWkc4NmRveWdiLVJWejBCb1FrSG5rREtJeHAyN0lCQTZOZzNETExYNGRlY3pEdlFnV1BBQ3REWHFqaFNqampZc3BSdkt1ZW5HVjY0a0c4MVBYZG1lNkwzMUlCWndOcEthMHF2SEF4eGsyekRCaF9XbDQ?oc=5",
-   "img": "",
-   "ts": "2026-11-28T11:57:33+00:00"
-  },
-  {
-   "club": null,
-   "league": "2. Bundesliga",
-   "tag": "Transfer",
-   "title": "Klare Tendenz: Wirtz sollte zum FC Bayern wechseln",
-   "summary": "Gemeldet von fussballdaten.de",
-   "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSmtuY2thWGw2bG5SalphOTRlSUlYVVNld0FlOGh0T1NFWDMtSEFaWFdvS0JjOGIyeG1WQ2VTNnpqbVdFYndpbzRoc2RIQzQ1U0Z6cHdCNjFaUld2TnkweHk3ekZIVjhESWVseVM0ZzFtUVN4dTlFOE5GV041aWFxVnppTXlBVGh5bWp3Yw?oc=5",
-   "img": "",
-   "ts": "2026-11-28T11:54:00+00:00"
-  },
-  {
-   "club": "BVB",
-   "league": "Bundesliga",
-   "tag": "News",
-   "title": "Batz spricht über Nicolas und die Gladbacher Torwartfrage",
-   "summary": "Daniel Batz zeigte beim 3:3 in Bremen die gewünschte Reaktion auf seinen Dortmund-Patzer. Nach dem Spiel äußerte sich der Routinier zur komplizierten Situation seines Konkurrenten im Duell ums Gladbacher Tor.",
-   "source": "Kicker",
-   "url": "https://www.kicker.de/batz-spricht-ueber-nicolas-und-die-gladbacher-torwartfrage-1275825/artikel#omrss",
-   "img": "",
-   "ts": "2026-11-28T11:18:06+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": "Bundesliga",
-   "tag": "News",
-   "title": "Assomo und Cardozo gegen den HSV im Bayern-Kader",
-   "summary": "Die lange Verletztenliste in der Offensive lässt Bayern-Trainer Vincent Kompany gar keine andere Wahl. Er muss experimentieren und Talente testen. Daher steht der 16-jährige Stürmer Bastian Assomo am Samstagnachmittag im",
-   "source": "Kicker",
-   "url": "https://www.kicker.de/assomo-und-cardozo-gegen-den-hsv-im-bayern-kader-1275829/artikel#omrss",
-   "img": "",
-   "ts": "2026-11-28T11:02:36+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": "Bundesliga",
-   "tag": "Transfer",
-   "title": "Unsere Bundesliga-Konkurrenz - Hamburger SV - Forum | Seite 509",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSWVWWkd0cllfZG1EV1dUYzhNMkJ1bld3MTZseEFYYm5VUHROVzVpZU5SM1NFODEtakhkYndCd0YtT2hRVk1uWlM0RFRVTklNcE1sUVhVZ1BtdjI4SHktMVR2VTR3VXZybk1vTWhnVXFNb2xha04zdmlYUTcxbURpdkotb1hHV1FES29kYVpvckZtY0NzUWd1cnNySWxaZTBH?oc=5",
-   "img": "",
-   "ts": "2026-11-28T10:46:00+00:00"
-  },
-  {
-   "club": "BVB",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Ethan Nwaneri [18] - Borussia Dortmund - Forum | Seite 27",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdUVzV3RTWUJXUkV0TXlDbmY3Y0FTYXdqMUc3WEtrUzZzNDdoZXJia2dKWUNnX18yOU1rRnZtQnhHRC1IZ1k5TzRMcW9aeVcyblQ2aF9lMDgwSUF4bF9TLVZnZTVwcU9HaS01Z2JDZjNwTjdHb0ZUS0tJbW1EYmNPVWxucGdjTHJZT3BhdW1Pdzk?oc=5",
-   "img": "",
-   "ts": "2026-11-28T10:28:00+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": null,
-   "tag": "News",
-   "title": "25.11.2026 HSV sucht drei neue Legenden für den Walk of Fame Vorschläge sind gefragt. Ehrenstätte am Uwe-Seeler-Fuß wird 2027 erweitert – powered by Treppenbau Voß.",
-   "summary": "",
-   "source": "HSV.de",
-   "url": "https://www.hsv.de/news/hsv-sucht-drei-neue-legenden-fuer-den-walk-of-fame",
-   "img": "",
-   "ts": "2026-11-28T10:14:54.629508+00:00"
-  },
-  {
-   "club": "FCN",
-   "league": null,
-   "tag": "News",
-   "title": "Fans / Online erhältlich Heimspiel-Tickets im Vorverkauf",
-   "summary": "",
-   "source": "FCN.de",
-   "url": "https://www.fcn.de/news/artikel/tickets-fuer-heimspiele-des-1-fcn-hier-laeuft-der-vorverkauf/",
-   "img": "",
-   "ts": "2026-11-28T10:14:54.629508+00:00"
-  },
-  {
-   "club": "FCN",
-   "league": null,
-   "tag": "News",
-   "title": "Fans / Laufende Vorverkäufe Tickets für Auswärtsspiele",
-   "summary": "",
-   "source": "FCN.de",
-   "url": "https://www.fcn.de/news/artikel/tickets-fuer-auswaertsspiele-des-1-fcn-hier-laeuft-der-vorverkauf/",
-   "img": "",
-   "ts": "2026-11-28T10:14:54.629508+00:00"
-  },
-  {
-   "club": "FCN",
-   "league": null,
-   "tag": "News",
-   "title": "Der Club Der Club in der Weihnachtszeit 2026",
-   "summary": "",
-   "source": "FCN.de",
-   "url": "https://www.fcn.de/news/artikel/der-club-in-der-weihnachtszeit-2026/",
-   "img": "",
-   "ts": "2026-11-28T10:14:54.629508+00:00"
-  },
-  {
-   "club": null,
-   "league": "2. Bundesliga",
-   "tag": "Transfer",
-   "title": "2. Bundesliga - 1. FC Kaiserslautern - Forum | Seite 1987",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbG1vV2lDa0tVSnVhb3prcVpzZlUzWFBEU2RKT19vSjVHZU1WMm4zdGI3S2lQMUUxd0tkOGR4NDhqUDh4aW9jSjlTWEJ4dFJvZzBCMnBycWwwZlRQX0tuLTJUMGhKLXJIU1lrZFo1OWlIVjRLWnlMYVVPc0tyQUhqQ1E0WnkwVGtpWTlKeQ?oc=5",
-   "img": "",
-   "ts": "2026-11-28T10:08:00+00:00"
-  },
-  {
-   "club": "BVB",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Joane Gadou [22] - Borussia Dortmund - Forum | Seite 33",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdVA5N0Q1cmR5MEhYWmNHWEx4YkxQT3JjdllGUHU1d0lSMi1scTlWa3FuUEhYX0xkX1NHNmZZcHNpLUZ2d3lrVnpJX2hKN2huOTdDTmhFdU82Y1Z2TjExX3NLTmNIbjBhU1FfSnpnd0VZVmRMME1uVndGM21zTjhOOEY0cmZzZUJpcmk0ZXVYYTNOc1FiRzNvNw?oc=5",
-   "img": "",
-   "ts": "2026-11-28T10:02:00+00:00"
-  },
-  {
-   "club": null,
-   "league": null,
-   "tag": "Transfer",
-   "title": "FC Bayern aktuelle News",
-   "summary": "Gemeldet von Sky.de",
-   "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5OemVJZ0hlTHE3YktqTVB4cnpxbm1rMEFBSGwzRDRlTE9LMnRFSnpTSnFkUGdTTm03ZHN0aHlhbVNtbXp1aXQxazZJRzI3RkxsMmtYcFg4UQ?oc=5",
-   "img": "",
-   "ts": "2026-11-28T09:56:24+00:00"
-  },
-  {
-   "club": null,
-   "league": "Bundesliga",
-   "tag": "News",
-   "title": "Im zweiten Anlauf zur Stammkraft? Sonderlob für TSG-Joker Moerstedt",
-   "summary": "Die TSG Hoffenheim hat zwar 13 verschiedene Torschützen, aber derzeit keinen Knipser. Womöglich die Chance für Eigengewächs Max Moerstedt.",
-   "source": "Kicker",
-   "url": "https://www.kicker.de/im-zweiten-anlauf-zur-stammkraft-sonderlob-fuer-tsg-joker-moerstedt-1275801/artikel#omrss",
-   "img": "",
-   "ts": "2026-11-28T09:51:55+00:00"
-  },
-  {
-   "club": null,
-   "league": "Bundesliga",
-   "tag": "News",
-   "title": "Sonderlob für TSG-Joker: Wird Moerstedt im zweiten Anlauf zur Stammkraft?",
-   "summary": "Die TSG Hoffenheim hat zwar 13 verschiedene Torschützen, aber derzeit keinen Knipser. Womöglich die Chance für Eigengewächs Max Moerstedt.",
-   "source": "Kicker",
-   "url": "https://www.kicker.de/sonderlob-fuer-tsg-joker-wird-moerstedt-im-zweiten-anlauf-zur-stammkraft-1275801/artikel#omrss",
-   "img": "",
-   "ts": "2026-11-28T09:51:55+00:00"
-  },
-  {
-   "club": null,
-   "league": "Bundesliga",
-   "tag": "News",
-   "title": "Der SC Freiburg ein Spitzenteam? Nur eine Sache fehlt noch",
-   "summary": "Der SC Freiburg hat sich in der Bundesliga oben festgesetzt. Nur in den Top-Spielen setzte es bislang Niederlagen. In der Partie gegen RB Leipzig soll nun der erste Big Win her. Und die Chancen stehen gut.",
-   "source": "Sportschau",
-   "url": "https://www.sportschau.de/regional/swr/swr-der-sc-freiburg-ein-spitzenteam-nur-eine-sache-fehlt-noch-100.html",
-   "img": "",
-   "ts": "2026-11-28T09:19:38+00:00"
-  },
-  {
-   "club": null,
-   "league": "3. Liga",
-   "tag": "Gerücht",
-   "title": "La Liga – News · Transfergerüchte · Transfers · Spielplan · Tabelle",
-   "summary": "Gemeldet von Fussball Europa",
-   "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kbXVqNEFFTFliY05KdEhybnNyOGZtY0w1VlZRenVBYm96S3BvWnJVMk5WVHhWUWpBX3oxWFgzdHZhd1lKaldoQjZSWDE3UUloRlBMT1lB?oc=5",
-   "img": "",
-   "ts": "2026-11-28T09:06:28+00:00"
-  },
-  {
-   "club": null,
-   "league": null,
-   "tag": "Transfer",
-   "title": "Dzenan Pejcinovic [17] - VfB Stuttgart - Forum | Seite 23",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaE5lZlhieDF5OXlrUW9hbmpVTjJOU1VYZDV4dkVnOFJkT2h6R0RqUXUyUXdXOTR1eDlqaXBCNzI4eXB1OEhlMXdkVHFTVlNnMWRFRnBpcjBGNG1WcDE5eW50dDZIdG02THdGeV9MY1hOYzRJdTNjeXQ1dFhiaUY3SGYxN3RPRnZLMWZESzR2RjFodVNmSEE?oc=5",
-   "img": "",
-   "ts": "2026-11-28T09:04:00+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": null,
-   "tag": "News",
-   "title": "Aufregung um Musiala: Was geht für den HSV gegen abgelenkten FC Bayern?",
-   "summary": "Während es für die Hamburger heute um Wiedergutmachung geht, dreht sich beim Rekordmeister derzeit alles um Jamal Musiala.",
-   "source": "Sportschau",
-   "url": "https://www.sportschau.de/regional/ndr/Bundesliga-Hamburg-HSV-Bayern-Muenchen,hsv-2434.html",
-   "img": "",
-   "ts": "2026-11-28T09:03:07+00:00"
-  },
-  {
-   "club": "BVB",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Ticker Thread - Borussia Dortmund - Forum | Seite 9347",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOam1TNldkcWlwdnhFVTlVbVlUQUpFTVl2bHVEWXEwMEx2WWFxM0I5MzQwN2QxVGVTc3dOd3BEalJ2cERJNW5OSFAxUlQ3MldvZmJXSGJxMmNSV245YXFWVFprZ3ZZZVlENW96QzdzSENnMzVHSHA0QW1EbGNnMVNJZ3RUSVdOWVZYLVlRSXAtZlVyOVNWS0E?oc=5",
-   "img": "",
-   "ts": "2026-11-28T08:50:00+00:00"
-  },
-  {
-   "club": "BVB",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Ticker Thread - Borussia Dortmund - Forum | Seite 9347",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWTFRbEZkSnJKazhtd3Fib25RRzN4ek9tWGIxWXlual9WT1hxMmVEMXRyZmxRYV90OVZfYWF4N0cyV0E5cWhuUGJQdUZ2TkNKR1c3MnpUWXlhVUNIMzBkNWpIUVNjNXNPaFM5N2JaZzBmMkRYdTNpY1pJbmtfR0tOTVhPREJrYXUzaXRjTEtR?oc=5",
-   "img": "",
-   "ts": "2026-11-28T08:50:00+00:00"
-  },
-  {
-   "club": "BVB",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Tippspiel 1. Liga 2026/2027 - Borussia Dortmund - Forum | Seite 25",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSWl3WWxXWkpRRTBydHRuTjVsQV9hUTY1bDluajdkTmJBX242amJUTDdCWnpUdldHU3h5Q3Q0UzdjZTlsN0FqTG1hS2wxWHhMNFdRSlFvZGJQWk81OTNjaUt5eTYtZC1uRXQ4SE5aRGVyNmNxS3ZGS2xCMXlaS3RhdndHQlh2MzVHZ3dxSTYxUGxHanp2ODA2OXBxeDNvV0hEeDhCN2Vrbw?oc=5",
-   "img": "",
-   "ts": "2026-11-28T08:46:00+00:00"
-  },
-  {
-   "club": "BVB",
-   "league": "Bundesliga",
-   "tag": "Transfer",
-   "title": "39 Scorer! BVB beobachtet 1,90-Flügelspieler",
-   "summary": "Gemeldet von fussballdaten.de",
-   "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUjNPeS1wSUpMc0VuaUhaUmsxQVBfQnhUX3ptZFNiN0tFcnZJMS1mYmpVeHk5WnZtQ3pSTHBIQmZuTHF4STZUZmlUd05SSm05NFdNV3pBRVA2SmlHZGlGQmp4emp5aFhXS0J0X0xIelI2TWlTTGxPSTF1aUxHUEVkWTZzWkJqRnc?oc=5",
-   "img": "",
-   "ts": "2026-11-28T08:39:00+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Hamburger SV: Ausgangslage und News vor FC Bayern München am Samstag",
-   "summary": "Gemeldet von News.de",
-   "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPakk1LVh3Sl9heTA0endrR09jZU5OeDkwNG5CMFJtR0J5Qm9BNHZHNlMxSGdIRmVoZTRwZDhMLUp3OExhSGpkTTRQQ1hQVGhEODVSTWIzeWwtT1ZRN0F0cThSY29oS3BaWWY1MUlxV3NFNWJWbGdVSTA4SGo0NmV0RU1uOW53Y0l2SU9BRnl6Z3d1N29NVFpmanZHU3FIUE84TjJwWXJHVHdaVmZ5UmluVjRvbjE4czE0ZTRNa0NB?oc=5",
-   "img": "",
-   "ts": "2026-11-28T08:17:02+00:00"
-  },
-  {
-   "club": "BVB",
-   "league": "Bundesliga",
-   "tag": "News",
-   "title": "Andrich vor dem Topspiel: \"Dortmund kann sich gerne als Spitzenreiter fühlen\"",
-   "summary": "Bei Spitzenreiter Dortmund steht Bayer 04 vor einem Schlüsselspiel. Routinier Robert Andrich zeigt sich angriffslustig, doch Torhüter Mark Flekken bringt auch ein gesundes Maß an Skepsis mit. Trifft doch die in ihren Lei",
-   "source": "Kicker",
-   "url": "https://www.kicker.de/andrich-vor-dem-topspiel-dortmund-kann-sich-gerne-als-spitzenreiter-fuehlen-1275556/artikel#omrss",
-   "img": "",
-   "ts": "2026-11-28T07:47:05+00:00"
-  },
-  {
-   "club": "BVB",
-   "league": "Bundesliga",
-   "tag": "Transfer",
-   "title": "Bundesliga Konkurrenz - Borussia Dortmund - Forum | Seite 5875",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ2hTX0c2UVl3d09OcWF1YzdfUnI2M21ZdDZ5d1VMaC00MGVmUlA0OTRiaG1OVlRiMWpXVFhnRWJSVm1fbnE2NEp2RE1EWlA3SHlINTFvMTBydTVsZXdPQW5uR3hJVzJLMmd0Njc0Y1huYjV3RVBXODBod1dqWElRMFh6N1dSYi1Yc1dOa0UxY2h5MVNwOWh0Ug?oc=5",
-   "img": "",
-   "ts": "2026-11-28T07:38:00+00:00"
-  },
-  {
-   "club": null,
-   "league": "2. Bundesliga",
-   "tag": "Transfer",
-   "title": "Wie der VfL Osnabrück versucht, dem Abgrund dauerhaft zu entkommen",
-   "summary": "Gemeldet von n-tv.de",
-   "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQVdaMFJHME1zQXFzUXpHOVVMUTFiWWJhTUJIS0FiMUZHWXZDalVHcFRoUE54Uy1sV1ZuTFA5ZVJRMTBFQWFDRFZDeThVeDBsVm94cTVsSHNfZF9rUzVCUjhsZmhWUVB3ZjRiOTdPd0VRWFJtY2RPYlptMENKOTd1R1NhZnl3SFAzbnRyU3RoRFAwRXhaR05RQ2RzNldnWmpMWm13NjdFeXFJUzFySmpvMVhSTXZOZXJ2ZHdQU2tOeWlCV0JlSWw0cl9vS00ydw?oc=5",
-   "img": "",
-   "ts": "2026-11-28T07:31:00+00:00"
-  },
-  {
-   "club": "BVB",
-   "league": "Bundesliga",
-   "tag": "News",
-   "title": "Zwei Aufsteiger vorn: Welche Bundesliga-Keeper mehr halten als erwartet",
-   "summary": "Am Samstag kommt es zum Aufsteiger-Duell zwischen Paderborn und Schalke, die beide auf einen sicheren Rückhalt vertrauen können. Grundlage ist der Vergleich zwischen den Gegentoren, die nach der Qualität der Schüsse aufs",
-   "source": "Kicker",
-   "url": "https://www.kicker.de/zwei-aufsteiger-vorn-welche-bundesliga-keeper-mehr-halten-als-erwartet-1275567/slideshow#omrss",
-   "img": "",
-   "ts": "2026-11-28T07:29:07+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": "Bundesliga",
-   "tag": "News",
-   "title": "Bundesliga: 2009 - Petric sorgt für HSV-Sieg gegen Bayern",
-   "summary": "Vor 17 Jahren gelang dem Hamburger SV der bislang letzte Sieg gegen den FC Bayern. Mladen Petric erzielte dabei den Siegtreffer.",
-   "source": "Sportschau",
-   "url": "https://www.sportschau.de/fussball/2009-petric-sorgt-fuer-hsv-sieg-gegen-bayern,hsv-fcb-2009-100.html",
-   "img": "",
-   "ts": "2026-11-28T07:26:14+00:00"
-  },
-  {
-   "club": null,
-   "league": "Bundesliga",
-   "tag": "Transfer",
-   "title": "Transfer-Ticker: Ex-Bayern-Star offen für Rückkehr",
-   "summary": "Gemeldet von sport.de",
-   "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUjlLUFhUMFlSLXBSM1RRSjlNc1ZFY1hyZ1gyRDVHR19UMFN1ejZtbm4zcVF1dVhoendKcDNBbC11Q2lVdGdoZVVMTVh4UENaTmExTV9Rc1NwcTJIcXVoaVhua25HYWNuT3BCZmU0TzJIVms0Zjl4UFBkYWliTWZ4ckhVQ3loUEdHZEV3aXRqMGVSa3M?oc=5",
-   "img": "",
-   "ts": "2026-11-28T06:50:00+00:00"
-  },
-  {
-   "club": "BVB",
-   "league": null,
-   "tag": "Gerücht",
-   "title": "BVB, News und Gerüchte: Said El Mala wollte gar nicht zu Borussia Dortmund wechseln",
-   "summary": "Gemeldet von SPOX.com",
-   "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSDFuYXM1bmJwOUFUamlXUTBIZEdRVDdDRnFRYjU1T2EwejNOT0x1VjBkSkpOWjRRQndYaWJ6WDM3WDk4d0JXS2YtT2Y4YkJOV3drQ0t2TzdSWFBUNF9mSk1NYm5CNUxnNXZRT1d2QWRFSWdhOERuMzg3bHFzbVpIUnMwMTJKbjZ2MEhsZk5CYTlYN0V1NmdxelpVUVAwTWJxM3FlTFdZVXo4bkNsZHktTWU4elF2LXZ0U1NJUmFsMWVvNGpHdDM0R0dOeUk2RmRjWHZj?oc=5",
-   "img": "",
-   "ts": "2026-11-28T06:38:58+00:00"
-  },
-  {
-   "club": null,
-   "league": "2. Bundesliga",
-   "tag": "Transfer",
-   "title": "Hertha und der KSC: Eine Freundschaft, die nun ihr 50-Jähriges feiert",
-   "summary": "Gemeldet von fussballdaten.de",
-   "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUGUwaTRSWEFWWDRReTBsU05JRm1xZ3FwMVY5VEdaN0szTDBtMFo4Z0dqMW5ETkdWb3hSRUZKa1VaV2JYMXBKcjc1QUhfTnVHREgwNEZyMkQxTEJKcklHSy1DTzhIN0JNcEtjbW5zSUk3ZHVNSnN3ZlZ0eUhGOFJZWXVCazRvX2t3TU1aQW1YQQ?oc=5",
-   "img": "",
-   "ts": "2026-11-28T06:00:00+00:00"
-  },
-  {
-   "club": null,
-   "league": "2. Bundesliga",
-   "tag": "News",
-   "title": "Wer überträgt VfL Osnabrück gegen Hannover 96 heute live im Free-TV & Stream?",
-   "summary": "Das Samstagabendspiel in der 2. Bundesliga steigt dieses Mal bei Aufsteiger Osnabrück. Der VfL empfängt Hannover 96 zum Niedersachsen-Duell. Wo ihr die Partie heute live im TV und Stream verfolgen könnt, erfahrt ihr hier",
-   "source": "Kicker",
-   "url": "https://www.kicker.de/wer-uebertraegt-vfl-osnabrueck-gegen-hannover-96-heute-live-im-free-tv-stream-1274987/artikel#omrss",
-   "img": "",
-   "ts": "2026-11-28T06:00:00+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": "Bundesliga",
-   "tag": "Transfer",
-   "title": "Unsere Bundesliga-Konkurrenz - Hamburger SV - Forum | Seite 508",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOHlfX0s0bFZVMk5WVXhjLVV0S0tTZjdNbS0wZGxwN1dlaGFySmk1QTlqRWYtNFhuYVQxNS1QYmNMaEJRcWItREp0Qm42VVZiUzFWTlBUQVJrRDNGYUhGemY3bDFvSFRHbG1YcGU0eFJZNEVpTXVsWUVYVW54WUZXZVJDQjNlcTdnYTlkQkJ4dkNEVmQxa1E2dGhYRU1FSzB5?oc=5",
-   "img": "",
-   "ts": "2026-11-28T05:59:00+00:00"
-  },
-  {
-   "club": null,
-   "league": null,
-   "tag": "Transfer",
-   "title": "Nick Woltemade aktuelle News",
-   "summary": "Gemeldet von Sky.de",
-   "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hTkFNZlRURGNlU1hXSmhnZ09SNTl4amk2Q3RPNkhkRWh0YVE5UTFuaWxmMEpJS1dIV0Z1TGxud3VYR0NmLXQydG1veWc4bVhkbUtFWFYzYlN2bTM5Y1E?oc=5",
-   "img": "",
-   "ts": "2026-11-28T05:55:36+00:00"
-  },
-  {
-   "club": null,
-   "league": null,
-   "tag": "Transfer",
-   "title": "11. Spieltag: SC Freiburg - RB Leipzig - SC Freiburg - Forum | Seite 1",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX2Z1cllFTTBUWXJ2RUFoUEpwYWRpaGFjM0NZVlFHOU15anhXNkd2TW9Iajhrd0wwOUxWSzFNUzdRR3NvS1BCa2lEVUhCaTl3V2h2VXVrTUdfZmJqNEJnQmgtVGVMT2hsYzFnX1dwc2VPeE55LU10bFgxWG9hTUllRVV3OWhZS09VMzZfQk1UZzdsNm1RYmsxb1BEcw?oc=5",
-   "img": "",
-   "ts": "2026-11-28T05:41:00+00:00"
-  },
-  {
-   "club": null,
-   "league": "2. Bundesliga",
-   "tag": "Transfer",
-   "title": "KSC-Talente überraschen mit Millionen-Plus: Jungstars sorgen für Marktwert-Boom",
-   "summary": "Gemeldet von ka-news",
-   "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTmxEa2VqU1FHZURDdXVBU2dUU1hQWVdfR0FyZUdodVluelEwNEx1d01VbjROdndwU0Z3RnRNVG5aN0E0MDB6bS15a1Q3d1A5TXFrYW9YazgwbXJ4X19Jb0lzNnprZnkzWkJfTXQtNlQ5OEN5bVctNEtTNk5UNXFLd0dzVmtEMnBaUzZjNC1paDFIejNtcEVsWlREa3p4LS1xZHRCVQ?oc=5",
-   "img": "",
-   "ts": "2026-11-28T05:05:02+00:00"
-  },
-  {
-   "club": null,
-   "league": "Bundesliga",
-   "tag": "News",
-   "title": "Wer überträgt VfB Stuttgart gegen Eintracht Frankfurt heute live im TV & Stream?",
-   "summary": "Das Samstagabendspiel am 11. Spieltag der Bundesliga steigt in Stuttgart: Der VfB empfängt Tabellennachbar Eintracht Frankfurt. Wo du die Partie heute live im TV und Stream sehen kannst, erfährst du hier.",
-   "source": "Kicker",
-   "url": "https://www.kicker.de/wer-uebertraegt-vfb-stuttgart-gegen-eintracht-frankfurt-heute-live-im-tv-stream-1275578/artikel#omrss",
-   "img": "",
-   "ts": "2026-11-28T05:00:00+00:00"
-  },
-  {
-   "club": null,
-   "league": null,
-   "tag": "Transfer",
-   "title": "Yan Diomande aktuelle News",
-   "summary": "Gemeldet von Sky.de",
-   "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zQ01ZSm5oNC0tRmtSYXU2VVF5SzZXZDFJeWs2eUh1QktIUm5NYWJDMGFfNXlDLUFGczNXOEo0T1lZbE5OTjA4dFBiMDNIelFNdUM2OEplR19BMDA?oc=5",
-   "img": "",
-   "ts": "2026-11-28T02:43:47+00:00"
-  },
-  {
-   "club": "FCN",
-   "league": null,
-   "tag": "News",
-   "title": "ClubMänner / Stimmen zum Spiel \"Der letzte Punch hat gefehlt\"",
-   "summary": "",
-   "source": "FCN.de",
-   "url": "https://www.fcn.de/news/artikel/stimmen-zum-spiel-der-letzte-punch-hat-gefehlt-1/",
-   "img": "",
-   "ts": "2026-11-28T01:54:25.850511+00:00"
-  },
-  {
-   "club": "FCN",
-   "league": null,
-   "tag": "News",
-   "title": "ClubMänner / Heidenheim - FCN Club verliert am Heidenheimer Schloßberg",
-   "summary": "",
-   "source": "FCN.de",
-   "url": "https://www.fcn.de/news/artikel/club-verliert-am-heidenheimer-schlossberg/",
-   "img": "",
-   "ts": "2026-11-28T01:54:25.850511+00:00"
-  },
-  {
-   "club": null,
-   "league": "Bundesliga",
-   "tag": "News",
-   "title": "Thioune ordnet ein: \"Wahrheit liegt ein bisschen dazwischen\"",
-   "summary": "Werder-Trainer Daniel Thioune analysiert das 3:3 gegen Gladbach und erklärt, warum die Bremer Probleme mit der spielerischen Qualität und dem Spielaufbau der Borussia hatten.",
-   "source": "Kicker",
-   "url": "https://www.kicker.de/thioune-ordnet-ein-wahrheit-liegt-ein-bisschen-dazwischen-1275777/video#omrss",
-   "img": "",
-   "ts": "2026-11-28T00:05:17+00:00"
-  },
-  {
-   "club": null,
-   "league": "2. Bundesliga",
-   "tag": "Transfer",
-   "title": "VVD & ALISSON FUTURE UPDATES! + NICO PAZ LINKS! Liverpool FC Latest Transfer News",
-   "summary": "Gemeldet von OneFootball",
-   "source": "Weitere Medien",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVVNrS18wWTYxUW5ZQ19KV2pIRHJqOXpYM290anNRczJYSmk3RVFoSG9aMDlBclFfNkRaWTd6YWtmRmZ0dTh1SktLWFZVcTFDb3d0TzdQd3k2bk1wUkFoY0JkV0RJeXFYc3lURHlJeVVQbldkajllQnVObDZQTFFxSUZwc2xuM0RITWxLZ1ppbWt3a0hYYW9MV0lBcGs3Y29pemtXbkxUWXRSQnRWUjF3bVgxMWJCaDRBTzJURW15LWR1TVhIaE82SDhZYXIydURsZFE?oc=5",
-   "img": "",
-   "ts": "2026-11-27T23:59:49+00:00"
-  },
-  {
-   "club": null,
-   "league": "Bundesliga",
-   "tag": "News",
-   "title": "Blessin will Bremen schon gratulieren: \"Fühlt sich wie eine Niederlage an\"",
-   "summary": "Gladbach-Trainer Alexander Blessin zeigt sich nach dem 3:3 gegen Werder Bremen enttäuscht. Trotz einer starken Leistung und einer zwischenzeitlichen 3:1-Führung fühlt sich der Punkt für den Trainer wie eine Pleite an.",
-   "source": "Kicker",
-   "url": "https://www.kicker.de/blessin-will-bremen-schon-gratulieren-fuehlt-sich-wie-eine-niederlage-an-1275776/video#omrss",
-   "img": "",
-   "ts": "2026-11-27T23:39:45+00:00"
-  },
-  {
-   "club": null,
-   "league": "Bundesliga",
-   "tag": "News",
-   "title": "Die Sportschau vom Freitag mit Bremen gegen Mönchengladbach",
-   "summary": "Sehen Sie hier die Sportschau am Freitag mit den Highlights vom Spiel Werder Bremen gegen Borussia Mönchengladbach, der 2. Bundesliga, der 3. Liga und der Frauen-Bundesliga.",
-   "source": "Sportschau",
-   "url": "https://www.sportschau.de/fussball/die-sportschau-vom-freitag-mit-bayern-gegen-koeln,sportschau-am-freitag-re-live-2711-100.html",
-   "img": "",
-   "ts": "2026-11-27T23:05:23+00:00"
-  },
-  {
-   "club": null,
-   "league": "Bundesliga",
-   "tag": "News",
-   "title": "Mohya kritisiert \"Nachlässigkeiten\" - und sieht \"total ärgerliches\" Remis",
-   "summary": "Gladbach war in Bremen lange das bessere Team und führte schon mit 3:1, ehe die Fohlen den Sieg noch aus der Hand gaben. Wieder einmal wurden späte Gegentore zum Problem. Im Abstiegskampf wird das zur gefährlichen Hypoth",
-   "source": "Kicker",
-   "url": "https://www.kicker.de/mohya-kritisiert-nachlaessigkeiten-und-sieht-total-aergerliches-remis-1275760/artikel#omrss",
-   "img": "",
-   "ts": "2026-11-27T22:57:14+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": null,
-   "tag": "Transfer",
-   "title": "Merlin Polzin [Trainer] - Hamburger SV - Forum | Seite 639",
-   "summary": "Gemeldet von Transfermarkt",
-   "source": "Transfermarkt",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVXhOSFRGODRCcUVjOFNnMHRFVEl4NUZjN1NIRElxUDFsZjYwR0NYNndTYktqak1RbU0zOFR4SHRDVWhUUWs2cEx4SER1SDR1djFyRE8yd2syWFZyR19XR3daYlJfWXhmWXZyNWR4NjRMejE0ZTB3dzhGUWQ1R05XUi0wUnV0WTE3QXI1Ulo5QTlCcTQ0WUtDcA?oc=5",
-   "img": "",
-   "ts": "2026-11-27T22:51:00+00:00"
   },
   {
    "club": "BVB",
@@ -4576,6 +4587,17 @@
    "url": "https://www.youtube.com/watch?v=4DQqERkgKHo",
    "img": "https://i1.ytimg.com/vi/4DQqERkgKHo/hqdefault.jpg",
    "ts": "2026-11-26T13:37:07+00:00"
+  },
+  {
+   "club": "BVB",
+   "league": "DFB-Pokal",
+   "tag": "Video",
+   "title": "Live: Pressekonferenz mit Niko Kovac | Eintracht Frankfurt - BVB | DFB-Pokal",
+   "summary": "",
+   "source": "YouTube",
+   "url": "https://www.youtube.com/watch?v=mcOOLoO_O90",
+   "img": "https://i2.ytimg.com/vi/mcOOLoO_O90/hqdefault.jpg",
+   "ts": "2026-11-26T12:56:42+00:00"
   },
   {
    "club": "BVB",
@@ -5038,28 +5060,6 @@
    "url": "https://www.youtube.com/shorts/N_evkiCOWHU",
    "img": "https://i3.ytimg.com/vi/N_evkiCOWHU/hqdefault.jpg",
    "ts": "2026-11-09T19:00:31+00:00"
-  },
-  {
-   "club": "BVB",
-   "league": null,
-   "tag": "Video",
-   "title": "Will there be a BlackYellow rock band soon? 🎸🤔 ☕ But first coffee with Nmecha, Sabitzer & Co.",
-   "summary": "",
-   "source": "YouTube",
-   "url": "https://www.youtube.com/watch?v=_FIGt5uh6H0",
-   "img": "https://i4.ytimg.com/vi/_FIGt5uh6H0/hqdefault.jpg",
-   "ts": "2026-11-09T18:09:04+00:00"
-  },
-  {
-   "club": "HSV",
-   "league": null,
-   "tag": "Video",
-   "title": "MUHEIM HÄMMERT DEN BALL INS NETZ! 💥",
-   "summary": "",
-   "source": "YouTube",
-   "url": "https://www.youtube.com/shorts/CwOgdQCQbZY",
-   "img": "https://i4.ytimg.com/vi/CwOgdQCQbZY/hqdefault.jpg",
-   "ts": "2026-11-09T17:55:26+00:00"
   }
  ],
  "next": [
@@ -13144,8 +13144,8 @@
    "FCN": 171
   },
   "af_used": {
-   "d": "2026-11-30",
-   "n": 2
+   "d": "2026-12-01",
+   "n": 1
   },
   "af_bulk": true,
   "reg_try": "2026-10-20T22:37:47.605065+00:00",
@@ -13176,6 +13176,6 @@
    "SV Darmstadt 98": "2026-10-21T21:35:17.108548+00:00",
    "Holstein Kiel": "2026-10-21T21:35:17.108548+00:00"
   },
-  "tm": "2026-11-30T16:05:45.282956+00:00"
+  "tm": "2026-12-01T06:47:10.094837+00:00"
  }
 }
